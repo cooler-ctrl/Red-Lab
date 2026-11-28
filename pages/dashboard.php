@@ -52,129 +52,124 @@ try {
 require_once __DIR__ . '/../includes/navbar.php';
 ?>
 
-<!-- Main Content -->
 <main class="main-content">
-    <!-- Top Bar -->
     <div class="topbar">
         <div class="topbar-left">
-            <h1 class="page-title">
-                <i class="fas fa-tachometer-alt"></i> Dashboard
-            </h1>
+            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1 class="page-title">Dashboard</h1>
         </div>
         <div class="topbar-right">
             <span class="greeting">Përshëndetje, <strong><?= htmlspecialchars($user['full_name'] ?: $user['username']) ?></strong></span>
             <a href="<?= BASE_URL ?>/pages/editor.php" class="btn btn-sm btn-primary">
-                <i class="fas fa-network-wired"></i> Hap Editorin
+                Hap Editorin
             </a>
         </div>
     </div>
 
-    <!-- Stats Cards -->
-    <div class="stats-grid">
-        <div class="stat-card">
-            <div class="stat-icon stat-icon-cyan">
-                <i class="fas fa-project-diagram"></i>
+    <div class="dashboard-container">
+        <!-- Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-info">
+                    <span class="stat-label">Projekte</span>
+                    <span class="stat-number"><?= $stats['projects'] ?></span>
+                </div>
+                <div class="stat-icon stat-icon-neutral">
+                    <i class="fas fa-folder"></i>
+                </div>
             </div>
-            <div class="stat-info">
-                <span class="stat-number"><?= $stats['projects'] ?></span>
-                <span class="stat-label">Projekte</span>
-            </div>
-        </div>
 
-        <div class="stat-card">
-            <div class="stat-icon stat-icon-green">
-                <i class="fas fa-network-wired"></i>
+            <div class="stat-card">
+                <div class="stat-info">
+                    <span class="stat-label">Pajisje</span>
+                    <span class="stat-number"><?= $stats['devices'] ?></span>
+                </div>
+                <div class="stat-icon stat-icon-green">
+                    <i class="fas fa-network-wired"></i>
+                </div>
             </div>
-            <div class="stat-info">
-                <span class="stat-number"><?= $stats['devices'] ?></span>
-                <span class="stat-label">Pajisje</span>
-            </div>
-        </div>
 
-        <div class="stat-card">
-            <div class="stat-icon stat-icon-red">
-                <i class="fas fa-skull-crossbones"></i>
+            <div class="stat-card">
+                <div class="stat-info">
+                    <span class="stat-label">Sulme</span>
+                    <span class="stat-number"><?= $stats['attacks'] ?></span>
+                </div>
+                <div class="stat-icon stat-icon-red">
+                    <i class="fas fa-skull-crossbones"></i>
+                </div>
             </div>
-            <div class="stat-info">
-                <span class="stat-number"><?= $stats['attacks'] ?></span>
-                <span class="stat-label">Sulme të Simuluara</span>
-            </div>
-        </div>
 
-        <div class="stat-card">
-            <div class="stat-icon stat-icon-blue">
-                <i class="fas fa-shield-alt"></i>
-            </div>
-            <div class="stat-info">
-                <span class="stat-number"><?= $stats['defenses'] ?></span>
-                <span class="stat-label">Rregulla Mbrojtjeje</span>
-            </div>
-        </div>
-    </div>
-
-    <!-- Content Grid -->
-    <div class="dashboard-grid">
-        <!-- Launch Visual Editor CTA -->
-        <div class="card card-cta">
-            <div class="card-body">
-                <div class="cta-content">
-                    <div class="cta-badge">LABORATORI VIZUAL</div>
-                    <div class="cta-header">
-                        <div class="cta-icon">
-                            <i class="fas fa-flask"></i>
-                        </div>
-                        <div class="cta-text">
-                            <h3>Visual Network Editor</h3>
-                            <p>Ndërto topologji me routerë, switch-e dhe PC, dhe kalo menjëherë mes modaliteteve <strong>Attack</strong> dhe <strong>Defend</strong> në një hapësirë pune të dedikuar.</p>
-                        </div>
-                    </div>
-
-                    <div class="cta-modes">
-                        <a href="<?= BASE_URL ?>/pages/editor.php?mode=design" class="mode-pill mode-pill-design">
-                            <i class="fas fa-draw-polygon"></i> Design Topology
-                        </a>
-                        <a href="<?= BASE_URL ?>/pages/editor.php?mode=attack" class="mode-pill mode-pill-attack">
-                            <i class="fas fa-skull-crossbones"></i> Attack Mode
-                        </a>
-                        <a href="<?= BASE_URL ?>/pages/editor.php?mode=defend" class="mode-pill mode-pill-defend">
-                            <i class="fas fa-shield-alt"></i> Defend Mode
-                        </a>
-                    </div>
-
-                    <a href="<?= BASE_URL ?>/pages/editor.php" class="btn btn-primary btn-cta">
-                        <i class="fas fa-play"></i> Hap Editorin Vizual
-                    </a>
+            <div class="stat-card">
+                <div class="stat-info">
+                    <span class="stat-label">Mbrojtje</span>
+                    <span class="stat-number"><?= $stats['defenses'] ?></span>
+                </div>
+                <div class="stat-icon stat-icon-blue">
+                    <i class="fas fa-shield-alt"></i>
                 </div>
             </div>
         </div>
 
-        <!-- Recent Activity -->
-        <div class="card">
-            <div class="card-header">
-                <h3><i class="fas fa-history"></i> Aktiviteti i Fundit</h3>
-            </div>
-            <div class="card-body">
-                <?php if (empty($recentActivity)): ?>
-                    <div class="empty-state">
-                        <i class="fas fa-inbox"></i>
-                        <p>Asnjë aktivitet ende. Hap editorin për të filluar!</p>
+        <!-- Main Grid -->
+        <div class="dashboard-grid">
+            <div class="card">
+                <div class="card-body">
+                    <div class="cta-content">
+                        <div class="cta-header">
+                            <div class="cta-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="cta-text">
+                                <h3>Visual Network Editor</h3>
+                                <p>Ndërto topologji me routerë, switch-e dhe PC, dhe kalo menjëherë mes modaliteteve Attack dhe Defend në një hapësirë pune të dedikuar.</p>
+                            </div>
+                        </div>
+
+                        <div class="cta-modes">
+                            <a href="<?= BASE_URL ?>/pages/editor.php?mode=design" class="mode-pill mode-pill-design">
+                                <i class="fas fa-draw-polygon"></i> Design
+                            </a>
+                            <a href="<?= BASE_URL ?>/pages/editor.php?mode=attack" class="mode-pill mode-pill-attack">
+                                <i class="fas fa-skull-crossbones"></i> Attack Mode
+                            </a>
+                            <a href="<?= BASE_URL ?>/pages/editor.php?mode=defend" class="mode-pill mode-pill-defend">
+                                <i class="fas fa-shield-alt"></i> Defend Mode
+                            </a>
+                        </div>
+
+                        <a href="<?= BASE_URL ?>/pages/editor.php" class="btn btn-primary btn-cta">
+                            Hap Editorin Vizual
+                        </a>
                     </div>
-                <?php else: ?>
-                    <ul class="activity-list">
-                        <?php foreach ($recentActivity as $activity): ?>
-                            <li class="activity-item">
-                                <div class="activity-icon">
-                                    <i class="fas fa-circle"></i>
-                                </div>
-                                <div class="activity-content">
-                                    <span class="activity-action"><?= htmlspecialchars($activity['action']) ?></span>
-                                    <span class="activity-details"><?= htmlspecialchars($activity['details']) ?></span>
-                                    <span class="activity-time"><?= date('d/m/Y H:i', strtotime($activity['created_at'])) ?></span>
-                                </div>
-                            </li>
-                        <?php endforeach; ?>
-                    </ul>
-                <?php endif; ?>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>Aktiviteti i Fundit</h3>
+                </div>
+                <div class="card-body">
+                    <?php if (empty($recentActivity)): ?>
+                        <div class="empty-state">
+                            <i class="fas fa-inbox"></i>
+                            <p>Asnjë aktivitet ende.</p>
+                        </div>
+                    <?php else: ?>
+                        <ul class="activity-list">
+                            <?php foreach ($recentActivity as $activity): ?>
+                                <li class="activity-item">
+                                    <div class="activity-main">
+                                        <span class="activity-action"><?= htmlspecialchars($activity['action']) ?></span>
+                                        <span class="activity-details"><?= htmlspecialchars($activity['details']) ?></span>
+                                    </div>
+                                    <span class="activity-time"><?= date('d/m H:i', strtotime($activity['created_at'])) ?></span>
+                                </li>
+                            <?php endforeach; ?>
+                        </ul>
+                    <?php endif; ?>
+                </div>
             </div>
         </div>
     </div>

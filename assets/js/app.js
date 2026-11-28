@@ -15,40 +15,33 @@ function initSidebar() {
     const sidebar = document.getElementById('sidebar');
     const toggle = document.getElementById('sidebarToggle');
     const overlay = document.getElementById('sidebarOverlay');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
 
-    if (!sidebar || !toggle) return;
+    if (!sidebar) return;
 
-    // Desktop: collapse/expand
-    toggle.addEventListener('click', function () {
-        if (window.innerWidth > 768) {
-            sidebar.classList.toggle('collapsed');
-            // Ruaj preferencën
-            localStorage.setItem('sidebar-collapsed', sidebar.classList.contains('collapsed'));
-        } else {
-            // Mobile: open/close
+    if (toggle) {
+        toggle.addEventListener('click', function () {
+            if (window.innerWidth > 768) {
+                sidebar.classList.toggle('collapsed');
+                localStorage.setItem('sidebar-collapsed', sidebar.classList.contains('collapsed'));
+            } else {
+                sidebar.classList.toggle('mobile-open');
+            }
+        });
+    }
+
+    if (mobileBtn) {
+        mobileBtn.addEventListener('click', function () {
             sidebar.classList.toggle('mobile-open');
-        }
-    });
+        });
+    }
 
-    // Close sidebar on overlay click (mobile)
     if (overlay) {
         overlay.addEventListener('click', function () {
             sidebar.classList.remove('mobile-open');
         });
     }
 
-    // Mobile hamburger from topbar
-    const topbar = document.querySelector('.topbar-left');
-    if (topbar && window.innerWidth <= 768) {
-        topbar.addEventListener('click', function (e) {
-            // Check if clicked on the ::before pseudo-element area
-            if (e.offsetX < 30) {
-                sidebar.classList.toggle('mobile-open');
-            }
-        });
-    }
-
-    // Restore sidebar state
     const isCollapsed = localStorage.getItem('sidebar-collapsed') === 'true';
     if (isCollapsed && window.innerWidth > 768) {
         sidebar.classList.add('collapsed');
@@ -60,44 +53,45 @@ function initSidebar() {
    ============================================= */
 
 /**
- * Shfaq një njoftim toast
+ * Shfaq një njoftim toast minimal
  */
 function showToast(message, type = 'info') {
-    // Krijo elementin
     const toast = document.createElement('div');
     toast.className = `toast toast-${type}`;
+
+    const iconColor = type === 'success' ? '#30d158' : type === 'error' ? '#ff3b30' : '#0a84ff';
+    const iconName  = type === 'success' ? 'check-circle' : type === 'error' ? 'times-circle' : 'info-circle';
+
     toast.innerHTML = `
-        <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'times-circle' : 'info-circle'}"></i>
+        <i class="fas fa-${iconName}" style="color: ${iconColor};"></i>
         <span>${message}</span>
     `;
 
-    // Stili inline për toast (pasi nuk kemi CSS të veçantë)
     Object.assign(toast.style, {
         position: 'fixed',
-        bottom: '1.5rem',
-        right: '1.5rem',
-        background: type === 'success' ? '#2ecc71' : type === 'error' ? '#e74c3c' : '#3498db',
-        color: 'white',
-        padding: '0.75rem 1.2rem',
-        borderRadius: '8px',
+        bottom: '20px',
+        right: '20px',
+        backgroundColor: '#1d1d1f',
+        color: '#ffffff',
+        border: '1px solid rgba(255,255,255,0.12)',
+        padding: '10px 16px',
+        borderRadius: '10px',
         display: 'flex',
         alignItems: 'center',
-        gap: '0.5rem',
-        fontSize: '0.85rem',
+        gap: '8px',
+        fontSize: '13px',
         fontWeight: '500',
         zIndex: '10000',
-        boxShadow: '0 4px 12px rgba(0,0,0,0.3)',
-        animation: 'slideInRight 0.3s ease',
+        boxShadow: '0 4px 16px rgba(0, 0, 0, 0.18)',
+        transition: 'opacity 0.25s ease',
     });
 
     document.body.appendChild(toast);
 
-    // Hiqe pas 3 sekondave
     setTimeout(() => {
         toast.style.opacity = '0';
-        toast.style.transition = 'opacity 0.3s ease';
-        setTimeout(() => toast.remove(), 300);
-    }, 3000);
+        setTimeout(() => toast.remove(), 250);
+    }, 2800);
 }
 
 /**
@@ -111,5 +105,5 @@ function confirmAction(message) {
  * Gjenero ID unik
  */
 function generateId() {
-    return 'dev_' + Date.now() + '_' + Math.random().toString(36).substr(2, 5);
+    return 'dev_' + Date.now() + '_' + Math.random().toString(36).substring(2, 7);
 }

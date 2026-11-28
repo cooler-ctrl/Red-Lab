@@ -1,7 +1,7 @@
 <?php
 /**
  * RedLab - Visual Network Editor
- * Editori kryesor: Topology + Attack Mode + Defend Mode
+ * Editori kryesor: Design + Attack Mode + Defend Mode
  * Faqe e veçantë, pa sidebar, fullscreen
  */
 
@@ -22,18 +22,12 @@ $pageTitle = 'Network Editor';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= $pageTitle ?> — <?= APP_NAME ?></title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/style.css">
     <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/editor.css">
 </head>
 <body class="editor-page mode-design" id="editorBody">
 
-<!-- ============================================
-     EDITOR TOP BAR
-     ============================================ -->
+<!-- Top Bar -->
 <header class="editor-topbar">
-    <!-- Left: Back, Logo & Project Title -->
     <div class="topbar-section topbar-left">
         <a href="<?= BASE_URL ?>/pages/dashboard.php" class="editor-back" title="Kthehu te Dashboard">
             <i class="fas fa-arrow-left"></i>
@@ -46,18 +40,17 @@ $pageTitle = 'Network Editor';
         <div class="project-name" contenteditable="true" spellcheck="false" id="projectName" title="Kliko për të ndryshuar emrin">Projekt i ri</div>
     </div>
 
-    <!-- Center: Mode Switcher (Design / Attack / Defend) -->
     <div class="topbar-section topbar-center">
         <div class="mode-switcher" id="modeSwitcher">
             <button type="button" class="mode-btn active" data-mode="design" title="Dizajno topologjinë (Tasti 1)">
                 <i class="fas fa-draw-polygon"></i>
                 <span>Design</span>
             </button>
-            <button type="button" class="mode-btn mode-btn-attack" data-mode="attack" title="Simulo sulme (Tasti 2)">
+            <button type="button" class="mode-btn" data-mode="attack" title="Simulo sulme (Tasti 2)">
                 <i class="fas fa-skull-crossbones"></i>
                 <span>Attack Mode</span>
             </button>
-            <button type="button" class="mode-btn mode-btn-defend" data-mode="defend" title="Konfiguro mbrojtje (Tasti 3)">
+            <button type="button" class="mode-btn" data-mode="defend" title="Konfiguro mbrojtje (Tasti 3)">
                 <i class="fas fa-shield-alt"></i>
                 <span>Defend Mode</span>
             </button>
@@ -65,7 +58,6 @@ $pageTitle = 'Network Editor';
         </div>
     </div>
 
-    <!-- Right: Stats & Actions -->
     <div class="topbar-section topbar-right">
         <div class="canvas-stats" id="canvasStats">
             <span title="Pajisje"><i class="fas fa-microchip"></i> <b id="statDevices">0</b></span>
@@ -79,20 +71,16 @@ $pageTitle = 'Network Editor';
     </div>
 </header>
 
-<!-- ============================================
-     EDITOR WORKSPACE
-     ============================================ -->
+<!-- Workspace -->
 <div class="editor-workspace">
 
-    <!-- ========== LEFT PANEL ========== -->
+    <!-- Left Panel -->
     <aside class="editor-panel panel-left" id="panelLeft">
 
-        <!-- ==== DESIGN MODE PANEL ==== -->
-        <div class="panel-content panel-design" data-panel="design">
+        <!-- Design Panel -->
+        <div class="panel-content" data-panel="design">
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-shapes"></i> Pajisjet
-                </div>
+                <div class="panel-section-title">Pajisjet</div>
                 <div class="device-grid">
                     <?php
                     $deviceIcons = [
@@ -113,11 +101,9 @@ $pageTitle = 'Network Editor';
             </div>
 
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-tools"></i> Vegla
-                </div>
+                <div class="panel-section-title">Veglat</div>
                 <div class="tool-buttons">
-                    <button type="button" class="tool-btn" id="toolSelect" data-tool="select" title="Zgjidh & Lëviz">
+                    <button type="button" class="tool-btn" id="toolSelect" data-tool="select" title="Zgjidh dhe lëviz">
                         <i class="fas fa-mouse-pointer"></i>
                         <span>Zgjidh</span>
                     </button>
@@ -133,12 +119,10 @@ $pageTitle = 'Network Editor';
             </div>
         </div>
 
-        <!-- ==== ATTACK MODE PANEL (Red & Black) ==== -->
-        <div class="panel-content panel-attack" data-panel="attack" style="display:none;">
+        <!-- Attack Mode Panel -->
+        <div class="panel-content" data-panel="attack" style="display:none;">
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-crosshairs"></i> Sulmet
-                </div>
+                <div class="panel-section-title">Sulmet</div>
                 <div class="attack-list">
                     <?php
                     $attacks = [
@@ -164,13 +148,11 @@ $pageTitle = 'Network Editor';
             </div>
 
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-sliders-h"></i> Konfigurimi
-                </div>
+                <div class="panel-section-title">Konfigurimi</div>
                 <div class="attack-config" id="attackConfig">
                     <div class="config-placeholder">
                         <i class="fas fa-hand-pointer"></i>
-                        <p>Zgjidh sulmin, pastaj kliko pajisjen burim dhe objektiv në canvas</p>
+                        <p>Zgjidh sulmin, pastaj kliko burimin dhe objektivin në canvas.</p>
                     </div>
                     <form id="attackForm" style="display:none;">
                         <div class="mini-field">
@@ -178,11 +160,11 @@ $pageTitle = 'Network Editor';
                             <input type="text" id="atkType" readonly>
                         </div>
                         <div class="mini-field">
-                            <label>Burim</label>
+                            <label>Burimi</label>
                             <input type="text" id="atkSource" placeholder="Kliko pajisjen..." readonly>
                         </div>
                         <div class="mini-field">
-                            <label>Objektiv</label>
+                            <label>Objektivi</label>
                             <input type="text" id="atkTarget" placeholder="Kliko pajisjen..." readonly>
                         </div>
                         <div class="mini-field">
@@ -202,12 +184,10 @@ $pageTitle = 'Network Editor';
             </div>
         </div>
 
-        <!-- ==== DEFEND MODE PANEL (Blue & Black) ==== -->
-        <div class="panel-content panel-defend" data-panel="defend" style="display:none;">
+        <!-- Defend Mode Panel -->
+        <div class="panel-content" data-panel="defend" style="display:none;">
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-shield-alt"></i> Mbrojtjet
-                </div>
+                <div class="panel-section-title">Mbrojtjet</div>
                 <div class="defense-list">
                     <?php
                     $defenses = [
@@ -237,22 +217,19 @@ $pageTitle = 'Network Editor';
             </div>
 
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-table"></i> Rregullat Aktive
-                </div>
+                <div class="panel-section-title">Rregullat Aktive</div>
                 <div class="rules-mini" id="rulesContainer">
                     <div class="config-placeholder">
                         <i class="fas fa-toggle-off"></i>
-                        <p>Aktivizo një mekanizëm mbrojtjeje</p>
+                        <p>Aktivizo një mekanizëm mbrojtjeje.</p>
                     </div>
                 </div>
             </div>
         </div>
     </aside>
 
-    <!-- ========== CANVAS CENTER ========== -->
+    <!-- Canvas Center -->
     <main class="editor-canvas-area">
-        <!-- Canvas Toolbar -->
         <div class="canvas-toolbar">
             <div class="toolbar-left">
                 <button type="button" class="canvas-tool-btn" id="btnZoomOut" title="Zvogëlo"><i class="fas fa-minus"></i></button>
@@ -261,7 +238,7 @@ $pageTitle = 'Network Editor';
                 <button type="button" class="canvas-tool-btn" id="btnFitView" title="Rivendos Zoom (100%)"><i class="fas fa-expand"></i></button>
                 <div class="toolbar-sep"></div>
                 <span class="canvas-mode-badge" id="canvasModeBadge">
-                    <i class="fas fa-circle"></i> <span>DESIGN MODE</span>
+                    <i class="fas fa-circle"></i> <span>Design</span>
                 </span>
             </div>
             <div class="toolbar-right">
@@ -270,7 +247,6 @@ $pageTitle = 'Network Editor';
             </div>
         </div>
 
-        <!-- The Canvas -->
         <div class="topology-canvas" id="topologyCanvas">
             <div class="canvas-stage" id="canvasStage">
                 <svg class="connections-layer" id="connectionsLayer"></svg>
@@ -287,27 +263,21 @@ $pageTitle = 'Network Editor';
         </div>
     </main>
 
-    <!-- ========== RIGHT PANEL (Properties & Terminal) ========== -->
+    <!-- Right Panel -->
     <aside class="editor-panel panel-right" id="panelRight">
-        <!-- Properties: Empty state -->
         <div class="panel-content props-empty" id="propsEmpty">
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-info-circle"></i> Vetitë
-                </div>
+                <div class="panel-section-title">Vetitë</div>
                 <div class="config-placeholder">
                     <i class="fas fa-mouse-pointer"></i>
-                    <p>Zgjidh një pajisje në canvas</p>
+                    <p>Zgjidh një pajisje në canvas për ta konfiguruar.</p>
                 </div>
             </div>
         </div>
 
-        <!-- Properties: Device selected -->
         <div class="panel-content props-device" id="propsDevice" style="display:none;">
             <div class="panel-section">
-                <div class="panel-section-title">
-                    <i class="fas fa-cog"></i> Vetitë e Pajisjes
-                </div>
+                <div class="panel-section-title">Vetitë e Pajisjes</div>
                 <div class="prop-device-header" id="propDeviceHeader">
                     <div class="prop-device-icon" id="propDevIcon"><i class="fas fa-desktop"></i></div>
                     <div>
@@ -340,10 +310,9 @@ $pageTitle = 'Network Editor';
             </div>
         </div>
 
-        <!-- Terminal Log -->
         <div class="panel-terminal">
             <div class="panel-section-title terminal-title">
-                <span><i class="fas fa-terminal"></i> Log</span>
+                <span>Konsola</span>
                 <button type="button" class="clear-log-btn" id="btnClearLog" title="Pastro log"><i class="fas fa-times"></i></button>
             </div>
             <div class="terminal-output" id="terminalLog"></div>

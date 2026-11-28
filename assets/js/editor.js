@@ -34,39 +34,39 @@
     const $ = (sel) => document.querySelector(sel);
     const $$ = (sel) => document.querySelectorAll(sel);
 
-    const body            = $('#editorBody');
-    const topologyCanvas  = $('#topologyCanvas');
-    const canvasStage     = $('#canvasStage');
-    const devicesLayer    = $('#devicesLayer');
-    const svgLayer        = $('#connectionsLayer');
-    const canvasEmpty     = $('#canvasEmpty');
-    const terminalLog     = $('#terminalLog');
+    const body = $('#editorBody');
+    const topologyCanvas = $('#topologyCanvas');
+    const canvasStage = $('#canvasStage');
+    const devicesLayer = $('#devicesLayer');
+    const svgLayer = $('#connectionsLayer');
+    const canvasEmpty = $('#canvasEmpty');
+    const terminalLog = $('#terminalLog');
     const canvasModeBadge = $('#canvasModeBadge');
-    const zoomLabel       = $('#zoomLabel');
+    const zoomLabel = $('#zoomLabel');
 
     // Stats
-    const statDevices     = $('#statDevices');
-    const statLinks       = $('#statLinks');
+    const statDevices = $('#statDevices');
+    const statLinks = $('#statLinks');
 
     // Properties
-    const propsEmpty      = $('#propsEmpty');
-    const propsDevice     = $('#propsDevice');
+    const propsEmpty = $('#propsEmpty');
+    const propsDevice = $('#propsDevice');
 
     /* =============================================
        ICONS MAP
        ============================================= */
     const DEVICE_ICONS = {
-        router:   'fas fa-route',
-        switch:   'fas fa-exchange-alt',
-        pc:       'fas fa-desktop',
-        server:   'fas fa-server',
+        router: 'fas fa-route',
+        switch: 'fas fa-exchange-alt',
+        pc: 'fas fa-desktop',
+        server: 'fas fa-server',
         firewall: 'fas fa-fire',
     };
 
     const MODE_LABELS = {
-        design: 'DESIGN MODE',
-        attack: 'ATTACK MODE',
-        defend: 'DEFEND MODE',
+        design: 'Design',
+        attack: 'Attack Mode',
+        defend: 'Defend Mode',
     };
 
     /* =============================================
@@ -428,7 +428,7 @@
 
                 devicesLayer.style.cursor =
                     tool === 'connect' ? 'crosshair' :
-                    tool === 'delete'  ? 'not-allowed' : 'default';
+                        tool === 'delete' ? 'not-allowed' : 'default';
             });
         });
 
@@ -499,28 +499,28 @@
         if (state.attackRunning) return;
 
         if (!state.selectedAttack || !state.attackSource || !state.attackTarget) {
-            log('<span class="log-warning">⚠ Zgjidh sulmin, burimin dhe objektivin!</span>');
+            log('<span class="log-warning">Zgjidh sulmin, burimin dhe objektivin.</span>');
             return;
         }
 
         const btn = $('#btnLaunchAttack');
         const severity = $('#atkSeverity').value;
         const atkName = $('#atkType').value;
-        const sevLabels = { low: 'E ULËT', medium: 'MESATARE', high: 'E LARTË', critical: 'KRITIKE' };
+        const sevLabels = { low: 'E ulët', medium: 'Mesatare', high: 'E lartë', critical: 'Kritike' };
 
         state.attackRunning = true;
         if (btn) btn.disabled = true;
 
-        log(`<span class="log-attack">▶ SULM: ${atkName} | ${state.attackSource.name} → ${state.attackTarget.name} (${sevLabels[severity]})</span>`);
+        log(`<span class="log-attack">[SULM] ${atkName} · ${state.attackSource.name} → ${state.attackTarget.name} (${sevLabels[severity]})</span>`);
 
-        setTimeout(() => log(`<span class="log-attack">  ⚡ Po skanohet objektivi...</span>`), 500);
-        setTimeout(() => log(`<span class="log-attack">  ⚡ Po dërgohen paketat simuluese...</span>`), 1200);
+        setTimeout(() => log(`<span class="log-attack">[SCAN] Po skanohet objektivi...</span>`), 500);
+        setTimeout(() => log(`<span class="log-attack">[TX] Po dërgohen paketat simuluese...</span>`), 1200);
         setTimeout(() => {
             const hasDefense = state.activeDefenses.size > 0;
             if (hasDefense) {
-                log(`<span class="log-success">  ✓ SULMI U BLLOKUA — ${state.attackTarget.name} mbrohet nga ${Array.from(state.activeDefenses).join(', ').toUpperCase()}</span>`);
+                log(`<span class="log-success">[BLOCKED] ${state.attackTarget.name} mbrohet nga ${Array.from(state.activeDefenses).join(', ').toUpperCase()}</span>`);
             } else {
-                log(`<span class="log-error">  ✗ SIMULIM PËRFUNDOI — ${state.attackTarget.name} u prek (asnjë mbrojtje aktive)</span>`);
+                log(`<span class="log-error">[DONE] ${state.attackTarget.name} u prek (asnjë mbrojtje aktive)</span>`);
             }
             state.attackRunning = false;
             if (btn) btn.disabled = false;
@@ -540,11 +540,11 @@
                 if (isActive) {
                     state.activeDefenses.add(defType);
                     card.classList.add('active');
-                    log(`<span class="log-defend">🛡 ${defType.toUpperCase()} — AKTIVIZUAR</span>`);
+                    log(`<span class="log-defend">[DEFEND] ${defType.toUpperCase()} u aktivizua</span>`);
                 } else {
                     state.activeDefenses.delete(defType);
                     card.classList.remove('active');
-                    log(`<span class="log-warning">⚠ ${defType.toUpperCase()} — ÇAKTIVIZUAR</span>`);
+                    log(`<span class="log-warning">[DEFEND] ${defType.toUpperCase()} u çaktivizua</span>`);
                 }
 
                 updateRulesPanel();
@@ -575,11 +575,11 @@
         let html = '<table class="rules-mini-table"><thead><tr><th>Rregulla</th><th>Lloji</th><th>Status</th></tr></thead><tbody>';
 
         const rulesData = {
-            firewall:   [['DENY ICMP *',     'deny'],  ['ALLOW TCP 80',  'allow'], ['ALLOW TCP 443', 'allow']],
-            ids:        [['Monito trafikun',  'allow'], ['Alert anomali', 'allow']],
-            ips:        [['Blloko SYN Flood', 'deny'],  ['Blloko brute',  'deny']],
-            acl:        [['Permit 10.0.0/8',  'allow'], ['Deny any any',  'deny']],
-            encryption: [['TLS 1.3 aktiv',    'allow'], ['AES-256',       'allow']],
+            firewall: [['DENY ICMP *', 'deny'], ['ALLOW TCP 80', 'allow'], ['ALLOW TCP 443', 'allow']],
+            ids: [['Monito trafikun', 'allow'], ['Alert anomali', 'allow']],
+            ips: [['Blloko SYN Flood', 'deny'], ['Blloko brute', 'deny']],
+            acl: [['Permit 10.0.0/8', 'allow'], ['Deny any any', 'deny']],
+            encryption: [['TLS 1.3 aktiv', 'allow'], ['AES-256', 'allow']],
         };
 
         state.activeDefenses.forEach(def => {
@@ -626,7 +626,7 @@
                 defenses: Array.from(state.activeDefenses),
             };
             console.log('RedLab Save:', data);
-            log('<span class="log-success">✓ Projekti u ruajt lokalisht</span>');
+            log('<span class="log-success">[OK] Projekti u ruajt lokalisht</span>');
             if (typeof showToast === 'function') {
                 showToast('Projekti u ruajt!', 'success');
             }
@@ -711,7 +711,7 @@
        ============================================= */
     function updateStats() {
         if (statDevices) statDevices.textContent = state.devices.length;
-        if (statLinks)   statLinks.textContent = state.connections.length;
+        if (statLinks) statLinks.textContent = state.connections.length;
     }
 
     function log(html) {
