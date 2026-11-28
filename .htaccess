@@ -1,0 +1,16 @@
+# RedLab - Deny direct access to sensitive files
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Blloko qasjen në skedarët e konfigurimit
+    RewriteRule ^config/ - [F,L]
+    RewriteRule ^includes/ - [F,L]
+    RewriteRule ^database/ - [F,L]
+</IfModule>
+
+# Disable directory listing
+Options -Indexes
+
+# PHP settings
+php_value session.cookie_httponly 1
+php_value session.use_only_cookies 1
