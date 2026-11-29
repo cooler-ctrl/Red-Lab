@@ -15,9 +15,19 @@ define('ROOT_PATH', dirname(__DIR__));
 // Faqet e navigimit
 define('NAV_ITEMS', [
     'dashboard' => [
-        'title' => 'Dashboard',
+        'title' => 'Përmbledhje',
         'icon'  => 'fas fa-tachometer-alt',
         'url'   => BASE_URL . '/pages/dashboard.php',
+    ],
+    'mission' => [
+        'title' => 'Mission',
+        'icon'  => 'fas fa-crosshairs',
+        'url'   => BASE_URL . '/pages/mission.php',
+    ],
+    'academy' => [
+        'title' => 'Academy',
+        'icon'  => 'fas fa-graduation-cap',
+        'url'   => BASE_URL . '/pages/academy.php',
     ],
     'editor' => [
         'title' => 'Network Editor',

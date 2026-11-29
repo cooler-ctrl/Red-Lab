@@ -23,7 +23,8 @@ $user = getCurrentUser();
         <ul>
             <?php foreach (NAV_ITEMS as $key => $item): ?>
                 <li>
-                    <a href="<?= $item['url'] ?>" class="nav-link <?= $currentPage === $key ? 'active' : '' ?>"
+                    <?php $isCurrent = $currentPage === $key || ($key === 'academy' && $currentPage === 'academy_quiz'); ?>
+                    <a href="<?= $item['url'] ?>" class="nav-link <?= $isCurrent ? 'active' : '' ?>"
                         title="<?= $item['title'] ?>">
                         <i class="<?= $item['icon'] ?>"></i>
                         <span><?= $item['title'] ?></span>

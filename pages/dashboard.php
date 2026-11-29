@@ -4,7 +4,7 @@
  * Faqja kryesore pas hyrjes (e ndarë nga editori vizual)
  */
 
-$pageTitle = 'Dashboard';
+$pageTitle = 'Përmbledhje';
 require_once __DIR__ . '/../includes/header.php';
 requireLogin();
 
@@ -58,7 +58,7 @@ require_once __DIR__ . '/../includes/navbar.php';
             <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
                 <i class="fas fa-bars"></i>
             </button>
-            <h1 class="page-title">Dashboard</h1>
+            <h1 class="page-title">Përmbledhje</h1>
         </div>
         <div class="topbar-right">
             <span class="greeting">Përshëndetje, <strong><?= htmlspecialchars($user['full_name'] ?: $user['username']) ?></strong></span>
@@ -122,8 +122,8 @@ require_once __DIR__ . '/../includes/navbar.php';
                                 <i class="fas fa-network-wired"></i>
                             </div>
                             <div class="cta-text">
-                                <h3>Visual Network Editor</h3>
-                                <p>Ndërto topologji me routerë, switch-e dhe PC, dhe kalo menjëherë mes modaliteteve Attack dhe Defend në një hapësirë pune të dedikuar.</p>
+                                <h3>Editori i rrjetit</h3>
+                                <p>Ndërto një topologji me routerë, switch-e dhe kompjuterë. Kalo mes modaliteteve Design, Attack dhe Defend për ta shqyrtuar rrjetin nga këndvështrime të ndryshme.</p>
                             </div>
                         </div>
 
@@ -140,7 +140,7 @@ require_once __DIR__ . '/../includes/navbar.php';
                         </div>
 
                         <a href="<?= BASE_URL ?>/pages/editor.php" class="btn btn-primary btn-cta">
-                            Hap Editorin Vizual
+                            Hap editorin e rrjetit
                         </a>
                     </div>
                 </div>
