@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedLab Architecture &amp; Database Diagrams</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            line-height: 1.5;
+        }
+        .wrap {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 36px 24px 64px;
+        }
+        header {
+            margin-bottom: 32px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #cbd5e1;
+        }
+        h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+            letter-spacing: -0.02em;
+        }
+        .lead {
+            margin: 0;
+            color: #475569;
+            font-size: 15px;
+        }
+        .grid {
+            display: grid;
+            gap: 28px;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+        }
+        .card-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 16px 20px;
+            background: #f1f5f9;
+            border-bottom: 1px solid #cbd5e1;
+        }
+        .card-head h2 {
+            margin: 0 0 2px;
+            font-size: 18px;
+        }
+        .card-head p {
+            margin: 0;
+            font-size: 13.5px;
+            color: #475569;
+        }
+        .actions {
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 13.5px;
+            font-weight: 600;
+            text-decoration: none;
+            border: 1px solid #1e293b;
+            transition: background 0.15s ease;
+        }
+        .btn-primary {
+            background: #0f172a;
+            color: #ffffff;
+        }
+        .btn-primary:hover { background: #1e293b; }
+        .btn-secondary {
+            background: #ffffff;
+            color: #0f172a;
+        }
+        .btn-secondary:hover { background: #e2e8f0; }
+        .preview {
+            padding: 20px;
+            background: #ffffff;
+            text-align: center;
+        }
+        .preview img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <h1>RedLab — Presentation Diagrams (UML &amp; Database ERD)</h1>
+            <p class="lead">Download high-resolution PNG files for PowerPoint/Google Slides or SVG vector files for crisp PDF/report printing.</p>
+        </header>
+
+        <div class="grid">
+            <article class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>1. UML Use Case Diagram</h2>
+                        <p>Who uses RedLab (Student &amp; Admin) and what current + planned features exist.</p>
+                    </div>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="redlab-uml-usecase.png" download="redlab-uml-usecase.png">Download PNG</a>
+                        <a class="btn btn-secondary" href="redlab-uml-usecase.svg" download="redlab-uml-usecase.svg">Download SVG</a>
+                    </div>
+                </div>
+                <div class="preview">
+                    <img src="redlab-uml-usecase.png" alt="RedLab UML Use Case Diagram">
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>2. UML Sequence Diagram (How the App Works)</h2>
+                        <p>Step-by-step flow from login and topology design through Web Proxy / Terminal testing, Defense, and saving.</p>
+                    </div>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="redlab-uml-sequence.png" download="redlab-uml-sequence.png">Download PNG</a>
+                        <a class="btn btn-secondary" href="redlab-uml-sequence.svg" download="redlab-uml-sequence.svg">Download SVG</a>
+                    </div>
+                </div>
+                <div class="preview">
+                    <img src="redlab-uml-sequence.png" alt="RedLab UML Sequence Diagram">
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>3. UML Class Diagram</h2>
+                        <p>Application classes, attributes, methods, and relationships (including Wired vs. Wireless inheritance).</p>
+                    </div>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="redlab-uml-class.png" download="redlab-uml-class.png">Download PNG</a>
+                        <a class="btn btn-secondary" href="redlab-uml-class.svg" download="redlab-uml-class.svg">Download SVG</a>
+                    </div>
+                </div>
+                <div class="preview">
+                    <img src="redlab-uml-class.png" alt="RedLab UML Class Diagram">
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>4. MySQL Database ERD</h2>
+                        <p>Current schema (solid), extended tables (blue), and planned tables (dashed amber) in Crow's Foot notation.</p>
+                    </div>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="redlab-database-erd.png" download="redlab-database-erd.png">Download PNG</a>
+                        <a class="btn btn-secondary" href="redlab-database-erd.svg" download="redlab-database-erd.svg">Download SVG</a>
+                    </div>
+                </div>
+                <div class="preview">
+                    <img src="redlab-database-erd.png" alt="RedLab MySQL Database ERD">
+                </div>
+            </article>
+        </div>
+    </div>
+</body>
+</html>
