@@ -1,6 +1,6 @@
 -- =============================================
 -- RedLab Database Schema
--- Platforma për Simulimin e Rrjeteve & Cybersecurity
+-- Network Simulation & Cybersecurity Platform
 -- =============================================
 
 CREATE DATABASE IF NOT EXISTS redlab
@@ -10,7 +10,7 @@ CREATE DATABASE IF NOT EXISTS redlab
 USE redlab;
 
 -- =============================================
--- Tabela: users (Përdoruesit e platformës)
+-- Table: users (Platform accounts)
 -- =============================================
 CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS users (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Tabela: projects (Projektet e simulimit)
+-- Table: projects (Simulation projects)
 -- =============================================
 CREATE TABLE IF NOT EXISTS projects (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS projects (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Tabela: devices (Pajisjet në topologji)
+-- Table: devices (Topology nodes)
 -- =============================================
 CREATE TABLE IF NOT EXISTS devices (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -59,7 +59,7 @@ CREATE TABLE IF NOT EXISTS devices (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Tabela: connections (Lidhjet mes pajisjeve)
+-- Table: connections (Links between devices)
 -- =============================================
 CREATE TABLE IF NOT EXISTS connections (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -75,7 +75,7 @@ CREATE TABLE IF NOT EXISTS connections (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Tabela: attack_logs (Regjistrat e sulmeve)
+-- Table: attack_logs (Simulated attack logs)
 -- =============================================
 CREATE TABLE IF NOT EXISTS attack_logs (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -93,7 +93,7 @@ CREATE TABLE IF NOT EXISTS attack_logs (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Tabela: defense_rules (Rregullat e mbrojtjes)
+-- Table: defense_rules (Configured defenses)
 -- =============================================
 CREATE TABLE IF NOT EXISTS defense_rules (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -109,7 +109,7 @@ CREATE TABLE IF NOT EXISTS defense_rules (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Tabela: activity_log (Aktivitetet e përdoruesit)
+-- Table: activity_log (User activity audit trail)
 -- =============================================
 CREATE TABLE IF NOT EXISTS activity_log (
     id INT AUTO_INCREMENT PRIMARY KEY,

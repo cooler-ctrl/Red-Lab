@@ -1,12 +1,12 @@
 <?php
 /**
- * RedLab - Funksionet e Autentikimit
+ * RedLab - Authentication Helpers
  */
 
 require_once __DIR__ . '/../config/database.php';
 
 /**
- * Fillo sesionin nëse nuk ka filluar
+ * Start the PHP session if not already active
  */
 function startSession(): void
 {
@@ -16,7 +16,7 @@ function startSession(): void
 }
 
 /**
- * Kontrollo nëse përdoruesi është i loguar
+ * Check if a user is currently signed in
  */
 function isLoggedIn(): bool
 {
@@ -25,7 +25,7 @@ function isLoggedIn(): bool
 }
 
 /**
- * Merr të dhënat e përdoruesit aktual
+ * Fetch the currently signed-in user record
  */
 function getCurrentUser(): ?array
 {
@@ -40,7 +40,7 @@ function getCurrentUser(): ?array
 }
 
 /**
- * Login i përdoruesit
+ * Sign in a user by username or email
  */
 function loginUser(string $username, string $password): array
 {
@@ -50,56 +50,51 @@ function loginUser(string $username, string $password): array
     $user = $stmt->fetch();
 
     if (!$user || !password_verify($password, $user['password'])) {
-        return ['success' => false, 'message' => 'Emri i përdoruesit ose fjalëkalimi janë gabim.'];
+        return ['success' => false, 'message' => 'Invalid username or password.'];
     }
 
-    // Fillo sesionin
     startSession();
     $_SESSION['user_id'] = $user['id'];
     $_SESSION['username'] = $user['username'];
     $_SESSION['role'] = $user['role'];
 
-    // Përditëso kohën e hyrjes së fundit
     $update = $pdo->prepare("UPDATE users SET last_login = NOW() WHERE id = ?");
     $update->execute([$user['id']]);
 
-    // Regjistro aktivitetin
-    logActivity($user['id'], 'login', 'Hyrje e suksesshme');
+    logActivity($user['id'], 'login', 'Signed in successfully');
 
-    return ['success' => true, 'message' => 'Hyrja u krye me sukses!'];
+    return ['success' => true, 'message' => 'Signed in successfully!'];
 }
 
 /**
- * Regjistro përdorues të ri
+ * Register a new user account
  */
 function registerUser(string $username, string $email, string $password, string $fullName = ''): array
 {
     $pdo = getDBConnection();
 
-    // Kontrollo nëse ekziston
     $stmt = $pdo->prepare("SELECT id FROM users WHERE username = ? OR email = ?");
     $stmt->execute([$username, $email]);
     if ($stmt->fetch()) {
-        return ['success' => false, 'message' => 'Ky emër përdoruesi ose email është i zënë.'];
+        return ['success' => false, 'message' => 'That username or email is already taken.'];
     }
 
-    // Krijo përdoruesin
     $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
     $stmt = $pdo->prepare("INSERT INTO users (username, email, password, full_name) VALUES (?, ?, ?, ?)");
     $stmt->execute([$username, $email, $hashedPassword, $fullName]);
 
-    return ['success' => true, 'message' => 'Regjistrimi u krye me sukses! Mund të hyni tani.'];
+    return ['success' => true, 'message' => 'Registration successful! You can now sign in.'];
 }
 
 /**
- * Logout
+ * Sign out the current user
  */
 function logoutUser(): void
 {
     startSession();
 
     if (isset($_SESSION['user_id'])) {
-        logActivity($_SESSION['user_id'], 'logout', 'Dalja nga sistemi');
+        logActivity($_SESSION['user_id'], 'logout', 'Signed out');
     }
 
     session_unset();
@@ -107,7 +102,7 @@ function logoutUser(): void
 }
 
 /**
- * Kërko autentikim - ridrejto në login nëse nuk je i loguar
+ * Require authentication; redirect to login if unauthenticated
  */
 function requireLogin(): void
 {
@@ -118,7 +113,7 @@ function requireLogin(): void
 }
 
 /**
- * Regjistro aktivitetin e përdoruesit
+ * Record a user activity entry
  */
 function logActivity(int $userId, string $action, string $details = ''): void
 {

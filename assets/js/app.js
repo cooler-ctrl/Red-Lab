@@ -1,6 +1,6 @@
 /**
  * RedLab - Main Application JavaScript
- * Funksionalitete të përgjithshme
+ * General UI utilities
  */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -53,7 +53,7 @@ function initSidebar() {
    ============================================= */
 
 /**
- * Shfaq një njoftim toast minimal
+ * Show a minimal toast notification
  */
 function showToast(message, type = 'info') {
     const toast = document.createElement('div');
@@ -95,14 +95,14 @@ function showToast(message, type = 'info') {
 }
 
 /**
- * Konfirmo veprimin
+ * Confirm an action
  */
 function confirmAction(message) {
     return confirm(message);
 }
 
 /**
- * Gjenero ID unik
+ * Generate a unique ID
  */
 function generateId() {
     return 'dev_' + Date.now() + '_' + Math.random().toString(36).substring(2, 7);

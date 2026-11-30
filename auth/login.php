@@ -1,6 +1,6 @@
 <?php
 /**
- * RedLab - Faqja e Hyrjes (Login)
+ * RedLab - Sign In Page
  */
 
 require_once __DIR__ . '/../config/constants.php';
@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $password = $_POST['password'] ?? '';
 
     if (empty($username) || empty($password)) {
-        $error = 'Plotëso të gjitha fushat.';
+        $error = 'Please fill in all fields.';
     } else {
         $result = loginUser($username, $password);
         if ($result['success']) {
@@ -31,26 +31,27 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-$pageTitle = 'Hyrja';
+$pageTitle = 'Sign In';
 ?>
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= $pageTitle ?> — <?= APP_NAME ?></title>
-    <script src="<?= BASE_URL ?>/assets/js/theme.js"></script>
+    <link rel="icon" type="image/png" href="<?= APP_ICON ?>">
+    <script src="<?= BASE_URL ?>/assets/js/theme.js?v=<?= filemtime(ROOT_PATH . '/assets/js/theme.js') ?>"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/style.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/style.css?v=<?= filemtime(ROOT_PATH . '/assets/css/style.css') ?>">
 </head>
 <body class="auth-page">
 
 <div class="auth-shell">
     <div class="auth-header">
         <div class="auth-mark">
-            <i class="fas fa-flask"></i>
+            <img src="<?= APP_ICON ?>" alt="<?= APP_NAME ?>" width="36" height="36" class="brand-logo-img">
         </div>
-        <h1>Hyr në <?= APP_NAME ?></h1>
+        <h1>Sign in to <?= APP_NAME ?></h1>
         <p class="auth-subtitle"><?= APP_TAGLINE ?></p>
     </div>
 
@@ -65,37 +66,37 @@ $pageTitle = 'Hyrja';
         <?php if ($success): ?>
             <div class="alert alert-success">
                 <i class="fas fa-check-circle"></i>
-                <span>Regjistrimi u krye me sukses. Hyni më poshtë.</span>
+                <span>Registration complete. Sign in below.</span>
             </div>
         <?php endif; ?>
 
         <form method="POST" action="" class="auth-form">
             <div class="form-group">
-                <label for="username">Emri i përdoruesit ose Email</label>
+                <label for="username">Username or Email</label>
                 <input type="text" id="username" name="username"
-                       placeholder="p.sh. admin"
+                       placeholder="e.g. admin"
                        value="<?= htmlspecialchars($_POST['username'] ?? '') ?>"
                        required autofocus>
             </div>
 
             <div class="form-group">
-                <label for="password">Fjalëkalimi</label>
+                <label for="password">Password</label>
                 <div class="password-input">
                     <input type="password" id="password" name="password"
-                           placeholder="Shkruaj fjalëkalimin"
+                           placeholder="Enter your password"
                            required>
-                    <button type="button" class="toggle-password" onclick="togglePassword('password')" aria-label="Shfaq fjalëkalimin">
+                    <button type="button" class="toggle-password" onclick="togglePassword('password')" aria-label="Show password">
                         <i class="fas fa-eye"></i>
                     </button>
                 </div>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-block">Vazhdo</button>
+            <button type="submit" class="btn btn-primary btn-block">Continue</button>
         </form>
     </div>
 
     <div class="auth-footer">
-        Nuk ke llogari? <a href="<?= BASE_URL ?>/auth/register.php">Krijo një llogari</a>
+        Don't have an account? <a href="<?= BASE_URL ?>/auth/register.php">Create an account</a>
     </div>
 </div>
 

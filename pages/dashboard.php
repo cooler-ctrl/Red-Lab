@@ -1,17 +1,17 @@
 <?php
 /**
  * RedLab - Dashboard
- * Faqja kryesore pas hyrjes (e ndarë nga editori vizual)
+ * Main landing page after sign-in (separate from the visual editor)
  */
 
-$pageTitle = 'Përmbledhje';
+$pageTitle = 'Dashboard';
 require_once __DIR__ . '/../includes/header.php';
 requireLogin();
 
 $user = getCurrentUser();
 $pdo = getDBConnection();
 
-// Merr statistikat nga databaza
+// Fetch statistics from database
 $stats = [
     'projects' => 0,
     'devices'  => 0,
@@ -36,17 +36,17 @@ try {
     $stmt->execute([$_SESSION['user_id']]);
     $stats['defenses'] = $stmt->fetchColumn();
 } catch (Exception $e) {
-    // Statistikat mbeten 0 nëse ka gabim
+    // Keep zeroed stats on error
 }
 
-// Merr aktivitetin e fundit
+// Fetch recent activity
 $recentActivity = [];
 try {
     $stmt = $pdo->prepare("SELECT action, details, created_at FROM activity_log WHERE user_id = ? ORDER BY created_at DESC LIMIT 6");
     $stmt->execute([$_SESSION['user_id']]);
     $recentActivity = $stmt->fetchAll();
 } catch (Exception $e) {
-    // Lista mbetet bosh
+    // Leave activity empty on error
 }
 
 require_once __DIR__ . '/../includes/navbar.php';
@@ -55,15 +55,15 @@ require_once __DIR__ . '/../includes/navbar.php';
 <main class="main-content">
     <div class="topbar">
         <div class="topbar-left">
-            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
                 <i class="fas fa-bars"></i>
             </button>
-            <h1 class="page-title">Përmbledhje</h1>
+            <h1 class="page-title">Dashboard</h1>
         </div>
         <div class="topbar-right">
-            <span class="greeting">Përshëndetje, <strong><?= htmlspecialchars($user['full_name'] ?: $user['username']) ?></strong></span>
+            <span class="greeting">Welcome, <strong><?= htmlspecialchars($user['full_name'] ?: $user['username']) ?></strong></span>
             <a href="<?= BASE_URL ?>/pages/editor.php" class="btn btn-sm btn-primary">
-                Hap Editorin
+                Open Editor
             </a>
         </div>
     </div>
@@ -73,7 +73,7 @@ require_once __DIR__ . '/../includes/navbar.php';
         <div class="stats-grid">
             <div class="stat-card">
                 <div class="stat-info">
-                    <span class="stat-label">Projekte</span>
+                    <span class="stat-label">Projects</span>
                     <span class="stat-number"><?= $stats['projects'] ?></span>
                 </div>
                 <div class="stat-icon stat-icon-neutral">
@@ -83,7 +83,7 @@ require_once __DIR__ . '/../includes/navbar.php';
 
             <div class="stat-card">
                 <div class="stat-info">
-                    <span class="stat-label">Pajisje</span>
+                    <span class="stat-label">Devices</span>
                     <span class="stat-number"><?= $stats['devices'] ?></span>
                 </div>
                 <div class="stat-icon stat-icon-green">
@@ -93,7 +93,7 @@ require_once __DIR__ . '/../includes/navbar.php';
 
             <div class="stat-card">
                 <div class="stat-info">
-                    <span class="stat-label">Sulme</span>
+                    <span class="stat-label">Attacks</span>
                     <span class="stat-number"><?= $stats['attacks'] ?></span>
                 </div>
                 <div class="stat-icon stat-icon-red">
@@ -103,7 +103,7 @@ require_once __DIR__ . '/../includes/navbar.php';
 
             <div class="stat-card">
                 <div class="stat-info">
-                    <span class="stat-label">Mbrojtje</span>
+                    <span class="stat-label">Defenses</span>
                     <span class="stat-number"><?= $stats['defenses'] ?></span>
                 </div>
                 <div class="stat-icon stat-icon-blue">
@@ -122,8 +122,8 @@ require_once __DIR__ . '/../includes/navbar.php';
                                 <i class="fas fa-network-wired"></i>
                             </div>
                             <div class="cta-text">
-                                <h3>Editori i rrjetit</h3>
-                                <p>Ndërto një topologji me routerë, switch-e dhe kompjuterë. Kalo mes modaliteteve Design, Attack dhe Defend për ta shqyrtuar rrjetin nga këndvështrime të ndryshme.</p>
+                                <h3>Network Editor</h3>
+                                <p>Build a topology with routers, switches, and PCs. Switch between Design, Attack, and Defend modes to inspect the network from every angle.</p>
                             </div>
                         </div>
 
@@ -140,7 +140,7 @@ require_once __DIR__ . '/../includes/navbar.php';
                         </div>
 
                         <a href="<?= BASE_URL ?>/pages/editor.php" class="btn btn-primary btn-cta">
-                            Hap editorin e rrjetit
+                            Open Network Editor
                         </a>
                     </div>
                 </div>
@@ -148,13 +148,13 @@ require_once __DIR__ . '/../includes/navbar.php';
 
             <div class="card">
                 <div class="card-header">
-                    <h3>Aktiviteti i Fundit</h3>
+                    <h3>Recent Activity</h3>
                 </div>
                 <div class="card-body">
                     <?php if (empty($recentActivity)): ?>
                         <div class="empty-state">
                             <i class="fas fa-inbox"></i>
-                            <p>Asnjë aktivitet ende.</p>
+                            <p>No activity yet.</p>
                         </div>
                     <?php else: ?>
                         <ul class="activity-list">
@@ -164,7 +164,7 @@ require_once __DIR__ . '/../includes/navbar.php';
                                         <span class="activity-action"><?= htmlspecialchars($activity['action']) ?></span>
                                         <span class="activity-details"><?= htmlspecialchars($activity['details']) ?></span>
                                     </div>
-                                    <span class="activity-time"><?= date('d/m H:i', strtotime($activity['created_at'])) ?></span>
+                                    <span class="activity-time"><?= date('M j, H:i', strtotime($activity['created_at'])) ?></span>
                                 </li>
                             <?php endforeach; ?>
                         </ul>

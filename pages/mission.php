@@ -25,10 +25,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if (!redlabValidCsrfToken($_POST['csrf_token'] ?? null)) {
         http_response_code(400);
-        $error = 'Sesioni i formularit skadoi. Rifresko faqen dhe provo përsëri.';
+        $error = 'Form session expired. Refresh the page and try again.';
     } elseif (!$postedMission) {
         http_response_code(404);
-        $error = 'Misioni nuk u gjet.';
+        $error = 'Mission not found.';
     } else {
         $progress = redlabLoadMissionProgress($pdo, $userId);
         $current = $progress[$postedSlug] ?? ['status' => 'not_started', 'completed_steps' => []];
@@ -37,7 +37,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             if ($current['status'] !== 'completed') {
                 redlabSaveMissionProgress($pdo, $userId, $postedSlug, 'in_progress', $current['completed_steps']);
             }
-            $_SESSION['redlab_learning_flash'] = ['type' => 'success', 'message' => 'Misioni u nis. Mund të plotësosh hapat kur të jesh gati.'];
+            $_SESSION['redlab_learning_flash'] = ['type' => 'success', 'message' => 'Mission started. Check off steps as you complete them.'];
         } elseif ($action === 'save_steps') {
             $allowedSteps = array_column($postedMission['steps'], 'id');
             $submitted = $_POST['completed_steps'] ?? [];
@@ -48,10 +48,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             redlabSaveMissionProgress($pdo, $userId, $postedSlug, $status, $completedSteps);
             $_SESSION['redlab_learning_flash'] = [
                 'type' => 'success',
-                'message' => $status === 'completed' ? 'Skenari u shënua i përfunduar.' : 'Përparimi i misionit u ruajt.',
+                'message' => $status === 'completed' ? 'Scenario marked as completed.' : 'Mission progress saved.',
             ];
         } else {
-            $error = 'Veprimi nuk u njoh.';
+            $error = 'Unknown action.';
         }
 
         if ($error === '') {
@@ -84,7 +84,7 @@ if ($selectedCategory !== '') {
 <main class="main-content">
     <div class="topbar">
         <div class="topbar-left">
-            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Hap menunë"><i class="fas fa-bars"></i></button>
+            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
             <h1 class="page-title"><?= $selectedMission ? 'Mission Details' : 'Mission' ?></h1>
         </div>
         <div class="topbar-right">
@@ -108,9 +108,9 @@ if ($selectedCategory !== '') {
             $completedCount = count($completedStepIds);
             $totalSteps = count($selectedMission['steps']);
             $percent = $totalSteps > 0 ? (int) round(($completedCount / $totalSteps) * 100) : 0;
-            $statusLabels = ['not_started' => 'Nuk ka nisur', 'in_progress' => 'Në vazhdim', 'completed' => 'Përfunduar'];
+            $statusLabels = ['not_started' => 'Not started', 'in_progress' => 'In progress', 'completed' => 'Completed'];
             ?>
-            <a href="<?= BASE_URL ?>/pages/mission.php" class="module-back-link"><i class="fas fa-arrow-left"></i> Të gjitha misionet</a>
+            <a href="<?= BASE_URL ?>/pages/mission.php" class="module-back-link"><i class="fas fa-arrow-left"></i> All missions</a>
             <header class="module-page-heading detail-heading">
                 <div>
                     <div class="module-eyebrow">MISSION · <?= htmlspecialchars(strtoupper($selectedMission['category'])) ?></div>
@@ -125,17 +125,17 @@ if ($selectedCategory !== '') {
 
             <div class="mission-simulation-note" role="note">
                 <i class="fas fa-circle-info"></i>
-                <span>Skenar edukativ me infrastrukturë dhe evidencë fiktive. Nuk kryhen skanime apo veprime mbi sisteme reale.</span>
+                <span>Educational scenario using fictional infrastructure and evidence. No scans or actions are performed against real systems.</span>
             </div>
 
             <div class="module-detail-grid">
                 <div class="module-detail-main">
                     <section class="module-panel">
-                        <div class="module-section-heading"><span class="section-index">01</span><div><h3>Skenari</h3><p>Konteksti dhe evidenca e parapërgatitur</p></div></div>
+                        <div class="module-section-heading"><span class="section-index">01</span><div><h3>Scenario</h3><p>Background and pre-collected evidence</p></div></div>
                         <p class="body-copy"><?= htmlspecialchars($selectedMission['scenario']) ?></p>
                         <div class="table-scroll">
                             <table class="evidence-table">
-                                <thead><tr><th>Aset fiktiv</th><th>Vëzhgim i simuluar</th><th>Pikë për shqyrtim</th></tr></thead>
+                                <thead><tr><th>Fictional Asset</th><th>Simulated Observation</th><th>Review Point</th></tr></thead>
                                 <tbody>
                                     <?php foreach ($selectedMission['evidence'] as $row): ?>
                                         <tr>
@@ -150,7 +150,7 @@ if ($selectedCategory !== '') {
                     </section>
 
                     <section class="module-panel">
-                        <div class="module-section-heading"><span class="section-index">02</span><div><h3>Objektivat e të nxënit</h3><p>Aftësitë që ky skenar praktikson</p></div></div>
+                        <div class="module-section-heading"><span class="section-index">02</span><div><h3>Learning Objectives</h3><p>Skills practiced in this scenario</p></div></div>
                         <ul class="objective-list">
                             <?php foreach ($selectedMission['objectives'] as $objective): ?>
                                 <li><i class="fas fa-check"></i><span><?= htmlspecialchars($objective) ?></span></li>
@@ -159,14 +159,14 @@ if ($selectedCategory !== '') {
                     </section>
 
                     <section class="module-panel">
-                        <div class="module-section-heading"><span class="section-index">03</span><div><h3>Hapat e misionit</h3><p>Shqyrto evidencën dhe regjistro detyrat edukative</p></div></div>
+                        <div class="module-section-heading"><span class="section-index">03</span><div><h3>Mission Steps</h3><p>Review the evidence and record your progress</p></div></div>
                         <?php if ($missionProgress['status'] === 'not_started'): ?>
-                            <p class="body-copy">Nise misionin për të shënuar hapat e përfunduar. Përgjigjet mbështeten vetëm në skenarin fiktiv më sipër.</p>
+                            <p class="body-copy">Start the mission to track completed steps. All tasks rely strictly on the fictional scenario above.</p>
                             <form method="post" class="module-form-action">
                                 <input type="hidden" name="csrf_token" value="<?= htmlspecialchars(redlabCsrfToken()) ?>">
                                 <input type="hidden" name="mission_slug" value="<?= htmlspecialchars($missionSlug) ?>">
                                 <input type="hidden" name="action" value="start">
-                                <button type="submit" class="btn btn-primary"><i class="fas fa-play"></i> Nise misionin</button>
+                                <button type="submit" class="btn btn-primary"><i class="fas fa-play"></i> Start Mission</button>
                             </form>
                         <?php else: ?>
                             <form method="post" class="mission-steps-form">
@@ -182,7 +182,7 @@ if ($selectedCategory !== '') {
                                         </label>
                                     <?php endforeach; ?>
                                 </div>
-                                <button type="submit" class="btn btn-primary"><i class="fas fa-floppy-disk"></i> Ruaj përparimin</button>
+                                <button type="submit" class="btn btn-primary"><i class="fas fa-floppy-disk"></i> Save Progress</button>
                             </form>
                         <?php endif; ?>
                     </section>
@@ -190,46 +190,46 @@ if ($selectedCategory !== '') {
 
                 <aside class="module-detail-side">
                     <section class="module-panel progress-panel">
-                        <div class="module-section-heading"><div><h3>Përparimi</h3><p>Statusi i këtij misioni</p></div><span class="status-badge status-<?= htmlspecialchars($missionProgress['status']) ?>"><?= htmlspecialchars($statusLabels[$missionProgress['status']] ?? 'Nuk ka nisur') ?></span></div>
-                        <div class="progress-copy"><strong><?= $percent ?>%</strong><span><?= $completedCount ?> nga <?= $totalSteps ?> hapa</span></div>
-                        <div class="progress-track" role="progressbar" aria-label="Përparimi i misionit" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<?= $percent ?>"><span style="width: <?= $percent ?>%"></span></div>
+                        <div class="module-section-heading"><div><h3>Progress</h3><p>Mission status</p></div><span class="status-badge status-<?= htmlspecialchars($missionProgress['status']) ?>"><?= htmlspecialchars($statusLabels[$missionProgress['status']] ?? 'Not started') ?></span></div>
+                        <div class="progress-copy"><strong><?= $percent ?>%</strong><span><?= $completedCount ?> of <?= $totalSteps ?> steps</span></div>
+                        <div class="progress-track" role="progressbar" aria-label="Mission progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<?= $percent ?>"><span style="width: <?= $percent ?>%"></span></div>
                         <div class="mission-meta-list">
-                            <div><span>Kategoria</span><strong><?= htmlspecialchars($selectedMission['category']) ?></strong></div>
-                            <div><span>Niveli</span><strong><?= htmlspecialchars($selectedMission['difficulty']) ?></strong></div>
-                            <div><span>Kohëzgjatja</span><strong><?= htmlspecialchars($selectedMission['duration']) ?></strong></div>
+                            <div><span>Category</span><strong><?= htmlspecialchars($selectedMission['category']) ?></strong></div>
+                            <div><span>Difficulty</span><strong><?= htmlspecialchars($selectedMission['difficulty']) ?></strong></div>
+                            <div><span>Duration</span><strong><?= htmlspecialchars($selectedMission['duration']) ?></strong></div>
                         </div>
                     </section>
                     <section class="module-panel related-panel">
-                        <div class="module-section-heading"><div><h3>Vazhdo të mësosh</h3><p>Materialet e Academy lidhen me këtë temë</p></div></div>
-                        <a class="text-link" href="<?= BASE_URL ?>/pages/academy.php"><span>Hap Academy</span><i class="fas fa-arrow-right"></i></a>
+                        <div class="module-section-heading"><div><h3>Keep Learning</h3><p>Academy lessons cover related topics</p></div></div>
+                        <a class="text-link" href="<?= BASE_URL ?>/pages/academy.php"><span>Open Academy</span><i class="fas fa-arrow-right"></i></a>
                     </section>
                 </aside>
             </div>
         <?php else: ?>
             <header class="module-page-heading">
                 <div>
-                    <div class="module-eyebrow">REDLAB · PRAKTIKË E KONTROLLUAR</div>
+                    <div class="module-eyebrow">REDLAB · CONTROLLED PRACTICE</div>
                     <h2>Missions</h2>
-                    <p>Shqyrto skenarë të sigurt, analizo evidencën fiktive dhe regjistro përparimin tënd.</p>
+                    <p>Explore safe scenarios, analyze fictional evidence, and track your progress.</p>
                 </div>
-                <div class="module-heading-meta"><span class="module-summary-count"><strong><?= count($missions) ?></strong> skenarë mësimorë</span></div>
+                <div class="module-heading-meta"><span class="module-summary-count"><strong><?= count($missions) ?></strong> learning scenarios</span></div>
             </header>
 
             <section class="learning-path-strip">
                 <div class="path-icon"><i class="fas fa-shield-halved"></i></div>
-                <div class="path-copy"><span class="module-eyebrow">LABORATOR EDUKATIV</span><h3>Analizo. Vlerëso. Rekomando.</h3><p>Rezultatet janë të simuluara dhe infrastruktura është tërësisht fiktive.</p></div>
-                <a href="<?= BASE_URL ?>/pages/academy.php" class="btn btn-outline">Shko te Academy <i class="fas fa-arrow-right"></i></a>
+                <div class="path-copy"><span class="module-eyebrow">EDUCATIONAL LAB</span><h3>Analyze. Assess. Recommend.</h3><p>Outcomes are simulated and all infrastructure is entirely fictional.</p></div>
+                <a href="<?= BASE_URL ?>/pages/academy.php" class="btn btn-outline">Go to Academy <i class="fas fa-arrow-right"></i></a>
             </section>
 
-            <div class="module-filter-row" aria-label="Filtro sipas kategorisë">
-                <a class="filter-chip <?= $selectedCategory === '' ? 'active' : '' ?>" href="<?= BASE_URL ?>/pages/mission.php">Të gjitha</a>
+            <div class="module-filter-row" aria-label="Filter by category">
+                <a class="filter-chip <?= $selectedCategory === '' ? 'active' : '' ?>" href="<?= BASE_URL ?>/pages/mission.php">All</a>
                 <?php foreach ($categories as $categorySlug => $categoryName): ?>
                     <a class="filter-chip <?= $selectedCategory === $categorySlug ? 'active' : '' ?>" href="<?= BASE_URL ?>/pages/mission.php?category=<?= rawurlencode($categorySlug) ?>"><?= htmlspecialchars($categoryName) ?></a>
                 <?php endforeach; ?>
             </div>
 
             <?php if (!$filteredMissions): ?>
-                <div class="module-panel empty-module-state"><i class="fas fa-filter-circle-xmark"></i><p>Nuk ka misione në këtë kategori.</p></div>
+                <div class="module-panel empty-module-state"><i class="fas fa-filter-circle-xmark"></i><p>No missions in this category.</p></div>
             <?php else: ?>
                 <div class="learning-card-grid">
                     <?php foreach ($filteredMissions as $slug => $mission): ?>
@@ -239,16 +239,16 @@ if ($selectedCategory !== '') {
                         $done = count(array_intersect($validSteps, $missionProgress['completed_steps']));
                         $total = count($validSteps);
                         $cardPercent = $total > 0 ? (int) round(($done / $total) * 100) : 0;
-                        $statusText = ['not_started' => 'Nuk ka nisur', 'in_progress' => 'Në vazhdim', 'completed' => 'Përfunduar'][$missionProgress['status']] ?? 'Nuk ka nisur';
+                        $statusText = ['not_started' => 'Not started', 'in_progress' => 'In progress', 'completed' => 'Completed'][$missionProgress['status']] ?? 'Not started';
                         ?>
                         <article class="learning-card">
                             <div class="learning-card-top"><span class="card-icon"><i class="<?= htmlspecialchars($mission['icon']) ?>"></i></span><span class="status-badge status-<?= htmlspecialchars($missionProgress['status']) ?>"><?= htmlspecialchars($statusText) ?></span></div>
                             <div class="learning-card-meta"><span><?= htmlspecialchars($mission['category']) ?></span><span><?= htmlspecialchars($mission['difficulty']) ?></span></div>
                             <h3><?= htmlspecialchars($mission['title']) ?></h3>
                             <p><?= htmlspecialchars($mission['summary']) ?></p>
-                            <div class="card-progress-meta"><span><?= $done ?> / <?= $total ?> hapa</span><span><?= $cardPercent ?>%</span></div>
-                            <div class="progress-track" role="progressbar" aria-label="Përparimi: <?= htmlspecialchars($mission['title']) ?>" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<?= $cardPercent ?>"><span style="width: <?= $cardPercent ?>%"></span></div>
-                            <div class="learning-card-footer"><span><i class="far fa-clock"></i> <?= htmlspecialchars($mission['duration']) ?></span><a href="<?= BASE_URL ?>/pages/mission.php?mission=<?= rawurlencode($slug) ?>" class="text-link"><span>Hap misionin</span><i class="fas fa-arrow-right"></i></a></div>
+                            <div class="card-progress-meta"><span><?= $done ?> / <?= $total ?> steps</span><span><?= $cardPercent ?>%</span></div>
+                            <div class="progress-track" role="progressbar" aria-label="Progress: <?= htmlspecialchars($mission['title']) ?>" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<?= $cardPercent ?>"><span style="width: <?= $cardPercent ?>%"></span></div>
+                            <div class="learning-card-footer"><span><i class="far fa-clock"></i> <?= htmlspecialchars($mission['duration']) ?></span><a href="<?= BASE_URL ?>/pages/mission.php?mission=<?= rawurlencode($slug) ?>" class="text-link"><span>Open mission</span><i class="fas fa-arrow-right"></i></a></div>
                         </article>
                     <?php endforeach; ?>
                 </div>
