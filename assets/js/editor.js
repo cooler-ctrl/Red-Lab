@@ -111,7 +111,24 @@ function fitBoard() {
     board.style.minWidth = Math.max(280, ...devices.map(d => d.offsetLeft + d.offsetWidth + 12)) + 'px';
     board.style.minHeight = Math.max(420, ...devices.map(d => d.offsetTop + d.offsetHeight + 12)) + 'px';
 }
-window.addEventListener('resize', fitBoard);
+const editor = document.querySelector('#editor');
+const navigation = document.querySelectorAll('.panel nav a');
+function showSection() {
+    const active = Array.from(navigation).find(link => link.hash === location.hash) || navigation[0];
+    for (const link of navigation) {
+        if (link === active) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+    }
+    editor.hidden = active.hash !== '#dashboard';
+    const title = editor.hidden ? active.textContent : 'Network panel';
+    document.querySelector('main h1').textContent = title;
+    document.title = title + ' | RedLab';
+    if (!editor.hidden) fitBoard();
+}
+window.addEventListener('hashchange', showSection);
+window.addEventListener('resize', () => {
+    if (!editor.hidden) fitBoard();
+});
 document.querySelector('#clear').addEventListener('click', fitBoard);
 
 const router = add(palette[0]);
@@ -120,3 +137,4 @@ place(router, board.clientWidth * .28 - 44, board.clientHeight * .5 - 38);
 place(pc, board.clientWidth * .72 - 44, board.clientHeight * .5 - 38);
 connect(router, pc);
 select(null);
+showSection();

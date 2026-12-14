@@ -14,7 +14,21 @@
     overflow: hidden;
     text-overflow: ellipsis;
 }
-.panel header a { white-space: nowrap; color: #ff7069; }
+.panel header > a { white-space: nowrap; color: #ff7069; }
+.panel nav { display: flex; margin-left: 24px; gap: 8px; }
+.panel nav a {
+    padding: 12px;
+    font: 500 14px/20px system-ui;
+    color: var(--text-secondary);
+    border-radius: 8px;
+}
+.panel nav a:hover { color: var(--text-primary); background: var(--bg-hover); }
+.panel nav a[aria-current] { color: #ff7069; background: var(--accent-red-soft); }
+@media (max-width: 760px) {
+    .panel header { flex-wrap: wrap; padding-bottom: 10px; }
+    .panel nav { order: 1; width: 100%; margin: 0; gap: 0; }
+    .panel nav a { flex: 1; text-align: center; padding-inline: 4px; }
+}
 .panel main { width: min(90%, 1280px); margin: 4vh auto; }
 .panel h1 { font-size: 28px; letter-spacing: -1px; }
 .panel p, .panel header span, .panel footer {
@@ -28,7 +42,10 @@
     overflow: hidden;
     background: var(--bg-surface);
 }
-#palette { padding: 12px; flex-wrap: wrap; border-bottom: 1px solid var(--border-strong); }
+.workspace details { border-bottom: 1px solid var(--border-strong); }
+.workspace summary { cursor: pointer; padding: 12px 16px; font: 600 14px/20px system-ui; }
+.workspace summary::marker { color: #ff7069; }
+#palette { padding: 0 12px 12px; flex-wrap: wrap; }
 .panel button {
     justify-content: center;
     padding: 10px 16px;
