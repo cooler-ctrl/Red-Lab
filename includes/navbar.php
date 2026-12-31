@@ -1,7 +1,7 @@
 <?php
 /**
  * RedLab - Sidebar Navigation
- * Main sidebar navigation for authenticated pages
+ * Navigimi anësor për faqet kryesore
  */
 
 $user = getCurrentUser();
@@ -10,11 +10,11 @@ $user = getCurrentUser();
 <!-- Sidebar -->
 <aside class="sidebar" id="sidebar">
     <div class="sidebar-logo">
-        <div class="logo-icon">
-            <img src="<?= APP_ICON ?>" alt="<?= APP_NAME ?>" width="24" height="24" class="brand-logo-img">
-        </div>
-        <span class="logo-text"><?= APP_NAME ?></span>
-        <button class="sidebar-toggle" id="sidebarToggle" title="Toggle sidebar" aria-label="Toggle sidebar">
+        <a href="<?= BASE_URL ?>/" class="sidebar-brand" aria-label="RedLab, faqja kryesore">
+            <span class="logo-icon"><i class="fas fa-flask" aria-hidden="true"></i></span>
+            <span class="logo-text"><?= APP_NAME ?></span>
+        </a>
+        <button class="sidebar-toggle" id="sidebarToggle" title="Mbyll/Hap menunë">
             <i class="fas fa-bars"></i>
         </button>
     </div>
@@ -31,6 +31,9 @@ $user = getCurrentUser();
                     </a>
                 </li>
             <?php endforeach; ?>
+            <?php if (($user['role'] ?? '') === 'admin'): ?>
+                <li><a class="nav-link <?= $currentPage === 'admin' ? 'active' : '' ?>" href="<?= BASE_URL ?>/pages/admin.php"><i class="fas fa-user-cog"></i><span>Administrimi</span></a></li>
+            <?php endif; ?>
         </ul>
     </nav>
 
@@ -40,13 +43,15 @@ $user = getCurrentUser();
                 <i class="fas fa-user"></i>
             </div>
             <div class="user-details">
-                <span class="user-name"><?= htmlspecialchars($user['full_name'] ?: ($user['username'] ?? 'User')) ?></span>
+                <span
+                    class="user-name" data-no-translate><?= htmlspecialchars($user['full_name'] ?: ($user['username'] ?? 'User')) ?></span>
                 <span class="user-role"><?= htmlspecialchars(ucfirst($user['role'] ?? 'user')) ?></span>
             </div>
         </div>
-        <a href="<?= BASE_URL ?>/auth/logout.php" class="logout-btn" title="Sign out" aria-label="Sign out">
-            <i class="fas fa-sign-out-alt"></i>
-        </a>
+        <form method="post" action="<?= BASE_URL ?>/auth/logout.php">
+            <input type="hidden" name="csrf_token" value="<?= htmlspecialchars(redlabCsrfToken()) ?>">
+            <button type="submit" class="logout-btn" title="Dil" aria-label="Dil"><i class="fas fa-sign-out-alt"></i></button>
+        </form>
     </div>
 </aside>
 

@@ -3,198 +3,198 @@
  * RedLab - Mission and Academy content and progress helpers
  */
 
-function redlabMissionCatalog(): array
+function redlabBuiltinMissionCatalog(): array
 {
     return [
         'cloud-security-audit' => [
             'title' => 'Cloud Infrastructure Security Audit',
             'category' => 'Cloud Security',
             'category_slug' => 'cloud-security',
-            'difficulty' => 'Intermediate',
-            'duration' => '25 min',
+            'difficulty' => 'Mesatar',
+            'duration' => '25 minuta',
             'icon' => 'fas fa-cloud',
-            'summary' => 'Review a fictional cloud inventory and identify the controls needed to protect data and identities.',
-            'scenario' => 'The fictional company Northstar Market is preparing to launch a new service. A static configuration summary reveals several areas the security team should review before release.',
+            'summary' => 'Shqyrto një inventar fiktiv cloud-i dhe përcakto cilat kontrolle duhen për të mbrojtur të dhënat dhe identitetet.',
+            'scenario' => 'Kompania fiktive Northstar Market përgatitet të publikojë një shërbim të ri. Një përmbledhje statike e konfigurimit tregon disa pika që ekipi i sigurisë duhet t’i shqyrtojë përpara publikimit.',
             'objectives' => [
-                'Spot unnecessary data exposure and overly broad permissions.',
-                'Connect each finding to its potential impact and a defensive control.',
-                'Propose verification steps using only the evidence provided in the scenario.',
+                'Të dallosh ekspozimin e panevojshëm të të dhënave dhe lejet tepër të gjera.',
+                'Të lidhësh çdo gjetje me ndikimin e mundshëm dhe një kontroll mbrojtës.',
+                'Të propozosh hapa verifikimi që përdorin vetëm evidencën e dhënë në skenar.',
             ],
             'evidence' => [
-                ['asset' => 'storage-archive-01', 'signal' => 'Access is configured as public.', 'review' => 'Review data classification and restrict access to approved roles.'],
-                ['asset' => 'role-app-reader', 'signal' => 'Policy allows actions across all resources (*).', 'review' => 'Apply the principle of least privilege and scope the role by responsibility.'],
-                ['asset' => 'audit-events', 'signal' => 'Event logging is disabled.', 'review' => 'Define which events must be logged and who reviews them.'],
+                ['asset' => 'storage-archive-01', 'signal' => 'Qasja është konfiguruar si publike.', 'review' => 'Kontrollo klasifikimin e të dhënave dhe kufizo qasjen te rolet e miratuara.'],
+                ['asset' => 'role-app-reader', 'signal' => 'Politika lejon veprime për të gjitha burimet (*).', 'review' => 'Vlerëso parimin e privilegjit minimal dhe ndaje rolin sipas detyrës.'],
+                ['asset' => 'audit-events', 'signal' => 'Regjistrimi i ngjarjeve nuk është aktiv.', 'review' => 'Përcakto cilat ngjarje duhet të regjistrohen dhe kush i shqyrton ato.'],
             ],
             'steps' => [
-                ['id' => 'review-assets', 'title' => 'Review the asset inventory', 'detail' => 'Identify assets that store data or allow administrative access.'],
-                ['id' => 'classify-findings', 'title' => 'Classify findings', 'detail' => 'Note whether the evidence involves data exposure, excessive privileges, or missing monitoring.'],
-                ['id' => 'recommend-controls', 'title' => 'Recommend protective controls', 'detail' => 'Propose private access, least-privilege roles, and audited logging.'],
-                ['id' => 'write-validation', 'title' => 'Write a validation plan', 'detail' => 'Define how the team will confirm the changes in their authorized environment.'],
+                ['id' => 'review-assets', 'title' => 'Shqyrto inventarin e aseteve', 'detail' => 'Gjej asetet që ruajnë të dhëna ose lejojnë qasje administrative.'],
+                ['id' => 'classify-findings', 'title' => 'Klasifiko gjetjet', 'detail' => 'Shëno nëse evidenca lidhet me ekspozim të të dhënave, privilegje apo mungesë monitorimi.'],
+                ['id' => 'recommend-controls', 'title' => 'Propozo kontrolle mbrojtëse', 'detail' => 'Përdor qasje private, role me privilegj minimal dhe regjistrim të audituar si propozime.'],
+                ['id' => 'write-validation', 'title' => 'Shkruaj planin e verifikimit', 'detail' => 'Përcakto si ekipi do të konfirmojë ndryshimet në mjedisin e vet të autorizuar.'],
             ],
         ],
         'network-vulnerability-investigation' => [
             'title' => 'Network Vulnerability Investigation',
             'category' => 'Network Security',
             'category_slug' => 'network-security',
-            'difficulty' => 'Intermediate',
-            'duration' => '20 min',
+            'difficulty' => 'Mesatar',
+            'duration' => '20 minuta',
             'icon' => 'fas fa-network-wired',
-            'summary' => 'Analyze pre-collected evidence from a fictional office network and prioritize recommended security measures.',
-            'scenario' => 'The IT team at the fictional company Contoso has provided a static network inventory for review. Your task is to interpret the flagged signals and prepare recommendations for system owners.',
+            'summary' => 'Analizo evidencë të parapërgatitur nga një rrjet zyre fiktiv dhe rendit masat e rekomanduara të sigurisë.',
+            'scenario' => 'Ekipi i IT-së i kompanisë fiktive Contoso ka dorëzuar një inventar statik të rrjetit për shqyrtim. Detyra jote është të interpretosh sinjalet e shënuara dhe të përgatitësh rekomandime për pronarët e sistemit.',
             'objectives' => [
-                'Identify configuration weaknesses from the provided evidence.',
-                'Assess impact and urgency without running active scans.',
-                'Recommend appropriate segmentation, patching, and monitoring.',
+                'Të dallosh dobësitë e konfigurimit nga evidenca e dhënë.',
+                'Të vlerësosh ndikimin dhe urgjencën pa kryer skanime.',
+                'Të rekomandosh segmentim, përditësim dhe monitorim të përshtatshëm.',
             ],
             'evidence' => [
-                ['asset' => 'management-zone', 'signal' => 'Management interface is reachable from the user zone.', 'review' => 'Recommend isolating the management zone and restricting access to administrators.'],
-                ['asset' => 'file-server-legacy', 'signal' => 'Inventory flags the system as end-of-support.', 'review' => 'Prepare a replacement or risk-mitigation plan with the service owner.'],
-                ['asset' => 'network-events', 'signal' => 'Device events are not collected in a central location.', 'review' => 'Define log sources and ownership for periodic review.'],
+                ['asset' => 'management-zone', 'signal' => 'Ndërfaqja e administrimit është e arritshme nga zona e përdoruesve.', 'review' => 'Rekomando ndarje të zonës së administrimit dhe qasje vetëm për administratorë.'],
+                ['asset' => 'file-server-legacy', 'signal' => 'Inventari e shënon sistemin si jashtë mbështetjes.', 'review' => 'Përgatit plan zëvendësimi ose uljeje rreziku me pronarin e shërbimit.'],
+                ['asset' => 'network-events', 'signal' => 'Ngjarjet nga pajisjet nuk mblidhen në një vend të përbashkët.', 'review' => 'Përcakto burimet e log-eve dhe përgjegjësinë për shqyrtimin e tyre.'],
             ],
             'steps' => [
-                ['id' => 'map-assets', 'title' => 'Map evidence to assets', 'detail' => 'Identify which devices or services are described by each signal.'],
-                ['id' => 'rank-risk', 'title' => 'Prioritize risks', 'detail' => 'Compare exposure, service criticality, and ease of mitigation.'],
-                ['id' => 'plan-remediation', 'title' => 'Draft recommendations', 'detail' => 'Suggest segmentation, patch cycles, and centralized log collection.'],
-                ['id' => 'assign-owners', 'title' => 'Assign action owners', 'detail' => 'Link each recommendation to the team responsible for evaluating and approving it.'],
+                ['id' => 'map-assets', 'title' => 'Lidh evidencën me asetet', 'detail' => 'Përcakto se cilat pajisje ose shërbime përshkruhen nga secili sinjal.'],
+                ['id' => 'rank-risk', 'title' => 'Rendit prioritetet', 'detail' => 'Krahaso ekspozimin, rëndësinë e shërbimit dhe mundësinë e zbutjes.'],
+                ['id' => 'plan-remediation', 'title' => 'Përgatit rekomandimet', 'detail' => 'Sugjero segmentim, cikël përditësimi dhe mbledhje të log-eve.'],
+                ['id' => 'assign-owners', 'title' => 'Përcakto pronarët e veprimeve', 'detail' => 'Lidhe çdo rekomandim me ekipin që mund ta vlerësojë dhe miratojë.'],
             ],
         ],
         'suspicious-activity-detection' => [
             'title' => 'Suspicious Activity Detection',
             'category' => 'Threat Detection',
             'category_slug' => 'threat-detection',
-            'difficulty' => 'Advanced',
-            'duration' => '30 min',
+            'difficulty' => 'I avancuar',
+            'duration' => '30 minuta',
             'icon' => 'fas fa-magnifying-glass-chart',
-            'summary' => 'Correlate multiple logged events in a fictional scenario and determine what needs further investigation.',
-            'scenario' => 'The operations center at the fictional company Redwood is reviewing log lines from a training exercise. These events do not come from real systems and do not represent live activity.',
+            'summary' => 'Lidh disa ngjarje të regjistruara në një skenar fiktiv dhe përcakto çfarë duhet hetuar më tej.',
+            'scenario' => 'Qendra e operacioneve të kompanisë fiktive Redwood po shqyrton disa rreshta log-esh nga një ushtrim trajnimi. Ngjarjet nuk vijnë nga sisteme reale dhe nuk tregojnë aktivitet aktual.',
             'objectives' => [
-                'Compare logged events against normal account behavior.',
-                'Build a timeline across multiple log sources.',
-                'Document safe triage and escalation steps.',
+                'Të krahasosh ngjarjet me sjelljen e zakonshme të llogarisë.',
+                'Të ndërtosh një vijë kohore nga burime të ndryshme log-esh.',
+                'Të dokumentosh hapat e sigurt të triagimit dhe përshkallëzimit.',
             ],
             'evidence' => [
-                ['asset' => 'auth-log · 09:14', 'signal' => 'Multiple failed sign-in attempts for a work account.', 'review' => 'Compare against account history and the user’s regular schedule.'],
-                ['asset' => 'auth-log · 09:22', 'signal' => 'Successful sign-in from a previously unseen device.', 'review' => 'Verify with the account owner through an approved organization channel.'],
-                ['asset' => 'dns-log · 09:27', 'signal' => 'Spike in DNS queries from the same workstation segment.', 'review' => 'Correlate with proxy logs and scheduled maintenance activity.'],
+                ['asset' => 'auth-log · 09:14', 'signal' => 'Disa hyrje të dështuara për një llogari pune.', 'review' => 'Krahaso me historikun e llogarisë dhe orarin e përdoruesit.'],
+                ['asset' => 'auth-log · 09:22', 'signal' => 'Hyrje e suksesshme nga një pajisje që nuk është parë më parë.', 'review' => 'Verifiko me pronarin përmes kanalit të miratuar të organizatës.'],
+                ['asset' => 'dns-log · 09:27', 'signal' => 'Rritje e kërkesave DNS nga i njëjti segment pune.', 'review' => 'Kërko korrelacion me log-et e proxy-t dhe aktivitetin e planifikuar.'],
             ],
             'steps' => [
-                ['id' => 'build-timeline', 'title' => 'Build the timeline', 'detail' => 'Order events chronologically and record the source of each entry.'],
-                ['id' => 'correlate-events', 'title' => 'Correlate signals', 'detail' => 'Identify which events share the same account, device, or network segment.'],
-                ['id' => 'assess-confidence', 'title' => 'Assess confidence', 'detail' => 'Separate recorded facts from hypotheses that require confirmation.'],
-                ['id' => 'document-response', 'title' => 'Document the response', 'detail' => 'Write down triage steps and who must be notified according to procedure.'],
+                ['id' => 'build-timeline', 'title' => 'Ndërto vijën kohore', 'detail' => 'Rendit ngjarjet sipas kohës dhe shëno burimin e secilës.'],
+                ['id' => 'correlate-events', 'title' => 'Lidh sinjalet', 'detail' => 'Përcakto cilat ngjarje ndajnë llogarinë, pajisjen ose segmentin.'],
+                ['id' => 'assess-confidence', 'title' => 'Vlerëso besueshmërinë', 'detail' => 'Dallo faktet e regjistruara nga hipotezat që kërkojnë konfirmim.'],
+                ['id' => 'document-response', 'title' => 'Dokumento përgjigjen', 'detail' => 'Shkruaj hapat e triagimit dhe personat që duhen njoftuar sipas procedurës.'],
             ],
         ],
     ];
 }
 
-function redlabAcademyCatalog(): array
+function redlabBuiltinAcademyCatalog(): array
 {
     return [
         'cybersecurity-fundamentals' => [
             'title' => 'Cybersecurity Fundamentals',
-            'category' => 'Security Basics',
+            'category' => 'Bazat e sigurisë',
             'category_slug' => 'foundations',
-            'difficulty' => 'Beginner',
-            'duration' => '2 lessons · ~20 min',
-            'description' => 'Core concepts of security, risk management, and access control.',
+            'difficulty' => 'Fillestar',
+            'duration' => '2 mësime · rreth 20 minuta',
+            'description' => 'Konceptet bazë të sigurisë, menaxhimit të rrezikut dhe kontrollit të qasjes.',
             'lessons' => [
                 [
                     'slug' => 'security-triad',
-                    'title' => 'Confidentiality, Integrity, and Availability',
+                    'title' => 'Konfidencialiteti, integriteti dhe disponueshmëria',
                     'objectives' => [
-                        'Explain the three goals of the CIA triad.',
-                        'Identify the type of impact in a practical example.',
+                        'Të shpjegosh tri objektivat e modelit CIA.',
+                        'Të dallosh llojin e ndikimit në një shembull praktik.',
                     ],
                     'sections' => [
-                        ['heading' => 'Three complementary goals', 'body' => 'Confidentiality restricts information to authorized individuals. Integrity helps ensure data stays accurate and is not modified without authorization. Availability ensures systems and information are ready whenever authorized users need them.'],
-                        ['heading' => 'Using the triad in decisions', 'body' => 'A single control can support more than one goal. Backups support availability, while change controls and backup verification protect integrity. Choosing controls starts with understanding the impact an organization wants to reduce.'],
+                        ['heading' => 'Tri objektiva plotësuese', 'body' => 'Konfidencialiteti kufizon informacionin te personat e autorizuar. Integriteti ndihmon që të dhënat të mbeten të sakta dhe të mos ndryshohen pa leje. Disponueshmëria siguron që sistemet dhe informacioni të jenë gati kur përdoruesit e autorizuar kanë nevojë për to.'],
+                        ['heading' => 'Përdorimi në vendimmarrje', 'body' => 'Një kontroll mund të ndihmojë më shumë se një objektiv. Kopjet rezervë mbështesin disponueshmërinë, ndërsa kontrollet e ndryshimeve dhe verifikimi i kopjeve ndihmojnë integritetin. Zgjedhja e kontrolleve nis nga ndikimi që organizata dëshiron të ulë.'],
                     ],
-                    'example' => ['title' => 'Example: small clinic', 'body' => 'Patient records must only be visible to authorized staff (confidentiality), remain accurate after updates (integrity), and stay accessible during patient care (availability).'],
+                    'example' => ['title' => 'Shembull: klinikë e vogël', 'body' => 'Të dhënat e pacientëve duhet të shihen vetëm nga stafi i autorizuar (konfidencialitet), të mbeten të sakta pas përditësimit (integritet) dhe të jenë të qasshme gjatë kujdesit ndaj pacientit (disponueshmëri).'],
                 ],
                 [
                     'slug' => 'identity-and-risk',
-                    'title' => 'Identity, Access, and Risk',
+                    'title' => 'Identiteti, qasja dhe rreziku',
                     'objectives' => [
-                        'Define threat, vulnerability, and risk.',
-                        'Apply the principle of least privilege to a job role.',
+                        'Të përkufizosh kërcënimin, cenueshmërinë dhe rrezikun.',
+                        'Të zbatosh parimin e privilegjit minimal në një rol pune.',
                     ],
                     'sections' => [
-                        ['heading' => 'From evidence to risk', 'body' => 'A threat is a potential cause of harm; a vulnerability is a weakness that can be exploited; risk describes the likelihood and impact when they interact. Risk assessment helps teams select proportionate safeguards.'],
-                        ['heading' => 'Least privilege', 'body' => 'Every account should have only the permissions required for its duties. Periodic role reviews and removing unused access reduce mistakes and limit the blast radius of a compromised account. Multi-factor authentication adds another barrier to account access.'],
+                        ['heading' => 'Nga evidenca te rreziku', 'body' => 'Kërcënimi është një shkak i mundshëm i dëmit; cenueshmëria është një dobësi që mund të shfrytëzohet; rreziku përshkruan mundësinë dhe ndikimin kur këto bashkëveprojnë. Vlerësimi i rrezikut ndihmon ekipet të zgjedhin masa proporcionale.'],
+                        ['heading' => 'Privilegji minimal', 'body' => 'Çdo llogari duhet të ketë vetëm lejet e nevojshme për detyrat e saj. Rishikimi periodik i roleve dhe heqja e qasjes së panevojshme ulin gabimet dhe ndikimin e një llogarie të komprometuar. Autentikimi me shumë faktorë shton një pengesë për qasjen në llogari.'],
                     ],
-                    'example' => ['title' => 'Example: finance team', 'body' => 'An intern preparing reports may have read-only access to the required reports. Payment and administrative permissions remain restricted to designated roles and are reviewed by the system owner.'],
+                    'example' => ['title' => 'Shembull: ekip finance', 'body' => 'Një praktikant që përgatit raporte mund të ketë qasje vetëm për lexim te raportet e nevojshme. Lejet për pagesa dhe administrim mbeten te rolet përkatëse dhe rishikohen nga pronari i sistemit.'],
                 ],
             ],
         ],
         'network-security-fundamentals' => [
             'title' => 'Network Security Fundamentals',
-            'category' => 'Network Security',
+            'category' => 'Siguria e rrjetit',
             'category_slug' => 'network-security',
-            'difficulty' => 'Beginner',
-            'duration' => '2 lessons · ~20 min',
-            'description' => 'Segmentation, trust boundaries, and secure monitoring of organizational networks.',
+            'difficulty' => 'Fillestar',
+            'duration' => '2 mësime · rreth 20 minuta',
+            'description' => 'Segmentimi, kufijtë e besimit dhe monitorimi i sigurt i rrjeteve organizative.',
             'lessons' => [
                 [
                     'slug' => 'network-zones',
-                    'title' => 'Network Zones and Segmentation',
+                    'title' => 'Zona dhe segmentim i rrjetit',
                     'objectives' => [
-                        'Explain why networks are divided into purpose-specific zones.',
-                        'Describe how traffic rules limit movement between zones.',
+                        'Të shpjegosh pse rrjeti ndahet në zona me qëllim të ndryshëm.',
+                        'Të përshkruash si rregullat e trafikut kufizojnë lëvizjen mes zonave.',
                     ],
                     'sections' => [
-                        ['heading' => 'Trust boundaries', 'body' => 'Segmentation groups devices by function and trust level. Guest Wi-Fi, employee workstations, and management systems typically have different needs. Rules between zones should permit only the communication required by the service.'],
-                        ['heading' => 'Isolated administration', 'body' => 'Administrative access can be restricted to a dedicated zone and managed devices. This clarifies who can alter configuration and reduces how many systems are exposed to common mistakes.'],
+                        ['heading' => 'Kufijtë e besimit', 'body' => 'Segmentimi grupon pajisjet sipas funksionit dhe nivelit të besimit. Rrjeti i mysafirëve, pajisjet e punës dhe sistemet e administrimit zakonisht kanë nevoja të ndryshme. Rregullat mes zonave duhet të lejojnë vetëm komunikimin e kërkuar për shërbimin.'],
+                        ['heading' => 'Administrim i ndarë', 'body' => 'Qasja administrative mund të kufizohet në një zonë të dedikuar dhe në pajisje të menaxhuara. Kjo e bën më të qartë kush mund të ndryshojë konfigurimin dhe ul numrin e sistemeve që ekspozohen ndaj gabimeve të zakonshme.'],
                     ],
-                    'example' => ['title' => 'Example: office with guest Wi-Fi', 'body' => 'Visitors get internet access while the internal work network and management zone remain separated. The team documents which services must cross zones and why.'],
+                    'example' => ['title' => 'Shembull: zyrë me Wi-Fi për vizitorë', 'body' => 'Vizitorët marrin qasje në internet, ndërsa rrjeti i brendshëm i punës dhe zona e administrimit mbeten të ndara. Ekipi dokumenton cilat shërbime duhet të kalojnë mes zonave dhe arsyen e tyre.'],
                 ],
                 [
                     'slug' => 'monitoring-network-traffic',
-                    'title' => 'Network Monitoring and Logs',
+                    'title' => 'Monitorimi dhe log-et e rrjetit',
                     'objectives' => [
-                        'Describe how logs support detection and investigation.',
-                        'Distinguish an anomaly that needs review from a confirmed incident.',
+                        'Të përshkruash si log-et ndihmojnë zbulimin dhe hetimin.',
+                        'Të dallosh një devijim që kërkon shqyrtim nga një përfundim i konfirmuar.',
                     ],
                     'sections' => [
-                        ['heading' => 'Establish a baseline', 'body' => 'Knowing normal traffic patterns helps teams spot changes. Authentication, DNS, proxy, and network device logs each offer a different view; synchronized timestamps and clear source tags make correlation far more effective.'],
-                        ['heading' => 'From alert to investigation', 'body' => 'An alert is a starting point for review, not standalone proof of an incident. Analysts verify context, preserve evidence following procedure, and escalate once organizational criteria are met.'],
+                        ['heading' => 'Krijo një bazë krahasimi', 'body' => 'Një bazë e sjelljes së zakonshme ndihmon ekipin të vërejë ndryshime. Log-et e autentikimit, DNS-it, proxy-t dhe pajisjeve të rrjetit japin pamje të ndryshme; koha e sinkronizuar dhe burimi i shënuar e bëjnë korrelacionin më të dobishëm.'],
+                        ['heading' => 'Nga sinjali te hetimi', 'body' => 'Një alarm është pikënisje për shqyrtim, jo provë e vetme për një incident. Analisti verifikon kontekstin, ruan evidencën sipas procedurës dhe përshkallëzon kur kriteret e organizatës plotësohen.'],
                     ],
-                    'example' => ['title' => 'Example: unexpected traffic spike', 'body' => 'If a workstation sends significantly more requests than usual, the team compares endpoint, DNS, and proxy logs, then checks with the owner for planned changes before acting.'],
+                    'example' => ['title' => 'Shembull: rritje e papritur e trafikut', 'body' => 'Nëse një stacion pune dërgon më shumë kërkesa se zakonisht, ekipi krahason log-et e pajisjes, DNS-it dhe proxy-t, pastaj pyet pronarin për ndryshimet e planifikuara përpara se të marrë masa.'],
                 ],
             ],
         ],
         'cloud-security-fundamentals' => [
             'title' => 'Cloud Security Fundamentals',
-            'category' => 'Cloud Security',
+            'category' => 'Siguria cloud',
             'category_slug' => 'cloud-security',
-            'difficulty' => 'Beginner',
-            'duration' => '2 lessons · ~20 min',
-            'description' => 'Shared responsibility, identity management, and visibility in cloud environments.',
+            'difficulty' => 'Fillestar',
+            'duration' => '2 mësime · rreth 20 minuta',
+            'description' => 'Përgjegjësitë e përbashkëta, identitetet dhe dukshmëria në mjedise cloud.',
             'lessons' => [
                 [
                     'slug' => 'shared-responsibility',
-                    'title' => 'The Shared Responsibility Model',
+                    'title' => 'Modeli i përgjegjësisë së përbashkët',
                     'objectives' => [
-                        'Explain why security duties are split between provider and customer.',
-                        'Identify controls an organization must configure itself.',
+                        'Të shpjegosh pse përgjegjësitë ndahen mes ofruesit dhe klientit.',
+                        'Të identifikosh kontrollet që organizata duhet t’i konfigurojë vetë.',
                     ],
                     'sections' => [
-                        ['heading' => 'Split depends on the service', 'body' => 'The cloud provider secures the underlying infrastructure. The organization typically remains responsible for accounts, permissions, data, and chosen configurations. The exact boundary varies by service model and should be verified in provider documentation.'],
-                        ['heading' => 'Configuration is part of security', 'body' => 'Reviewing identities, storing keys securely, and choosing network exposure are responsibilities the organization must plan for. The service owner and security team should agree on required controls and evidence.'],
+                        ['heading' => 'Ndarja varet nga shërbimi', 'body' => 'Ofruesi cloud mbron infrastrukturën bazë të shërbimit. Organizata zakonisht mbetet përgjegjëse për llogaritë, lejet, të dhënat dhe konfigurimet që zgjedh. Kufiri i saktë ndryshon sipas llojit të shërbimit dhe duhet kontrolluar në dokumentacionin e ofruesit.'],
+                        ['heading' => 'Konfigurimi është pjesë e sigurisë', 'body' => 'Rishikimi i identiteteve, ruajtja e sigurt e çelësave dhe zgjedhja e ekspozimit të rrjetit janë përgjegjësi që organizata duhet t’i planifikojë. Pronari i shërbimit dhe ekipi i sigurisë duhet të bien dakord për kontrollet dhe evidencën.'],
                     ],
-                    'example' => ['title' => 'Example: hosted application service', 'body' => 'The provider maintains the data center and underlying hardware; the application team manages users, data, and application access settings.'],
+                    'example' => ['title' => 'Shembull: shërbim aplikacioni', 'body' => 'Ofruesi mirëmban qendrën e të dhënave dhe pajisjet bazë; ekipi i aplikacionit menaxhon përdoruesit, të dhënat dhe konfigurimin e qasjes së aplikacionit.'],
                 ],
                 [
                     'slug' => 'cloud-identity-and-logging',
-                    'title' => 'Cloud Identities and Audit Logging',
+                    'title' => 'Identitetet dhe auditimi cloud',
                     'objectives' => [
-                        'Distinguish user roles from service identities.',
-                        'Describe how audit logs support reviewing configuration changes.',
+                        'Të dallosh rolet e përdoruesve nga identitetet e shërbimeve.',
+                        'Të përshkruash si log-et e auditimit mbështesin shqyrtimin e ndryshimeve.',
                     ],
                     'sections' => [
-                        ['heading' => 'Clearly scoped roles', 'body' => 'Access is assigned by responsibility and limited to necessary resources. Service identities should have an owner, documented purpose, and credentials managed under organizational policies.'],
-                        ['heading' => 'Audit logs', 'body' => 'Sign-in and change records help answer who changed what and when. Storing them in a managed location with appropriate access boundaries supports both investigations and periodic reviews.'],
+                        ['heading' => 'Role me kufij të qartë', 'body' => 'Qasja caktohet sipas përgjegjësisë dhe kufizohet te burimet e nevojshme. Identitetet e shërbimeve duhet të kenë pronar, përdorim të dokumentuar dhe kredenciale të menaxhuara sipas praktikave të organizatës.'],
+                        ['heading' => 'Log-et e auditimit', 'body' => 'Regjistrat e hyrjeve dhe ndryshimeve ndihmojnë t’i përgjigjemi pyetjes kush ndryshoi çfarë dhe kur. Ruajtja e tyre në një vend të menaxhuar, me kufij të përshtatshëm qasjeje, ndihmon hetimin dhe shqyrtimin periodik.'],
                     ],
-                    'example' => ['title' => 'Example: pre-release review', 'body' => 'The team inspects the role list and a sample audit report to confirm the service holds only required permissions and that critical changes are logged.'],
+                    'example' => ['title' => 'Shembull: rishikim para publikimit', 'body' => 'Ekipi shqyrton listën e roleve dhe një raport fiktiv auditimi për të konfirmuar që shërbimi ka vetëm qasje të nevojshme dhe që ndryshimet e rëndësishme regjistrohen.'],
                 ],
             ],
         ],
@@ -205,52 +205,39 @@ function redlabIntroQuiz(): array
 {
     return [
         [
-            'question' => 'Which CIA triad objective relates directly to accessing a service when needed?',
-            'options' => ['a' => 'Confidentiality', 'b' => 'Integrity', 'c' => 'Availability', 'd' => 'Anonymity'],
+            'question' => 'Cili objektiv i modelit CIA lidhet drejtpërdrejt me qasjen në shërbim kur nevojitet?',
+            'options' => ['a' => 'Konfidencialiteti', 'b' => 'Integriteti', 'c' => 'Disponueshmëria', 'd' => 'Anonimiteti'],
             'correct' => 'c',
-            'explanation' => 'Availability ensures that authorized users can access systems and services whenever they need them.',
+            'explanation' => 'Disponueshmëria synon që përdoruesit e autorizuar të kenë qasje te shërbimi kur u duhet.',
         ],
         [
-            'question' => 'What does the principle of least privilege require?',
-            'options' => ['a' => 'All users receive administrator access', 'b' => 'Each account has only the permissions needed for its task', 'c' => 'Permissions are never reviewed after creation', 'd' => 'A single shared account is used by the entire team'],
+            'question' => 'Çfarë kërkon parimi i privilegjit minimal?',
+            'options' => ['a' => 'Të gjithë përdoruesit të kenë qasje administratori', 'b' => 'Çdo llogari të ketë vetëm lejet e nevojshme për detyrën', 'c' => 'Lejet të mos rishikohen pas krijimit', 'd' => 'Të përdoret një llogari e përbashkët për ekipin'],
             'correct' => 'b',
-            'explanation' => 'Least privilege restricts permissions strictly to what is required for the assigned job.',
+            'explanation' => 'Privilegji minimal kufizon lejet te ato që kërkohen për punën e caktuar.',
         ],
         [
-            'question' => 'Why do organizations divide networks into zones?',
-            'options' => ['a' => 'To eliminate the need for user identities', 'b' => 'To make every device publicly accessible', 'c' => 'To limit communication to necessary traffic flows', 'd' => 'To stop collecting logs'],
+            'question' => 'Pse organizatat i ndajnë rrjetet në zona?',
+            'options' => ['a' => 'Për të hequr nevojën për identitete', 'b' => 'Për ta bërë çdo pajisje publike', 'c' => 'Për të kufizuar komunikimin te rrjedhat e nevojshme', 'd' => 'Për të ndaluar mbledhjen e log-eve'],
             'correct' => 'c',
-            'explanation' => 'Segmentation creates trust boundaries and enables tighter control over traffic between device groups.',
+            'explanation' => 'Segmentimi krijon kufij dhe lejon kontroll më të qartë të komunikimit mes grupeve të pajisjeve.',
         ],
         [
-            'question' => 'Which statement about cloud shared responsibility is most accurate?',
-            'options' => ['a' => 'Provider and customer split controls depending on the service', 'b' => 'The provider manages every customer account and permission', 'c' => 'The customer manages the physical data center', 'd' => 'Configuration reviews are unnecessary'],
+            'question' => 'Cila deklaratë për përgjegjësinë e përbashkët cloud është më e saktë?',
+            'options' => ['a' => 'Ofruesi dhe klienti ndajnë kontrolle sipas shërbimit', 'b' => 'Ofruesi menaxhon çdo llogari dhe leje të klientit', 'c' => 'Klienti menaxhon qendrën fizike të të dhënave', 'd' => 'Nuk nevojitet rishikim i konfigurimeve'],
             'correct' => 'a',
-            'explanation' => 'Responsibilities are shared, and the exact boundary depends on the type of cloud service used.',
+            'explanation' => 'Përgjegjësitë ndahen dhe kufiri i saktë varet nga lloji i shërbimit cloud.',
         ],
         [
-            'question' => 'What role do audit logs play during a security review?',
-            'options' => ['a' => 'They replace all access controls', 'b' => 'They help track who made changes and when', 'c' => 'They guarantee no incident has occurred', 'd' => 'They automatically delete unused accounts'],
+            'question' => 'Çfarë roli kanë log-et e auditimit gjatë një shqyrtimi?',
+            'options' => ['a' => 'Zëvendësojnë të gjitha kontrollet e qasjes', 'b' => 'Ndihmojnë të shihet kush bëri ndryshime dhe kur', 'c' => 'Garantojnë se nuk ka pasur incident', 'd' => 'Fshijnë automatikisht llogaritë e panevojshme'],
             'correct' => 'b',
-            'explanation' => 'Logs provide evidence of sign-ins and changes; they support review and investigation but do not replace controls.',
+            'explanation' => 'Log-et japin evidencë për hyrje dhe ndryshime; ato ndihmojnë shqyrtimin, por nuk provojnë vetë se çdo sistem është i sigurt.',
         ],
     ];
 }
 
-function redlabCsrfToken(): string
-{
-    if (empty($_SESSION['redlab_learning_csrf'])) {
-        $_SESSION['redlab_learning_csrf'] = bin2hex(random_bytes(32));
-    }
-    return $_SESSION['redlab_learning_csrf'];
-}
-
-function redlabValidCsrfToken($submitted): bool
-{
-    return is_string($submitted)
-        && !empty($_SESSION['redlab_learning_csrf'])
-        && hash_equals($_SESSION['redlab_learning_csrf'], $submitted);
-}
+require_once __DIR__ . '/security.php';
 
 function redlabLoadMissionProgress(PDO $pdo, int $userId): array
 {
@@ -312,3 +299,25 @@ function redlabSetLessonComplete(PDO $pdo, int $userId, string $courseSlug, stri
     $stmt = $pdo->prepare('DELETE FROM academy_lesson_progress WHERE user_id = ? AND course_slug = ? AND lesson_slug = ?');
     $stmt->execute([$userId, $courseSlug, $lessonSlug]);
 }
+
+function redlabContentCatalog(string $kind, array $builtins, bool $localized=true): array
+{
+    require_once __DIR__ . '/../config/database.php';
+    $stmt=getDBConnection()->prepare('SELECT slug,content_json,published FROM learning_content WHERE kind=?');
+    $stmt->execute([$kind]);
+    foreach ($stmt as $row) {
+        if (!$row['published']) { unset($builtins[$row['slug']]); continue; }
+        $data=json_decode($row['content_json'],true);
+        if (is_array($data)) {
+            if ($localized) {
+                $lang=function_exists('redlabLanguage') ? redlabLanguage() : 'sq';
+                if ($lang==='en' && isset($data['translations']['en']) && is_array($data['translations']['en'])) $data=$data['translations']['en'];
+                else unset($data['translations']);
+            }
+            $builtins[$row['slug']]=$data;
+        }
+    }
+    return $builtins;
+}
+function redlabMissionCatalog(bool $localized=true): array { return redlabContentCatalog('mission',redlabBuiltinMissionCatalog(),$localized); }
+function redlabAcademyCatalog(bool $localized=true): array { return redlabContentCatalog('course',redlabBuiltinAcademyCatalog(),$localized); }
