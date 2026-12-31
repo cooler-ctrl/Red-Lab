@@ -1,0 +1,36 @@
+.workspace-actions { display:grid; gap:7px; }
+.workspace-actions button, .workspace-dialog button, .workspace-dialog select, .workspace-dialog input {
+    font:inherit; border:1px solid var(--editor-border-strong,#aab8c0); border-radius:7px; padding:8px 10px;
+    background:var(--editor-surface,#fff); color:var(--editor-text,#263238);
+}
+.workspace-actions button, .workspace-dialog button { cursor:pointer; }
+.workspace-actions button:hover, .workspace-dialog button:hover { border-color:var(--editor-accent,#176b99); }
+.workspace-dialog { margin:auto; width:min(560px,94vw); max-height:85vh; overflow:auto; border:1px solid var(--editor-border,#ccd5db);
+    border-radius:14px; padding:22px; background:var(--editor-surface,#fff); color:var(--editor-text,#263238); }
+.workspace-dialog::backdrop { background:#111a24a0; }
+.workspace-dialog h2 { font-size:20px; margin-bottom:12px; }
+.workspace-dialog p { margin:8px 0; }
+.workspace-dialog label { display:grid; gap:5px; margin:10px 0; }
+.workspace-dialog .dialog-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.topo-node.multi-selected .topo-node-body { outline:3px solid #399ad3; }
+.packet-marker { fill:#20b77c; pointer-events:none; }
+.autosave-label { display:flex; gap:4px; align-items:center; color:var(--editor-text2); font-size:11px; white-space:nowrap; }
+.canvas-tool-btn:disabled { opacity:.35; cursor:default; }
+[data-network-address][hidden] { display:none !important; }
+.saved-project-link { color:var(--editor-accent); font-size:12px; text-decoration:underline; }
+.save-status:not([hidden]) { position:fixed; top:62px; right:18px; z-index:300; padding:10px 15px; border-radius:8px; background:#183b35; color:white; box-shadow:0 2px 10px #0003; font-size:13px; }
+.save-status a { color:#baf4dd; text-decoration:underline; }
+.wifi-link { stroke:#16a675; stroke-width:2.5; stroke-dasharray:5 5; opacity:.85; }
+#wifiFields[hidden],#portVlanFields[hidden],#interfaceFields[hidden] { display:none !important; }
+#propModel,#propInterfaces { width:100%; padding:7px; border:1px solid var(--editor-border); border-radius:6px; background:var(--editor-surface); color:var(--editor-text); font:inherit; }
+#portVlanFields small,#interfaceFields small { color:var(--editor-text2); font-size:10px; }
+.device-grid .device-tile { min-width:0; text-align:center; }
+#serviceFields[hidden] { display:none !important; }
+#serviceFields textarea { width:100%; padding:7px; border:1px solid var(--editor-border); border-radius:6px; background:var(--editor-surface); color:var(--editor-text); font:12px monospace; }
+#serviceFields small { color:var(--editor-text2); font-size:10px; }
+.port-scan-dialog { width:min(740px,96vw); }
+.port-results { width:100%; border-collapse:collapse; font-size:13px; }
+.port-results th,.port-results td { padding:6px 8px; text-align:left; border-bottom:1px solid var(--editor-border,#ccd5db); }
+.port-open td:nth-child(3) { color:#14985d; font-weight:bold; }
+.port-filtered td:nth-child(3) { color:#c58019; font-weight:bold; }
+.port-closed td:nth-child(3) { color:var(--editor-text2,#718096); }
