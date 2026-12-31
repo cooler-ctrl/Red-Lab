@@ -1,6 +1,6 @@
 /**
  * RedLab - Main Application JavaScript
- * General UI utilities
+ * Funksionalitete të përgjithshme
  */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -53,7 +53,7 @@ function initSidebar() {
    ============================================= */
 
 /**
- * Show a minimal toast notification
+ * Shfaq një njoftim toast minimal
  */
 function showToast(message, type = 'info') {
     const toast = document.createElement('div');
@@ -64,8 +64,10 @@ function showToast(message, type = 'info') {
 
     toast.innerHTML = `
         <i class="fas fa-${iconName}" style="color: ${iconColor};"></i>
-        <span>${message}</span>
+        <span></span>
     `;
+
+    toast.querySelector('span').textContent = String(window.redlabT?.(message) ?? message);
 
     Object.assign(toast.style, {
         position: 'fixed',
@@ -95,14 +97,14 @@ function showToast(message, type = 'info') {
 }
 
 /**
- * Confirm an action
+ * Konfirmo veprimin
  */
 function confirmAction(message) {
-    return confirm(message);
+    return confirm(window.redlabT?.(message) ?? message);
 }
 
 /**
- * Generate a unique ID
+ * Gjenero ID unik
  */
 function generateId() {
     return 'dev_' + Date.now() + '_' + Math.random().toString(36).substring(2, 7);
