@@ -1,6 +1,6 @@
 -- =============================================
 -- RedLab Database Schema
--- Network Simulation & Cybersecurity Platform
+-- Platforma për Simulimin e Rrjeteve & Cybersecurity
 -- =============================================
 
 CREATE DATABASE IF NOT EXISTS redlab
@@ -10,7 +10,7 @@ CREATE DATABASE IF NOT EXISTS redlab
 USE redlab;
 
 -- =============================================
--- Table: users (Platform accounts)
+-- Tabela: users (Përdoruesit e platformës)
 -- =============================================
 CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS users (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Table: projects (Simulation projects)
+-- Tabela: projects (Projektet e simulimit)
 -- =============================================
 CREATE TABLE IF NOT EXISTS projects (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -42,12 +42,12 @@ CREATE TABLE IF NOT EXISTS projects (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Table: devices (Topology nodes)
+-- Tabela: devices (Pajisjet në topologji)
 -- =============================================
 CREATE TABLE IF NOT EXISTS devices (
     id INT AUTO_INCREMENT PRIMARY KEY,
     project_id INT NOT NULL,
-    type ENUM('router', 'switch', 'pc', 'server', 'firewall') NOT NULL,
+    type ENUM('router', 'switch', 'pc', 'server', 'firewall', 'laptop', 'accesspoint') NOT NULL,
     name VARCHAR(50) NOT NULL,
     ip_address VARCHAR(45) DEFAULT NULL,
     mac_address VARCHAR(17) DEFAULT NULL,
@@ -59,7 +59,7 @@ CREATE TABLE IF NOT EXISTS devices (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Table: connections (Links between devices)
+-- Tabela: connections (Lidhjet mes pajisjeve)
 -- =============================================
 CREATE TABLE IF NOT EXISTS connections (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -75,7 +75,7 @@ CREATE TABLE IF NOT EXISTS connections (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Table: attack_logs (Simulated attack logs)
+-- Tabela: attack_logs (Regjistrat e sulmeve)
 -- =============================================
 CREATE TABLE IF NOT EXISTS attack_logs (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -93,7 +93,7 @@ CREATE TABLE IF NOT EXISTS attack_logs (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Table: defense_rules (Configured defenses)
+-- Tabela: defense_rules (Rregullat e mbrojtjes)
 -- =============================================
 CREATE TABLE IF NOT EXISTS defense_rules (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -109,7 +109,7 @@ CREATE TABLE IF NOT EXISTS defense_rules (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Table: activity_log (User activity audit trail)
+-- Tabela: activity_log (Aktivitetet e përdoruesit)
 -- =============================================
 CREATE TABLE IF NOT EXISTS activity_log (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -122,10 +122,7 @@ CREATE TABLE IF NOT EXISTS activity_log (
 ) ENGINE=InnoDB;
 
 -- =============================================
--- Insert default admin user (password: admin123)
--- =============================================
-INSERT INTO users (username, email, password, full_name, role) VALUES
-('admin', 'admin@redlab.local', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Administrator', 'admin');
+-- Create an administrator using scripts/create-admin.php after installation.
 
 -- =============================================
 -- Mission & Academy progress
