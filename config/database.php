@@ -1,18 +1,18 @@
 <?php
 /**
  * RedLab - Database Configuration
- * MySQL connection via PDO
+ * Lidhja me databazën MySQL përmes PDO
  */
 
-// Database credentials
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'redlab');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+// Parametrat e databazës
+define('DB_HOST', getenv('REDLAB_DB_HOST') ?: 'localhost');
+define('DB_NAME', getenv('REDLAB_DB_NAME') ?: 'redlab');
+define('DB_USER', getenv('REDLAB_DB_USER') ?: 'root');
+define('DB_PASS', getenv('REDLAB_DB_PASS') !== false ? getenv('REDLAB_DB_PASS') : '');
 define('DB_CHARSET', 'utf8mb4');
 
 /**
- * Create and return a PDO database connection
+ * Krijo lidhjen me databazën
  * @return PDO|null
  */
 function getDBConnection(): ?PDO
@@ -31,8 +31,9 @@ function getDBConnection(): ?PDO
         try {
             $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
         } catch (PDOException $e) {
+            // Në prodhim, mos shfaq mesazhin e plotë të gabimit
             error_log("Database Connection Error: " . $e->getMessage());
-            die("Database connection error. Please check your configuration.");
+            die("Gabim në lidhjen me databazën. Kontrollo konfigurimin.");
         }
     }
 

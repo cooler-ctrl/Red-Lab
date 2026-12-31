@@ -1,0 +1,16 @@
+{
+ "pc":{"type":"pc","label":"PC","ports":1},
+ "laptop":{"type":"laptop","label":"Laptop Wi-Fi","ports":1,"wifi":true},
+ "server":{"type":"server","label":"Server","ports":2},
+ "switch5":{"type":"switch","label":"Switch 5-port","ports":5},
+ "switch8":{"type":"switch","label":"Switch 8-port","ports":8},
+ "switch24":{"type":"switch","label":"Switch 24-port","ports":24},
+ "switch48":{"type":"switch","label":"Switch 48-port","ports":48},
+ "router_home":{"type":"router","label":"Router Home","ports":4,"wifi":true,"lanBridge":true,"range":220},
+ "router_branch":{"type":"router","label":"Router Branch","ports":4},
+ "router_enterprise":{"type":"router","label":"Router Enterprise","ports":12},
+ "ap_indoor":{"type":"accesspoint","label":"AP Indoor","ports":1,"wifi":true,"range":200},
+ "ap_high":{"type":"accesspoint","label":"AP High Density","ports":2,"wifi":true,"range":300},
+ "ap_outdoor":{"type":"accesspoint","label":"AP Outdoor","ports":1,"wifi":true,"range":450},
+ "firewall":{"type":"firewall","label":"Firewall","ports":4}
+}

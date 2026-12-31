@@ -1,0 +1,428 @@
+{
+  "categories": [
+    {
+      "id": "network",
+      "sq": "Rrjeti dhe Wi-Fi",
+      "en": "Network and Wi-Fi",
+      "icon": "fas fa-network-wired"
+    },
+    {
+      "id": "identity",
+      "sq": "Identiteti dhe sesionet",
+      "en": "Identity and sessions",
+      "icon": "fas fa-id-card"
+    },
+    {
+      "id": "application",
+      "sq": "Aplikacionet web",
+      "en": "Web applications",
+      "icon": "fas fa-window-maximize"
+    },
+    {
+      "id": "monitoring",
+      "sq": "Monitorimi dhe zbulimi",
+      "en": "Monitoring and detection",
+      "icon": "fas fa-chart-line"
+    },
+    {
+      "id": "resilience",
+      "sq": "Qëndrueshmëria dhe trafiku",
+      "en": "Resilience and traffic",
+      "icon": "fas fa-gauge-high"
+    }
+  ],
+  "controls": [
+    {
+      "id": "firewall",
+      "category": "network",
+      "sq": "Firewall",
+      "en": "Firewall",
+      "description": [
+        "Filtron skenarët e trafikut të përcaktuar.",
+        "Filters designated traffic scenarios."
+      ],
+      "mode": "legacy",
+      "targets": [],
+      "legacyType": "firewall"
+    },
+    {
+      "id": "acl",
+      "category": "network",
+      "sq": "ACL",
+      "en": "ACL",
+      "description": [
+        "Kufizon skenarët e segmentimit.",
+        "Restricts segmentation scenarios."
+      ],
+      "mode": "legacy",
+      "targets": [],
+      "legacyType": "acl"
+    },
+    {
+      "id": "segmentation",
+      "category": "network",
+      "sq": "Segmentimi i rrjetit",
+      "en": "Network segmentation",
+      "description": [
+        "Izolon zona për skenarët e rrjetit lokal.",
+        "Isolates zones for local network scenarios."
+      ],
+      "mode": "block",
+      "targets": [
+        "vlan_misconfig",
+        "arp_spoof",
+        "dhcp_spoof"
+      ],
+      "legacyType": "acl"
+    },
+    {
+      "id": "dhcp_snooping",
+      "category": "network",
+      "sq": "DHCP Snooping",
+      "en": "DHCP Snooping",
+      "description": [
+        "Kontrollon burimet virtuale të adresave.",
+        "Checks virtual address assignment sources."
+      ],
+      "mode": "block",
+      "targets": [
+        "dhcp_spoof"
+      ],
+      "legacyType": "acl"
+    },
+    {
+      "id": "arp_inspection",
+      "category": "network",
+      "sq": "ARP Inspection",
+      "en": "ARP Inspection",
+      "description": [
+        "Kontrollon integritetin e lidhjeve lokale.",
+        "Checks integrity of local associations."
+      ],
+      "mode": "block",
+      "targets": [
+        "arp_spoof",
+        "mitm"
+      ],
+      "legacyType": "acl"
+    },
+    {
+      "id": "dns_validation",
+      "category": "network",
+      "sq": "Verifikimi DNS",
+      "en": "DNS validation",
+      "description": [
+        "Kontrollon përgjigjet virtuale DNS.",
+        "Validates virtual DNS responses."
+      ],
+      "mode": "block",
+      "targets": [
+        "dns_spoof",
+        "dns_cache"
+      ],
+      "legacyType": "acl"
+    },
+    {
+      "id": "wifi_security",
+      "category": "network",
+      "sq": "Siguria Wi-Fi",
+      "en": "Wi-Fi security",
+      "description": [
+        "Kufizon pikat e paautorizuara në skenar.",
+        "Restricts unauthorized access points in the scenario."
+      ],
+      "mode": "block",
+      "targets": [
+        "rogue_ap"
+      ],
+      "legacyType": "acl"
+    },
+    {
+      "id": "mfa",
+      "category": "identity",
+      "sq": "Autentikim me shumë faktorë",
+      "en": "Multi-factor authentication",
+      "description": [
+        "Shton një kontroll për skenarët e kredencialeve.",
+        "Adds a check for credential scenarios."
+      ],
+      "mode": "block",
+      "targets": [
+        "brute_force",
+        "password_spray",
+        "credential_stuffing"
+      ],
+      "legacyType": "ips"
+    },
+    {
+      "id": "rate_limit",
+      "category": "identity",
+      "sq": "Kufizimi i kërkesave",
+      "en": "Rate limiting",
+      "description": [
+        "Zbut përsëritjen e kërkesave virtuale.",
+        "Reduces repeated virtual requests."
+      ],
+      "mode": "mitigate",
+      "targets": [
+        "brute_force",
+        "password_spray",
+        "credential_stuffing",
+        "http_flood",
+        "account_lockout"
+      ],
+      "legacyType": "ips"
+    },
+    {
+      "id": "account_protection",
+      "category": "identity",
+      "sq": "Mbrojtja e llogarisë",
+      "en": "Account protection",
+      "description": [
+        "Zbut ngjarjet e përsëritura të hyrjes.",
+        "Reduces repeated sign-in events."
+      ],
+      "mode": "mitigate",
+      "targets": [
+        "brute_force",
+        "password_spray",
+        "credential_stuffing",
+        "account_lockout"
+      ],
+      "legacyType": "ips"
+    },
+    {
+      "id": "session_protection",
+      "category": "identity",
+      "sq": "Mbrojtja e sesionit",
+      "en": "Session protection",
+      "description": [
+        "Kontrollon integritetin e sesioneve virtuale.",
+        "Checks virtual session integrity."
+      ],
+      "mode": "block",
+      "targets": [
+        "session_hijack",
+        "token_misuse",
+        "csrf"
+      ],
+      "legacyType": "encryption"
+    },
+    {
+      "id": "waf",
+      "category": "application",
+      "sq": "Web Application Firewall",
+      "en": "Web Application Firewall",
+      "description": [
+        "Filtron skenarët virtualë të aplikacioneve.",
+        "Filters virtual application scenarios."
+      ],
+      "mode": "block",
+      "targets": [
+        "category:application",
+        "http_flood"
+      ],
+      "legacyType": "firewall"
+    },
+    {
+      "id": "input_validation",
+      "category": "application",
+      "sq": "Validimi i hyrjeve",
+      "en": "Input validation",
+      "description": [
+        "Kontrollon hyrjet e aplikacionit në skenar.",
+        "Checks application inputs in the scenario."
+      ],
+      "mode": "block",
+      "targets": [
+        "sql_injection",
+        "xss",
+        "path_traversal",
+        "file_upload"
+      ],
+      "legacyType": "ips"
+    },
+    {
+      "id": "csrf_protection",
+      "category": "application",
+      "sq": "Mbrojtja CSRF",
+      "en": "CSRF protection",
+      "description": [
+        "Kontrollon kërkesat e sesionit në skenar.",
+        "Checks session requests in the scenario."
+      ],
+      "mode": "block",
+      "targets": [
+        "csrf"
+      ],
+      "legacyType": "ips"
+    },
+    {
+      "id": "file_isolation",
+      "category": "application",
+      "sq": "Izolimi i skedarëve",
+      "en": "File isolation",
+      "description": [
+        "Zbut ndikimin e skenarëve të skedarëve.",
+        "Reduces impact of file scenarios."
+      ],
+      "mode": "mitigate",
+      "targets": [
+        "path_traversal",
+        "file_upload"
+      ],
+      "legacyType": "acl"
+    },
+    {
+      "id": "ids",
+      "category": "monitoring",
+      "sq": "IDS",
+      "en": "IDS",
+      "description": [
+        "Zbulon ngjarje sipas pragut virtual.",
+        "Detects events using a virtual threshold."
+      ],
+      "mode": "legacy",
+      "targets": [],
+      "legacyType": "ids"
+    },
+    {
+      "id": "flow_monitoring",
+      "category": "monitoring",
+      "sq": "Monitorimi i rrjedhës",
+      "en": "Flow monitoring",
+      "description": [
+        "Zbulon ndryshime në trafikun virtual.",
+        "Detects changes in virtual traffic."
+      ],
+      "mode": "detect",
+      "targets": [
+        "category:availability",
+        "port_scan",
+        "mitm",
+        "route_instability"
+      ],
+      "legacyType": "ids"
+    },
+    {
+      "id": "audit_logging",
+      "category": "monitoring",
+      "sq": "Regjistrimi i auditimit",
+      "en": "Audit logging",
+      "description": [
+        "Regjistron ngjarjet e identitetit dhe aplikacioneve.",
+        "Records identity and application events."
+      ],
+      "mode": "detect",
+      "targets": [
+        "category:identity",
+        "category:application"
+      ],
+      "legacyType": "ids"
+    },
+    {
+      "id": "alert_correlation",
+      "category": "monitoring",
+      "sq": "Korrelacioni i alarmeve",
+      "en": "Alert correlation",
+      "description": [
+        "Lidh ngjarjet me nivel të lartë në skenar.",
+        "Correlates high-severity scenario events."
+      ],
+      "mode": "detect",
+      "targets": [
+        "*"
+      ],
+      "legacyType": "ids"
+    },
+    {
+      "id": "anomaly_detection",
+      "category": "monitoring",
+      "sq": "Zbulimi i anomalive",
+      "en": "Anomaly detection",
+      "description": [
+        "Zbulon anomali mbi pragun virtual.",
+        "Detects anomalies above a virtual threshold."
+      ],
+      "mode": "detect",
+      "targets": [
+        "*"
+      ],
+      "legacyType": "ids"
+    },
+    {
+      "id": "ips",
+      "category": "resilience",
+      "sq": "IPS",
+      "en": "IPS",
+      "description": [
+        "Parandalon skenarët e përcaktuar virtualë.",
+        "Prevents designated virtual scenarios."
+      ],
+      "mode": "legacy",
+      "targets": [],
+      "legacyType": "ips"
+    },
+    {
+      "id": "encryption",
+      "category": "resilience",
+      "sq": "Kriptimi",
+      "en": "Encryption",
+      "description": [
+        "Mbron konfidencialitetin e trafikut dhe sesioneve.",
+        "Protects traffic and session confidentiality."
+      ],
+      "mode": "legacy",
+      "targets": [],
+      "legacyType": "encryption"
+    },
+    {
+      "id": "traffic_shaping",
+      "category": "resilience",
+      "sq": "Menaxhimi i trafikut",
+      "en": "Traffic shaping",
+      "description": [
+        "Zbut ngarkesën në skenarët e disponueshmërisë.",
+        "Reduces load in availability scenarios."
+      ],
+      "mode": "mitigate",
+      "targets": [
+        "category:availability"
+      ],
+      "legacyType": "ips"
+    },
+    {
+      "id": "connection_limits",
+      "category": "resilience",
+      "sq": "Kufijtë e lidhjeve",
+      "en": "Connection limits",
+      "description": [
+        "Zbut presionin mbi lidhjet virtuale.",
+        "Reduces pressure on virtual connections."
+      ],
+      "mode": "mitigate",
+      "targets": [
+        "syn_flood",
+        "connection_exhaustion",
+        "http_flood"
+      ],
+      "legacyType": "ips"
+    },
+    {
+      "id": "redundancy",
+      "category": "resilience",
+      "sq": "Redundanca",
+      "en": "Redundancy",
+      "description": [
+        "Zbut ndikimin e ndërprerjeve në skenar.",
+        "Reduces outage impact in the scenario."
+      ],
+      "mode": "mitigate",
+      "targets": [
+        "category:availability",
+        "route_instability"
+      ],
+      "legacyType": "ips"
+    }
+  ]
+}
