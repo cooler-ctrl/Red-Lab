@@ -1,0 +1,3482 @@
+{
+  "2 mësime · rreth 20 minuta": {
+    "sq": "2 mësime · rreth 20 minuta",
+    "en": "2 lessons · about 20 minutes"
+  },
+  "Administrim i ndarë": {
+    "sq": "Administrim i ndarë",
+    "en": "Separate administration"
+  },
+  "Adresa e email-it nuk është e vlefshme.": {
+    "sq": "Adresa e email-it nuk është e vlefshme.",
+    "en": "The email address is invalid."
+  },
+  "Alternativa e saktë mungon.": {
+    "sq": "Alternativa e saktë mungon.",
+    "en": "The correct option is missing."
+  },
+  "Analist i skenarëve": {
+    "sq": "Analist i skenarëve",
+    "en": "Scenario analyst"
+  },
+  "Analizo evidencë të parapërgatitur nga një rrjet zyre fiktiv dhe rendit masat e rekomanduara të sigurisë.": {
+    "sq": "Analizo evidencë të parapërgatitur nga një rrjet zyre fiktiv dhe rendit masat e rekomanduara të sigurisë.",
+    "en": "Analyze prepared evidence from a fictional office network and prioritize recommended security measures."
+  },
+  "Bazat e sigurisë": {
+    "sq": "Bazat e sigurisë",
+    "en": "Security foundations"
+  },
+  "Cila deklaratë për përgjegjësinë e përbashkët cloud është më e saktë?": {
+    "sq": "Cila deklaratë për përgjegjësinë e përbashkët cloud është më e saktë?",
+    "en": "Which statement about shared cloud responsibility is most accurate?"
+  },
+  "Cili objektiv i modelit CIA lidhet drejtpërdrejt me qasjen në shërbim kur nevojitet?": {
+    "sq": "Cili objektiv i modelit CIA lidhet drejtpërdrejt me qasjen në shërbim kur nevojitet?",
+    "en": "Which CIA objective directly relates to access to a service when needed?"
+  },
+  "Cili është hapi i përshtatshëm për ": {
+    "sq": "Cili është hapi i përshtatshëm për ",
+    "en": "What is the appropriate step for "
+  },
+  "Dallo faktet e regjistruara nga hipotezat që kërkojnë konfirmim.": {
+    "sq": "Dallo faktet e regjistruara nga hipotezat që kërkojnë konfirmim.",
+    "en": "Distinguish recorded facts from hypotheses requiring confirmation."
+  },
+  "Detektim ndërhyrjesh": {
+    "sq": "Detektim ndërhyrjesh",
+    "en": "Intrusion detection"
+  },
+  "Disa hyrje të dështuara për një llogari pune.": {
+    "sq": "Disa hyrje të dështuara për një llogari pune.",
+    "en": "Several failed logins for a work account."
+  },
+  "Disponueshmëria synon që përdoruesit e autorizuar të kenë qasje te shërbimi kur u duhet.": {
+    "sq": "Disponueshmëria synon që përdoruesit e autorizuar të kenë qasje te shërbimi kur u duhet.",
+    "en": "Availability aims to ensure authorized users can access a service when they need it."
+  },
+  "Disponueshmëria": {
+    "sq": "Disponueshmëria",
+    "en": "Availability"
+  },
+  "Dokumenti është tepër i madh.": {
+    "sq": "Dokumenti është tepër i madh.",
+    "en": "The document is too large."
+  },
+  "Dokumento përgjigjen": {
+    "sq": "Dokumento përgjigjen",
+    "en": "Document the response"
+  },
+  "Ekipi i IT-së i kompanisë fiktive Contoso ka dorëzuar një inventar statik të rrjetit për shqyrtim. Detyra jote është të interpretosh sinjalet e shënuara dhe të përgatitësh rekomandime për pronarët e sistemit.": {
+    "sq": "Ekipi i IT-së i kompanisë fiktive Contoso ka dorëzuar një inventar statik të rrjetit për shqyrtim. Detyra jote është të interpretosh sinjalet e shënuara dhe të përgatitësh rekomandime për pronarët e sistemit.",
+    "en": "The fictional company Contoso's IT team submitted a static network inventory for review. Interpret the recorded signals and prepare recommendations for system owners."
+  },
+  "Ekipi shqyrton listën e roleve dhe një raport fiktiv auditimi për të konfirmuar që shërbimi ka vetëm qasje të nevojshme dhe që ndryshimet e rëndësishme regjistrohen.": {
+    "sq": "Ekipi shqyrton listën e roleve dhe një raport fiktiv auditimi për të konfirmuar që shërbimi ka vetëm qasje të nevojshme dhe që ndryshimet e rëndësishme regjistrohen.",
+    "en": "The team reviews the role list and a fictional audit report to confirm that the service has only necessary access and important changes are logged."
+  },
+  "Emri i përdoruesit duhet të ketë të paktën 3 karaktere.": {
+    "sq": "Emri i përdoruesit duhet të ketë të paktën 3 karaktere.",
+    "en": "The username must contain at least 3 characters."
+  },
+  "Emri i përdoruesit ose fjalëkalimi janë gabim.": {
+    "sq": "Emri i përdoruesit ose fjalëkalimi janë gabim.",
+    "en": "The username or password is incorrect."
+  },
+  "Emri është tepër i gjatë.": {
+    "sq": "Emri është tepër i gjatë.",
+    "en": "The name is too long."
+  },
+  "Emër i pavlefshëm.": {
+    "sq": "Emër i pavlefshëm.",
+    "en": "Invalid name."
+  },
+  "Fjalëkalimet nuk përputhen.": {
+    "sq": "Fjalëkalimet nuk përputhen.",
+    "en": "Passwords do not match."
+  },
+  "Fjalëkalimi aktual është gabim.": {
+    "sq": "Fjalëkalimi aktual është gabim.",
+    "en": "The current password is incorrect."
+  },
+  "Fjalëkalimi duhet të ketë të paktën 6 karaktere.": {
+    "sq": "Fjalëkalimi duhet të ketë të paktën 6 karaktere.",
+    "en": "The password must contain at least 6 characters."
+  },
+  "Fjalëkalimi u ndryshua.": {
+    "sq": "Fjalëkalimi u ndryshua.",
+    "en": "Password changed."
+  },
+  "Fshijnë automatikisht llogaritë e panevojshme": {
+    "sq": "Fshijnë automatikisht llogaritë e panevojshme",
+    "en": "Automatically delete unnecessary accounts"
+  },
+  "Fushë teksti e munguar ose tepër e gjatë.": {
+    "sq": "Fushë teksti e munguar ose tepër e gjatë.",
+    "en": "A text field is missing or too long."
+  },
+  "Gabim në databazë. Kontrollo migrimin e workspace.": {
+    "sq": "Gabim në databazë. Kontrollo migrimin e workspace.",
+    "en": "Database error. Check the workspace migration."
+  },
+  "Gabim në lidhjen me databazën. Kontrollo konfigurimin.": {
+    "sq": "Gabim në lidhjen me databazën. Kontrollo konfigurimin.",
+    "en": "Database connection error. Check the configuration."
+  },
+  "Garantojnë se nuk ka pasur incident": {
+    "sq": "Garantojnë se nuk ka pasur incident",
+    "en": "Guarantee that no incident occurred"
+  },
+  "Gjej asetet që ruajnë të dhëna ose lejojnë qasje administrative.": {
+    "sq": "Gjej asetet që ruajnë të dhëna ose lejojnë qasje administrative.",
+    "en": "Find assets that store data or allow administrative access."
+  },
+  "Gjithmonë një incident të konfirmuar": {
+    "sq": "Gjithmonë një incident të konfirmuar",
+    "en": "Always a confirmed incident"
+  },
+  "Hap i përsëritur.": {
+    "sq": "Hap i përsëritur.",
+    "en": "Duplicate step."
+  },
+  "Hape mësimin": {
+    "sq": "Hape mësimin",
+    "en": "Open lesson"
+  },
+  "Hyr në llogari.": {
+    "sq": "Hyr në llogari.",
+    "en": "Sign in to your account."
+  },
+  "Hyrje e suksesshme nga një pajisje që nuk është parë më parë.": {
+    "sq": "Hyrje e suksesshme nga një pajisje që nuk është parë më parë.",
+    "en": "Successful login from a previously unseen device."
+  },
+  "Identifikues ose lloj pajisjeje i pavlefshëm.": {
+    "sq": "Identifikues ose lloj pajisjeje i pavlefshëm.",
+    "en": "Invalid identifier or device type."
+  },
+  "Injoro evidencën dhe mbyll shqyrtimin.": {
+    "sq": "Injoro evidencën dhe mbyll shqyrtimin.",
+    "en": "Ignore the evidence and close the review."
+  },
+  "Inventari e shënon sistemin si jashtë mbështetjes.": {
+    "sq": "Inventari e shënon sistemin si jashtë mbështetjes.",
+    "en": "The inventory marks the system as no longer supported."
+  },
+  "JSON i pavlefshëm.": {
+    "sq": "JSON i pavlefshëm.",
+    "en": "Invalid JSON."
+  },
+  "Klienti menaxhon qendrën fizike të të dhënave": {
+    "sq": "Klienti menaxhon qendrën fizike të të dhënave",
+    "en": "The customer manages the physical data center"
+  },
+  "Kohët e sakta ndihmojnë ndërtimin e vijës kohore.": {
+    "sq": "Kohët e sakta ndihmojnë ndërtimin e vijës kohore.",
+    "en": "Accurate timestamps help build the timeline."
+  },
+  "Kompania fiktive Northstar Market përgatitet të publikojë një shërbim të ri. Një përmbledhje statike e konfigurimit tregon disa pika që ekipi i sigurisë duhet t’i shqyrtojë përpara publikimit.": {
+    "sq": "Kompania fiktive Northstar Market përgatitet të publikojë një shërbim të ri. Një përmbledhje statike e konfigurimit tregon disa pika që ekipi i sigurisë duhet t’i shqyrtojë përpara publikimit.",
+    "en": "The fictional company Northstar Market is preparing to launch a new service. A static configuration summary highlights several points for the security team to review before launch."
+  },
+  "Konceptet bazë të sigurisë, menaxhimit të rrezikut dhe kontrollit të qasjes.": {
+    "sq": "Konceptet bazë të sigurisë, menaxhimit të rrezikut dhe kontrollit të qasjes.",
+    "en": "Core security, risk management and access control concepts."
+  },
+  "Konfidencialiteti kufizon informacionin te personat e autorizuar. Integriteti ndihmon që të dhënat të mbeten të sakta dhe të mos ndryshohen pa leje. Disponueshmëria siguron që sistemet dhe informacioni të jenë gati kur përdoruesit e autorizuar kanë nevojë për to.": {
+    "sq": "Konfidencialiteti kufizon informacionin te personat e autorizuar. Integriteti ndihmon që të dhënat të mbeten të sakta dhe të mos ndryshohen pa leje. Disponueshmëria siguron që sistemet dhe informacioni të jenë gati kur përdoruesit e autorizuar kanë nevojë për to.",
+    "en": "Confidentiality limits information to authorized people. Integrity helps keep data accurate and prevents unauthorized changes. Availability ensures systems and information are ready when authorized users need them."
+  },
+  "Konfidencialiteti, integriteti dhe disponueshmëria": {
+    "sq": "Konfidencialiteti, integriteti dhe disponueshmëria",
+    "en": "Confidentiality, integrity and availability"
+  },
+  "Konfigurimi është pjesë e sigurisë": {
+    "sq": "Konfigurimi është pjesë e sigurisë",
+    "en": "Configuration is part of security"
+  },
+  "Konteksti dhe burime të tjera ndihmojnë verifikimin.": {
+    "sq": "Konteksti dhe burime të tjera ndihmojnë verifikimin.",
+    "en": "Context and other sources help verify the signal."
+  },
+  "Kontrollo klasifikimin e të dhënave dhe kufizo qasjen te rolet e miratuara.": {
+    "sq": "Kontrollo klasifikimin e të dhënave dhe kufizo qasjen te rolet e miratuara.",
+    "en": "Check data classification and restrict access to approved roles."
+  },
+  "Krahaso ekspozimin, rëndësinë e shërbimit dhe mundësinë e zbutjes.": {
+    "sq": "Krahaso ekspozimin, rëndësinë e shërbimit dhe mundësinë e zbutjes.",
+    "en": "Compare exposure, service importance and mitigation options."
+  },
+  "Krahaso me historikun e llogarisë dhe orarin e përdoruesit.": {
+    "sq": "Krahaso me historikun e llogarisë dhe orarin e përdoruesit.",
+    "en": "Compare with the account history and the user's schedule."
+  },
+  "Krijo një bazë krahasimi": {
+    "sq": "Krijo një bazë krahasimi",
+    "en": "Establish a baseline"
+  },
+  "Kufijtë e besimit": {
+    "sq": "Kufijtë e besimit",
+    "en": "Trust boundaries"
+  },
+  "Kuize të kaluara": {
+    "sq": "Kuize të kaluara",
+    "en": "Quizzes passed"
+  },
+  "Kuizi skadoi. Hape përsëri.": {
+    "sq": "Kuizi skadoi. Hape përsëri.",
+    "en": "The quiz expired. Open it again."
+  },
+  "Ky emër përdoruesi ose email është i zënë.": {
+    "sq": "Ky emër përdoruesi ose email është i zënë.",
+    "en": "This username or email is already taken."
+  },
+  "Kërcënimi është një shkak i mundshëm i dëmit; cenueshmëria është një dobësi që mund të shfrytëzohet; rreziku përshkruan mundësinë dhe ndikimin kur këto bashkëveprojnë. Vlerësimi i rrezikut ndihmon ekipet të zgjedhin masa proporcionale.": {
+    "sq": "Kërcënimi është një shkak i mundshëm i dëmit; cenueshmëria është një dobësi që mund të shfrytëzohet; rreziku përshkruan mundësinë dhe ndikimin kur këto bashkëveprojnë. Vlerësimi i rrezikut ndihmon ekipet të zgjedhin masa proporcionale.",
+    "en": "A threat is a potential cause of harm; a vulnerability is a weakness that could be exploited; risk describes the likelihood and impact when these interact. Risk assessment helps teams choose proportionate measures."
+  },
+  "Kërko korrelacion me log-et e proxy-t dhe aktivitetin e planifikuar.": {
+    "sq": "Kërko korrelacion me log-et e proxy-t dhe aktivitetin e planifikuar.",
+    "en": "Look for correlation with proxy logs and scheduled activity."
+  },
+  "Lejet të mos rishikohen pas krijimit": {
+    "sq": "Lejet të mos rishikohen pas krijimit",
+    "en": "Permissions should never be reviewed after creation"
+  },
+  "Lidh disa ngjarje të regjistruara në një skenar fiktiv dhe përcakto çfarë duhet hetuar më tej.": {
+    "sq": "Lidh disa ngjarje të regjistruara në një skenar fiktiv dhe përcakto çfarë duhet hetuar më tej.",
+    "en": "Connect several recorded events in a fictional scenario and determine what needs further investigation."
+  },
+  "Lidh evidencën me asetet": {
+    "sq": "Lidh evidencën me asetet",
+    "en": "Map evidence to assets"
+  },
+  "Lidh sinjalet": {
+    "sq": "Lidh sinjalet",
+    "en": "Correlate signals"
+  },
+  "Lidhe çdo rekomandim me ekipin që mund ta vlerësojë dhe miratojë.": {
+    "sq": "Lidhe çdo rekomandim me ekipin që mund ta vlerësojë dhe miratojë.",
+    "en": "Link each recommendation to the team that can assess and approve it."
+  },
+  "Lidhje e pavlefshme ose e përsëritur.": {
+    "sq": "Lidhje e pavlefshme ose e përsëritur.",
+    "en": "Invalid or duplicate connection."
+  },
+  "Lista duhet të ketë 1–50 elemente.": {
+    "sq": "Lista duhet të ketë 1–50 elemente.",
+    "en": "The list must contain 1–50 items."
+  },
+  "Lloj i pavlefshëm.": {
+    "sq": "Lloj i pavlefshëm.",
+    "en": "Invalid type."
+  },
+  "Lloj ose slug i pavlefshëm.": {
+    "sq": "Lloj ose slug i pavlefshëm.",
+    "en": "Invalid type or slug."
+  },
+  "Log-et japin evidencë për hyrje dhe ndryshime; ato ndihmojnë shqyrtimin, por nuk provojnë vetë se çdo sistem është i sigurt.": {
+    "sq": "Log-et japin evidencë për hyrje dhe ndryshime; ato ndihmojnë shqyrtimin, por nuk provojnë vetë se çdo sistem është i sigurt.",
+    "en": "Logs provide evidence of logins and changes; they support review but cannot by themselves prove every system is secure."
+  },
+  "Log-et mbështesin hetimin dhe auditimin.": {
+    "sq": "Log-et mbështesin hetimin dhe auditimin.",
+    "en": "Logs support investigation and auditing."
+  },
+  "Manipulo tabelën ARP": {
+    "sq": "Manipulo tabelën ARP",
+    "en": "Manipulate the ARP table"
+  },
+  "Me të drejta administratori për çdo shërbim": {
+    "sq": "Me të drejta administratori për çdo shërbim",
+    "en": "With administrator rights for every service"
+  },
+  "Metodë e pavlefshme.": {
+    "sq": "Metodë e pavlefshme.",
+    "en": "Invalid method."
+  },
+  "Misioni u nis. Mund të plotësosh hapat kur të jesh gati.": {
+    "sq": "Misioni u nis. Mund të plotësosh hapat kur të jesh gati.",
+    "en": "Mission started. Complete the steps when you are ready."
+  },
+  "Modeli i përgjegjësisë së përbashkët": {
+    "sq": "Modeli i përgjegjësisë së përbashkët",
+    "en": "Shared responsibility model"
+  },
+  "Mund ta provosh përsëri.": {
+    "sq": "Mund ta provosh përsëri.",
+    "en": "You can try again."
+  },
+  "Mësim i pavlefshëm.": {
+    "sq": "Mësim i pavlefshëm.",
+    "en": "Invalid lesson."
+  },
+  "Mësime": {
+    "sq": "Mësime",
+    "en": "Lessons"
+  },
+  "Mësimi nuk u gjet në këtë kurs.": {
+    "sq": "Mësimi nuk u gjet në këtë kurs.",
+    "en": "The lesson was not found in this course."
+  },
+  "Mësimi nuk u gjet.": {
+    "sq": "Mësimi nuk u gjet.",
+    "en": "Lesson not found."
+  },
+  "Mësimi u përfundua": {
+    "sq": "Mësimi u përfundua",
+    "en": "Lesson completed"
+  },
+  "Mësimi u shënua i përfunduar.": {
+    "sq": "Mësimi u shënua i përfunduar.",
+    "en": "Lesson marked complete."
+  },
+  "Mësues në trajnim": {
+    "sq": "Mësues në trajnim",
+    "en": "Teacher in training"
+  },
+  "Ndarja varet nga shërbimi dhe konfigurimi.": {
+    "sq": "Ndarja varet nga shërbimi dhe konfigurimi.",
+    "en": "The division depends on the service and configuration."
+  },
+  "Ndarja varet nga shërbimi": {
+    "sq": "Ndarja varet nga shërbimi",
+    "en": "The division depends on the service"
+  },
+  "Ndihmojnë të shihet kush bëri ndryshime dhe kur": {
+    "sq": "Ndihmojnë të shihet kush bëri ndryshime dhe kur",
+    "en": "Help identify who made changes and when"
+  },
+  "Ndërfaqja e administrimit është e arritshme nga zona e përdoruesve.": {
+    "sq": "Ndërfaqja e administrimit është e arritshme nga zona e përdoruesve.",
+    "en": "The management interface is reachable from the user zone."
+  },
+  "Ndërto vijën kohore": {
+    "sq": "Ndërto vijën kohore",
+    "en": "Build the timeline"
+  },
+  "Ndërtues rrjeti": {
+    "sq": "Ndërtues rrjeti",
+    "en": "Network builder"
+  },
+  "Ngjarjet nga pajisjet nuk mblidhen në një vend të përbashkët.": {
+    "sq": "Ngjarjet nga pajisjet nuk mblidhen në një vend të përbashkët.",
+    "en": "Device events are not collected in one place."
+  },
+  "Njohuri të verifikuara": {
+    "sq": "Njohuri të verifikuara",
+    "en": "Verified knowledge"
+  },
+  "Një alarm është pikënisje për shqyrtim, jo provë e vetme për një incident. Analisti verifikon kontekstin, ruan evidencën sipas procedurës dhe përshkallëzon kur kriteret e organizatës plotësohen.": {
+    "sq": "Një alarm është pikënisje për shqyrtim, jo provë e vetme për një incident. Analisti verifikon kontekstin, ruan evidencën sipas procedurës dhe përshkallëzon kur kriteret e organizatës plotësohen.",
+    "en": "An alert is a starting point for review, not sufficient proof of an incident. The analyst verifies context, preserves evidence according to procedure and escalates when organizational criteria are met."
+  },
+  "Një bazë e sjelljes së zakonshme ndihmon ekipin të vërejë ndryshime. Log-et e autentikimit, DNS-it, proxy-t dhe pajisjeve të rrjetit japin pamje të ndryshme; koha e sinkronizuar dhe burimi i shënuar e bëjnë korrelacionin më të dobishëm.": {
+    "sq": "Një bazë e sjelljes së zakonshme ndihmon ekipin të vërejë ndryshime. Log-et e autentikimit, DNS-it, proxy-t dhe pajisjeve të rrjetit japin pamje të ndryshme; koha e sinkronizuar dhe burimi i shënuar e bëjnë korrelacionin më të dobishëm.",
+    "en": "A baseline of normal behavior helps the team notice changes. Authentication, DNS, proxy and network device logs provide different views; synchronized timestamps and source labels make correlation more useful."
+  },
+  "Një kontroll mund të ndihmojë më shumë se një objektiv. Kopjet rezervë mbështesin disponueshmërinë, ndërsa kontrollet e ndryshimeve dhe verifikimi i kopjeve ndihmojnë integritetin. Zgjedhja e kontrolleve nis nga ndikimi që organizata dëshiron të ulë.": {
+    "sq": "Një kontroll mund të ndihmojë më shumë se një objektiv. Kopjet rezervë mbështesin disponueshmërinë, ndërsa kontrollet e ndryshimeve dhe verifikimi i kopjeve ndihmojnë integritetin. Zgjedhja e kontrolleve nis nga ndikimi që organizata dëshiron të ulë.",
+    "en": "A control can support more than one objective. Backups support availability, while change controls and backup verification support integrity. Control selection starts with the impact the organization wants to reduce."
+  },
+  "Një port përdoret më shumë se një herë.": {
+    "sq": "Një port përdoret më shumë se një herë.",
+    "en": "A port is used more than once."
+  },
+  "Një praktikant që përgatit raporte mund të ketë qasje vetëm për lexim te raportet e nevojshme. Lejet për pagesa dhe administrim mbeten te rolet përkatëse dhe rishikohen nga pronari i sistemit.": {
+    "sq": "Një praktikant që përgatit raporte mund të ketë qasje vetëm për lexim te raportet e nevojshme. Lejet për pagesa dhe administrim mbeten te rolet përkatëse dhe rishikohen nga pronari i sistemit.",
+    "en": "An intern preparing reports may have read-only access to the necessary reports. Payment and administration permissions remain with the appropriate roles and are reviewed by the system owner."
+  },
+  "Një sinjal që kërkon verifikim": {
+    "sq": "Një sinjal që kërkon verifikim",
+    "en": "A signal requiring verification"
+  },
+  "Nuk mund të ndryshosh llogarinë tënde këtu.": {
+    "sq": "Nuk mund të ndryshosh llogarinë tënde këtu.",
+    "en": "You cannot change your own account here."
+  },
+  "Në vazhdim": {
+    "sq": "Në vazhdim",
+    "en": "In progress"
+  },
+  "Nëse një stacion pune dërgon më shumë kërkesa se zakonisht, ekipi krahason log-et e pajisjes, DNS-it dhe proxy-t, pastaj pyet pronarin për ndryshimet e planifikuara përpara se të marrë masa.": {
+    "sq": "Nëse një stacion pune dërgon më shumë kërkesa se zakonisht, ekipi krahason log-et e pajisjes, DNS-it dhe proxy-t, pastaj pyet pronarin për ndryshimet e planifikuara përpara se të marrë masa.",
+    "en": "If a workstation sends more requests than usual, the team compares device, DNS and proxy logs, then asks the owner about planned changes before taking action."
+  },
+  "Ofruesi cloud mbron infrastrukturën bazë të shërbimit. Organizata zakonisht mbetet përgjegjëse për llogaritë, lejet, të dhënat dhe konfigurimet që zgjedh. Kufiri i saktë ndryshon sipas llojit të shërbimit dhe duhet kontrolluar në dokumentacionin e ofruesit.": {
+    "sq": "Ofruesi cloud mbron infrastrukturën bazë të shërbimit. Organizata zakonisht mbetet përgjegjëse për llogaritë, lejet, të dhënat dhe konfigurimet që zgjedh. Kufiri i saktë ndryshon sipas llojit të shërbimit dhe duhet kontrolluar në dokumentacionin e ofruesit.",
+    "en": "The cloud provider protects the service's underlying infrastructure. The organization usually remains responsible for its accounts, permissions, data and chosen configurations. The exact boundary varies by service type and should be checked in the provider's documentation."
+  },
+  "Ofruesi dhe klienti ndajnë kontrolle sipas shërbimit": {
+    "sq": "Ofruesi dhe klienti ndajnë kontrolle sipas shërbimit",
+    "en": "The provider and customer share controls depending on the service"
+  },
+  "Ofruesi menaxhon çdo llogari dhe leje të klientit": {
+    "sq": "Ofruesi menaxhon çdo llogari dhe leje të klientit",
+    "en": "The provider manages every customer account and permission"
+  },
+  "Ofruesi mirëmban qendrën e të dhënave dhe pajisjet bazë; ekipi i aplikacionit menaxhon përdoruesit, të dhënat dhe konfigurimin e qasjes së aplikacionit.": {
+    "sq": "Ofruesi mirëmban qendrën e të dhënave dhe pajisjet bazë; ekipi i aplikacionit menaxhon përdoruesit, të dhënat dhe konfigurimin e qasjes së aplikacionit.",
+    "en": "The provider maintains the data center and underlying equipment; the application team manages users, data and application access configuration."
+  },
+  "Pa rishikim të pronarit": {
+    "sq": "Pa rishikim të pronarit",
+    "en": "Without an owner review"
+  },
+  "Pajisje e pavlefshme.": {
+    "sq": "Pajisje e pavlefshme.",
+    "en": "Invalid device."
+  },
+  "Parandalim ndërhyrjesh": {
+    "sq": "Parandalim ndërhyrjesh",
+    "en": "Intrusion prevention"
+  },
+  "Plotëso të gjitha fushat e detyrueshme.": {
+    "sq": "Plotëso të gjitha fushat e detyrueshme.",
+    "en": "Complete all required fields."
+  },
+  "Plotëso të gjitha fushat.": {
+    "sq": "Plotëso të gjitha fushat.",
+    "en": "Complete all fields."
+  },
+  "Plotëso çdo pyetje.": {
+    "sq": "Plotëso çdo pyetje.",
+    "en": "Complete every question."
+  },
+  "Politika lejon veprime për të gjitha burimet (*).": {
+    "sq": "Politika lejon veprime për të gjitha burimet (*).",
+    "en": "The policy permits actions on all resources (*)."
+  },
+  "Privilegji minimal kufizon lejet te ato që kërkohen për punën e caktuar.": {
+    "sq": "Privilegji minimal kufizon lejet te ato që kërkohen për punën e caktuar.",
+    "en": "Least privilege limits permissions to those needed for the assigned task."
+  },
+  "Projekti është ndryshuar në një dritare tjetër. Rihape para ruajtjes.": {
+    "sq": "Projekti është ndryshuar në një dritare tjetër. Rihape para ruajtjes.",
+    "en": "The project was changed in another window. Reopen it before saving."
+  },
+  "Propozo kontrolle mbrojtëse": {
+    "sq": "Propozo kontrolle mbrojtëse",
+    "en": "Propose protective controls"
+  },
+  "Provo fjalëkalime": {
+    "sq": "Provo fjalëkalime",
+    "en": "Try passwords"
+  },
+  "Pse ndahet rrjeti në zona?": {
+    "sq": "Pse ndahet rrjeti në zona?",
+    "en": "Why is a network divided into zones?"
+  },
+  "Pse organizatat i ndajnë rrjetet në zona?": {
+    "sq": "Pse organizatat i ndajnë rrjetet në zona?",
+    "en": "Why do organizations divide networks into zones?"
+  },
+  "Pse sinkronizohen orët e log-eve?": {
+    "sq": "Pse sinkronizohen orët e log-eve?",
+    "en": "Why are log clocks synchronized?"
+  },
+  "PËRFUNDUAR": {
+    "sq": "PËRFUNDUAR",
+    "en": "COMPLETED"
+  },
+  "Për ta bërë çdo pajisje publike": {
+    "sq": "Për ta bërë çdo pajisje publike",
+    "en": "To make every device public"
+  },
+  "Për të hequr autentikimin": {
+    "sq": "Për të hequr autentikimin",
+    "en": "To remove authentication"
+  },
+  "Për të hequr nevojën për identitete": {
+    "sq": "Për të hequr nevojën për identitete",
+    "en": "To remove the need for identities"
+  },
+  "Për të kufizuar komunikimin sipas nevojës": {
+    "sq": "Për të kufizuar komunikimin sipas nevojës",
+    "en": "To limit communication according to need"
+  },
+  "Për të kufizuar komunikimin te rrjedhat e nevojshme": {
+    "sq": "Për të kufizuar komunikimin te rrjedhat e nevojshme",
+    "en": "To limit communication to required flows"
+  },
+  "Për të lidhur ngjarjet në kohë": {
+    "sq": "Për të lidhur ngjarjet në kohë",
+    "en": "To correlate events over time"
+  },
+  "Për të ndaluar mbledhjen e log-eve": {
+    "sq": "Për të ndaluar mbledhjen e log-eve",
+    "en": "To stop log collection"
+  },
+  "Për të ndryshuar adresat IP": {
+    "sq": "Për të ndryshuar adresat IP",
+    "en": "To change IP addresses"
+  },
+  "Për të publikuar të dhënat": {
+    "sq": "Për të publikuar të dhënat",
+    "en": "To publish data"
+  },
+  "Për të shqyrtuar ndryshimet dhe qasjet": {
+    "sq": "Për të shqyrtuar ndryshimet dhe qasjet",
+    "en": "To review changes and access"
+  },
+  "Për të zëvendësuar kontrollin e qasjes": {
+    "sq": "Për të zëvendësuar kontrollin e qasjes",
+    "en": "To replace access control"
+  },
+  "Për të çaktivizuar segmentimin": {
+    "sq": "Për të çaktivizuar segmentimin",
+    "en": "To disable segmentation"
+  },
+  "Për t’i bërë të gjitha pajisjet publike": {
+    "sq": "Për t’i bërë të gjitha pajisjet publike",
+    "en": "To make all devices public"
+  },
+  "Përcakto burimet e log-eve dhe përgjegjësinë për shqyrtimin e tyre.": {
+    "sq": "Përcakto burimet e log-eve dhe përgjegjësinë për shqyrtimin e tyre.",
+    "en": "Identify log sources and responsibility for reviewing them."
+  },
+  "Përcakto cilat ngjarje duhet të regjistrohen dhe kush i shqyrton ato.": {
+    "sq": "Përcakto cilat ngjarje duhet të regjistrohen dhe kush i shqyrton ato.",
+    "en": "Determine which events should be logged and who reviews them."
+  },
+  "Përcakto cilat ngjarje ndajnë llogarinë, pajisjen ose segmentin.": {
+    "sq": "Përcakto cilat ngjarje ndajnë llogarinë, pajisjen ose segmentin.",
+    "en": "Identify which events share an account, device or segment."
+  },
+  "Përcakto pronarët e veprimeve": {
+    "sq": "Përcakto pronarët e veprimeve",
+    "en": "Assign action owners"
+  },
+  "Përcakto se cilat pajisje ose shërbime përshkruhen nga secili sinjal.": {
+    "sq": "Përcakto se cilat pajisje ose shërbime përshkruhen nga secili sinjal.",
+    "en": "Determine which devices or services each signal describes."
+  },
+  "Përcakto si ekipi do të konfirmojë ndryshimet në mjedisin e vet të autorizuar.": {
+    "sq": "Përcakto si ekipi do të konfirmojë ndryshimet në mjedisin e vet të autorizuar.",
+    "en": "Determine how the team will verify changes in its authorized environment."
+  },
+  "Përdor formularin e daljes.": {
+    "sq": "Përdor formularin e daljes.",
+    "en": "Use the sign-out form."
+  },
+  "Përdor qasje private, role me privilegj minimal dhe regjistrim të audituar si propozime.": {
+    "sq": "Përdor qasje private, role me privilegj minimal dhe regjistrim të audituar si propozime.",
+    "en": "Propose private access, least-privilege roles and audited logging."
+  },
+  "Përdor të paktën 10 karaktere dhe konfirmo fjalëkalimin.": {
+    "sq": "Përdor të paktën 10 karaktere dhe konfirmo fjalëkalimin.",
+    "en": "Use at least 10 characters and confirm the password."
+  },
+  "Përdorimi në vendimmarrje": {
+    "sq": "Përdorimi në vendimmarrje",
+    "en": "Use in decision-making"
+  },
+  "Përdoruesi u përditësua.": {
+    "sq": "Përdoruesi u përditësua.",
+    "en": "User updated."
+  },
+  "Përfundo të gjitha mësimet dhe kalo kuizin me të paktën 70%.": {
+    "sq": "Përfundo të gjitha mësimet dhe kalo kuizin me të paktën 70%.",
+    "en": "Complete all lessons and pass the quiz with at least 70%."
+  },
+  "Përfundove me këtë mësim?": {
+    "sq": "Përfundove me këtë mësim?",
+    "en": "Finished this lesson?"
+  },
+  "Përfunduar": {
+    "sq": "Përfunduar",
+    "en": "Completed"
+  },
+  "Përgatit plan zëvendësimi ose uljeje rreziku me pronarin e shërbimit.": {
+    "sq": "Përgatit plan zëvendësimi ose uljeje rreziku me pronarin e shërbimit.",
+    "en": "Prepare a replacement or risk-reduction plan with the service owner."
+  },
+  "Përgatit rekomandimet": {
+    "sq": "Përgatit rekomandimet",
+    "en": "Prepare recommendations"
+  },
+  "Përgjegjësitë e përbashkëta, identitetet dhe dukshmëria në mjedise cloud.": {
+    "sq": "Përgjegjësitë e përbashkëta, identitetet dhe dukshmëria në mjedise cloud.",
+    "en": "Shared responsibilities, identities and visibility in cloud environments."
+  },
+  "Përgjegjësitë ndahen dhe kufiri i saktë varet nga lloji i shërbimit cloud.": {
+    "sq": "Përgjegjësitë ndahen dhe kufiri i saktë varet nga lloji i shërbimit cloud.",
+    "en": "Responsibilities are shared and the exact boundary depends on the cloud service type."
+  },
+  "Përmbajtja nuk u gjet.": {
+    "sq": "Përmbajtja nuk u gjet.",
+    "en": "Content not found."
+  },
+  "Përmbajtja u ruajt.": {
+    "sq": "Përmbajtja u ruajt.",
+    "en": "Content saved."
+  },
+  "Përmbledhje": {
+    "sq": "Përmbledhje",
+    "en": "Overview"
+  },
+  "Përparimi i misionit u ruajt.": {
+    "sq": "Përparimi i misionit u ruajt.",
+    "en": "Mission progress saved."
+  },
+  "Përparimi yt u ruajt në profil.": {
+    "sq": "Përparimi yt u ruajt në profil.",
+    "en": "Your progress was saved to your profile."
+  },
+  "Qasja administrative mund të kufizohet në një zonë të dedikuar dhe në pajisje të menaxhuara. Kjo e bën më të qartë kush mund të ndryshojë konfigurimin dhe ul numrin e sistemeve që ekspozohen ndaj gabimeve të zakonshme.": {
+    "sq": "Qasja administrative mund të kufizohet në një zonë të dedikuar dhe në pajisje të menaxhuara. Kjo e bën më të qartë kush mund të ndryshojë konfigurimin dhe ul numrin e sistemeve që ekspozohen ndaj gabimeve të zakonshme.",
+    "en": "Administrative access can be limited to a dedicated zone and managed devices. This clarifies who can change configuration and reduces the number of systems exposed to routine errors."
+  },
+  "Qasja caktohet sipas përgjegjësisë dhe kufizohet te burimet e nevojshme. Identitetet e shërbimeve duhet të kenë pronar, përdorim të dokumentuar dhe kredenciale të menaxhuara sipas praktikave të organizatës.": {
+    "sq": "Qasja caktohet sipas përgjegjësisë dhe kufizohet te burimet e nevojshme. Identitetet e shërbimeve duhet të kenë pronar, përdorim të dokumentuar dhe kredenciale të menaxhuara sipas praktikave të organizatës.",
+    "en": "Access is assigned by responsibility and limited to necessary resources. Service identities should have an owner, documented use and credentials managed according to organizational practices."
+  },
+  "Qasja është konfiguruar si publike.": {
+    "sq": "Qasja është konfiguruar si publike.",
+    "en": "Access is configured as public."
+  },
+  "Qendra e operacioneve të kompanisë fiktive Redwood po shqyrton disa rreshta log-esh nga një ushtrim trajnimi. Ngjarjet nuk vijnë nga sisteme reale dhe nuk tregojnë aktivitet aktual.": {
+    "sq": "Qendra e operacioneve të kompanisë fiktive Redwood po shqyrton disa rreshta log-esh nga një ushtrim trajnimi. Ngjarjet nuk vijnë nga sisteme reale dhe nuk tregojnë aktivitet aktual.",
+    "en": "The fictional company Redwood's operations center is reviewing several log entries from a training exercise. The events do not come from real systems or indicate current activity."
+  },
+  "Që klienti nuk menaxhon asnjë leje": {
+    "sq": "Që klienti nuk menaxhon asnjë leje",
+    "en": "That the customer manages no permissions"
+  },
+  "Që rrjeti nuk ka më nevojë për log-e": {
+    "sq": "Që rrjeti nuk ka më nevojë për log-e",
+    "en": "That the network no longer needs logs"
+  },
+  "Që të gjitha shërbimet kanë të njëjtin model": {
+    "sq": "Që të gjitha shërbimet kanë të njëjtin model",
+    "en": "That all services use the same model"
+  },
+  "Regjistrat e hyrjeve dhe ndryshimeve ndihmojnë t’i përgjigjemi pyetjes kush ndryshoi çfarë dhe kur. Ruajtja e tyre në një vend të menaxhuar, me kufij të përshtatshëm qasjeje, ndihmon hetimin dhe shqyrtimin periodik.": {
+    "sq": "Regjistrat e hyrjeve dhe ndryshimeve ndihmojnë t’i përgjigjemi pyetjes kush ndryshoi çfarë dhe kur. Ruajtja e tyre në një vend të menaxhuar, me kufij të përshtatshëm qasjeje, ndihmon hetimin dhe shqyrtimin periodik.",
+    "en": "Login and change records help answer who changed what and when. Keeping them in a managed location with appropriate access boundaries supports investigations and periodic review."
+  },
+  "Regjistrimi i ngjarjeve nuk është aktiv.": {
+    "sq": "Regjistrimi i ngjarjeve nuk është aktiv.",
+    "en": "Event logging is not enabled."
+  },
+  "Regjistrimi u krye me sukses! Mund të hyni tani.": {
+    "sq": "Regjistrimi u krye me sukses! Mund të hyni tani.",
+    "en": "Registration succeeded! You can sign in now."
+  },
+  "Rekomandimi lidhet me evidencën e skenarit.": {
+    "sq": "Rekomandimi lidhet me evidencën e skenarit.",
+    "en": "The recommendation follows from the scenario evidence."
+  },
+  "Rekomando ndarje të zonës së administrimit dhe qasje vetëm për administratorë.": {
+    "sq": "Rekomando ndarje të zonës së administrimit dhe qasje vetëm për administratorë.",
+    "en": "Recommend separating the management zone and limiting access to administrators."
+  },
+  "Rendit ngjarjet sipas kohës dhe shëno burimin e secilës.": {
+    "sq": "Rendit ngjarjet sipas kohës dhe shëno burimin e secilës.",
+    "en": "Order events by time and note the source of each."
+  },
+  "Rezultat i pavlefshëm.": {
+    "sq": "Rezultat i pavlefshëm.",
+    "en": "Invalid result."
+  },
+  "Rishikimi i identiteteve, ruajtja e sigurt e çelësave dhe zgjedhja e ekspozimit të rrjetit janë përgjegjësi që organizata duhet t’i planifikojë. Pronari i shërbimit dhe ekipi i sigurisë duhet të bien dakord për kontrollet dhe evidencën.": {
+    "sq": "Rishikimi i identiteteve, ruajtja e sigurt e çelësave dhe zgjedhja e ekspozimit të rrjetit janë përgjegjësi që organizata duhet t’i planifikojë. Pronari i shërbimit dhe ekipi i sigurisë duhet të bien dakord për kontrollet dhe evidencën.",
+    "en": "Identity review, secure key storage and network exposure choices are responsibilities the organization must plan. The service owner and security team should agree on controls and evidence."
+  },
+  "Role me kufij të qartë": {
+    "sq": "Role me kufij të qartë",
+    "en": "Roles with clear boundaries"
+  },
+  "Rritje e kërkesave DNS nga i njëjti segment pune.": {
+    "sq": "Rritje e kërkesave DNS nga i njëjti segment pune.",
+    "en": "An increase in DNS requests from the same work segment."
+  },
+  "Ruajtja dështoi. Kontrollo migrimin e databazës.": {
+    "sq": "Ruajtja dështoi. Kontrollo migrimin e databazës.",
+    "en": "Saving failed. Check the database migration."
+  },
+  "Segmentimi grupon pajisjet sipas funksionit dhe nivelit të besimit. Rrjeti i mysafirëve, pajisjet e punës dhe sistemet e administrimit zakonisht kanë nevoja të ndryshme. Rregullat mes zonave duhet të lejojnë vetëm komunikimin e kërkuar për shërbimin.": {
+    "sq": "Segmentimi grupon pajisjet sipas funksionit dhe nivelit të besimit. Rrjeti i mysafirëve, pajisjet e punës dhe sistemet e administrimit zakonisht kanë nevoja të ndryshme. Rregullat mes zonave duhet të lejojnë vetëm komunikimin e kërkuar për shërbimin.",
+    "en": "Segmentation groups devices by function and trust level. Guest networks, work devices and management systems usually have different needs. Rules between zones should allow only the communication required by the service."
+  },
+  "Segmentimi krijon kufij dhe lejon kontroll më të qartë të komunikimit mes grupeve të pajisjeve.": {
+    "sq": "Segmentimi krijon kufij dhe lejon kontroll më të qartë të komunikimit mes grupeve të pajisjeve.",
+    "en": "Segmentation creates boundaries and allows clearer control of communication between device groups."
+  },
+  "Segmentimi, kufijtë e besimit dhe monitorimi i sigurt i rrjeteve organizative.": {
+    "sq": "Segmentimi, kufijtë e besimit dhe monitorimi i sigurt i rrjeteve organizative.",
+    "en": "Segmentation, trust boundaries and safe monitoring of organizational networks."
+  },
+  "Sesioni i formularit skadoi. Rifresko faqen dhe provo përsëri.": {
+    "sq": "Sesioni i formularit skadoi. Rifresko faqen dhe provo përsëri.",
+    "en": "The form session expired. Refresh the page and try again."
+  },
+  "Shembull: klinikë e vogël": {
+    "sq": "Shembull: klinikë e vogël",
+    "en": "Example: small clinic"
+  },
+  "Shembull: shërbim aplikacioni": {
+    "sq": "Shembull: shërbim aplikacioni",
+    "en": "Example: application service"
+  },
+  "Shembull: zyrë me Wi-Fi për vizitorë": {
+    "sq": "Shembull: zyrë me Wi-Fi për vizitorë",
+    "en": "Example: office guest Wi-Fi"
+  },
+  "Shkruaj hapat e triagimit dhe personat që duhen njoftuar sipas procedurës.": {
+    "sq": "Shkruaj hapat e triagimit dhe personat që duhen njoftuar sipas procedurës.",
+    "en": "Write the triage steps and identify whom to notify according to procedure."
+  },
+  "Shqyrto inventarin e aseteve": {
+    "sq": "Shqyrto inventarin e aseteve",
+    "en": "Review the asset inventory"
+  },
+  "Shqyrto një inventar fiktiv cloud-i dhe përcakto cilat kontrolle duhen për të mbrojtur të dhënat dhe identitetet.": {
+    "sq": "Shqyrto një inventar fiktiv cloud-i dhe përcakto cilat kontrolle duhen për të mbrojtur të dhënat dhe identitetet.",
+    "en": "Review a fictional cloud inventory and determine which controls are needed to protect data and identities."
+  },
+  "Shumë tentativa. Provo përsëri pas 15 minutash.": {
+    "sq": "Shumë tentativa. Provo përsëri pas 15 minutash.",
+    "en": "Too many attempts. Try again in 15 minutes."
+  },
+  "Shëno nëse evidenca lidhet me ekspozim të të dhënave, privilegje apo mungesë monitorimi.": {
+    "sq": "Shëno nëse evidenca lidhet me ekspozim të të dhënave, privilegje apo mungesë monitorimi.",
+    "en": "Note whether the evidence concerns data exposure, privileges or missing monitoring."
+  },
+  "Shëno si të përfunduar": {
+    "sq": "Shëno si të përfunduar",
+    "en": "Mark as completed"
+  },
+  "Shënoje për të përditësuar progresin e kursit.": {
+    "sq": "Shënoje për të përditësuar progresin e kursit.",
+    "en": "Mark it to update course progress."
+  },
+  "Si caktohen lejet e një shërbimi?": {
+    "sq": "Si caktohen lejet e një shërbimi?",
+    "en": "How should a service's permissions be assigned?"
+  },
+  "Skenari u shënua i përfunduar.": {
+    "sq": "Skenari u shënua i përfunduar.",
+    "en": "Scenario marked complete."
+  },
+  "Slug i pavlefshëm.": {
+    "sq": "Slug i pavlefshëm.",
+    "en": "Invalid slug."
+  },
+  "Slug i përsëritur.": {
+    "sq": "Slug i përsëritur.",
+    "en": "Duplicate slug."
+  },
+  "Statusi i mësimit u përditësua.": {
+    "sq": "Statusi i mësimit u përditësua.",
+    "en": "Lesson status updated."
+  },
+  "Sugjero segmentim, cikël përditësimi dhe mbledhje të log-eve.": {
+    "sq": "Sugjero segmentim, cikël përditësimi dhe mbledhje të log-eve.",
+    "en": "Suggest segmentation, an update cycle and log collection."
+  },
+  "Topologji e pavlefshme ose tepër e madhe.": {
+    "sq": "Topologji e pavlefshme ose tepër e madhe.",
+    "en": "Invalid or oversized topology."
+  },
+  "Tri objektiva plotësuese": {
+    "sq": "Tri objektiva plotësuese",
+    "en": "Three complementary objectives"
+  },
+  "Të dallosh dobësitë e konfigurimit nga evidenca e dhënë.": {
+    "sq": "Të dallosh dobësitë e konfigurimit nga evidenca e dhënë.",
+    "en": "Identify configuration weaknesses from the provided evidence."
+  },
+  "Të dallosh ekspozimin e panevojshëm të të dhënave dhe lejet tepër të gjera.": {
+    "sq": "Të dallosh ekspozimin e panevojshëm të të dhënave dhe lejet tepër të gjera.",
+    "en": "Identify unnecessary data exposure and overly broad permissions."
+  },
+  "Të dallosh llojin e ndikimit në një shembull praktik.": {
+    "sq": "Të dallosh llojin e ndikimit në një shembull praktik.",
+    "en": "Distinguish the type of impact in a practical example."
+  },
+  "Të dallosh një devijim që kërkon shqyrtim nga një përfundim i konfirmuar.": {
+    "sq": "Të dallosh një devijim që kërkon shqyrtim nga një përfundim i konfirmuar.",
+    "en": "Distinguish a deviation requiring review from a confirmed conclusion."
+  },
+  "Të dallosh rolet e përdoruesve nga identitetet e shërbimeve.": {
+    "sq": "Të dallosh rolet e përdoruesve nga identitetet e shërbimeve.",
+    "en": "Distinguish user roles from service identities."
+  },
+  "Të dhënat e pacientëve duhet të shihen vetëm nga stafi i autorizuar (konfidencialitet), të mbeten të sakta pas përditësimit (integritet) dhe të jenë të qasshme gjatë kujdesit ndaj pacientit (disponueshmëri).": {
+    "sq": "Të dhënat e pacientëve duhet të shihen vetëm nga stafi i autorizuar (konfidencialitet), të mbeten të sakta pas përditësimit (integritet) dhe të jenë të qasshme gjatë kujdesit ndaj pacientit (disponueshmëri).",
+    "en": "Patient data should be visible only to authorized staff (confidentiality), remain accurate after updates (integrity), and be accessible during patient care (availability)."
+  },
+  "Të dokumentosh hapat e sigurt të triagimit dhe përshkallëzimit.": {
+    "sq": "Të dokumentosh hapat e sigurt të triagimit dhe përshkallëzimit.",
+    "en": "Document safe triage and escalation steps."
+  },
+  "Të gjithë përdoruesit të kenë qasje administratori": {
+    "sq": "Të gjithë përdoruesit të kenë qasje administratori",
+    "en": "All users should have administrator access"
+  },
+  "Të identifikosh kontrollet që organizata duhet t’i konfigurojë vetë.": {
+    "sq": "Të identifikosh kontrollet që organizata duhet t’i konfigurojë vetë.",
+    "en": "Identify controls the organization must configure itself."
+  },
+  "Të krahasosh ngjarjet me sjelljen e zakonshme të llogarisë.": {
+    "sq": "Të krahasosh ngjarjet me sjelljen e zakonshme të llogarisë.",
+    "en": "Compare events with the account's usual behavior."
+  },
+  "Të lidhësh çdo gjetje me ndikimin e mundshëm dhe një kontroll mbrojtës.": {
+    "sq": "Të lidhësh çdo gjetje me ndikimin e mundshëm dhe një kontroll mbrojtës.",
+    "en": "Link each finding to its potential impact and a protective control."
+  },
+  "Të ndërtosh një vijë kohore nga burime të ndryshme log-esh.": {
+    "sq": "Të ndërtosh një vijë kohore nga burime të ndryshme log-esh.",
+    "en": "Build a timeline from different log sources."
+  },
+  "Të propozosh hapa verifikimi që përdorin vetëm evidencën e dhënë në skenar.": {
+    "sq": "Të propozosh hapa verifikimi që përdorin vetëm evidencën e dhënë në skenar.",
+    "en": "Propose verification steps using only the evidence in the scenario."
+  },
+  "Të përdoret një llogari e përbashkët për ekipin": {
+    "sq": "Të përdoret një llogari e përbashkët për ekipin",
+    "en": "Use a shared account for the team"
+  },
+  "Të përkufizosh kërcënimin, cenueshmërinë dhe rrezikun.": {
+    "sq": "Të përkufizosh kërcënimin, cenueshmërinë dhe rrezikun.",
+    "en": "Define threat, vulnerability and risk."
+  },
+  "Të përshkruash si log-et e auditimit mbështesin shqyrtimin e ndryshimeve.": {
+    "sq": "Të përshkruash si log-et e auditimit mbështesin shqyrtimin e ndryshimeve.",
+    "en": "Describe how audit logs support change review."
+  },
+  "Të përshkruash si log-et ndihmojnë zbulimin dhe hetimin.": {
+    "sq": "Të përshkruash si log-et ndihmojnë zbulimin dhe hetimin.",
+    "en": "Describe how logs support detection and investigation."
+  },
+  "Të përshkruash si rregullat e trafikut kufizojnë lëvizjen mes zonave.": {
+    "sq": "Të përshkruash si rregullat e trafikut kufizojnë lëvizjen mes zonave.",
+    "en": "Describe how traffic rules restrict movement between zones."
+  },
+  "Të rekomandosh segmentim, përditësim dhe monitorim të përshtatshëm.": {
+    "sq": "Të rekomandosh segmentim, përditësim dhe monitorim të përshtatshëm.",
+    "en": "Recommend appropriate segmentation, updates and monitoring."
+  },
+  "Të shpjegosh pse përgjegjësitë ndahen mes ofruesit dhe klientit.": {
+    "sq": "Të shpjegosh pse përgjegjësitë ndahen mes ofruesit dhe klientit.",
+    "en": "Explain why responsibilities are shared between provider and customer."
+  },
+  "Të shpjegosh pse rrjeti ndahet në zona me qëllim të ndryshëm.": {
+    "sq": "Të shpjegosh pse rrjeti ndahet në zona me qëllim të ndryshëm.",
+    "en": "Explain why a network is divided into zones with different purposes."
+  },
+  "Të shpjegosh tri objektivat e modelit CIA.": {
+    "sq": "Të shpjegosh tri objektivat e modelit CIA.",
+    "en": "Explain the three objectives of the CIA model."
+  },
+  "Të vlerësosh ndikimin dhe urgjencën pa kryer skanime.": {
+    "sq": "Të vlerësosh ndikimin dhe urgjencën pa kryer skanime.",
+    "en": "Assess impact and urgency without performing scans."
+  },
+  "Të zbatosh parimin e privilegjit minimal në një rol pune.": {
+    "sq": "Të zbatosh parimin e privilegjit minimal në një rol pune.",
+    "en": "Apply least privilege to a work role."
+  },
+  "Veprim i pavlefshëm.": {
+    "sq": "Veprim i pavlefshëm.",
+    "en": "Invalid action."
+  },
+  "Verifiko me pronarin përmes kanalit të miratuar të organizatës.": {
+    "sq": "Verifiko me pronarin përmes kanalit të miratuar të organizatës.",
+    "en": "Verify with the owner through the organization's approved channel."
+  },
+  "Vizitorët marrin qasje në internet, ndërsa rrjeti i brendshëm i punës dhe zona e administrimit mbeten të ndara. Ekipi dokumenton cilat shërbime duhet të kalojnë mes zonave dhe arsyen e tyre.": {
+    "sq": "Vizitorët marrin qasje në internet, ndërsa rrjeti i brendshëm i punës dhe zona e administrimit mbeten të ndara. Ekipi dokumenton cilat shërbime duhet të kalojnë mes zonave dhe arsyen e tyre.",
+    "en": "Visitors receive internet access while the internal work network and management zone remain separate. The team documents which services should cross zones and why."
+  },
+  "Vlerëso besueshmërinë": {
+    "sq": "Vlerëso besueshmërinë",
+    "en": "Assess confidence"
+  },
+  "Vlerëso parimin e privilegjit minimal dhe ndaje rolin sipas detyrës.": {
+    "sq": "Vlerëso parimin e privilegjit minimal dhe ndaje rolin sipas detyrës.",
+    "en": "Assess least privilege and separate the role by task."
+  },
+  "Zëvendësojnë të gjitha kontrollet e qasjes": {
+    "sq": "Zëvendësojnë të gjitha kontrollet e qasjes",
+    "en": "Replace all access controls"
+  },
+  "Çdo llogari duhet të ketë vetëm lejet e nevojshme për detyrat e saj. Rishikimi periodik i roleve dhe heqja e qasjes së panevojshme ulin gabimet dhe ndikimin e një llogarie të komprometuar. Autentikimi me shumë faktorë shton një pengesë për qasjen në llogari.": {
+    "sq": "Çdo llogari duhet të ketë vetëm lejet e nevojshme për detyrat e saj. Rishikimi periodik i roleve dhe heqja e qasjes së panevojshme ulin gabimet dhe ndikimin e një llogarie të komprometuar. Autentikimi me shumë faktorë shton një pengesë për qasjen në llogari.",
+    "en": "Each account should have only the permissions needed for its duties. Periodic role reviews and removal of unnecessary access reduce errors and the impact of a compromised account. Multifactor authentication adds another barrier to account access."
+  },
+  "Çdo llogari të ketë vetëm lejet e nevojshme për detyrën": {
+    "sq": "Çdo llogari të ketë vetëm lejet e nevojshme për detyrën",
+    "en": "Each account should have only the permissions needed for the task"
+  },
+  "Çelës i pavlefshëm.": {
+    "sq": "Çelës i pavlefshëm.",
+    "en": "Invalid key."
+  },
+  "Çfarë kërkon parimi i privilegjit minimal?": {
+    "sq": "Çfarë kërkon parimi i privilegjit minimal?",
+    "en": "What does the principle of least privilege require?"
+  },
+  "Çfarë përshkruan përgjegjësia e përbashkët?": {
+    "sq": "Çfarë përshkruan përgjegjësia e përbashkët?",
+    "en": "What does shared cloud responsibility describe?"
+  },
+  "Çfarë roli kanë log-et e auditimit gjatë një shqyrtimi?": {
+    "sq": "Çfarë roli kanë log-et e auditimit gjatë një shqyrtimi?",
+    "en": "What role do audit logs play during a review?"
+  },
+  "Çfarë tregon një alarm monitorimi?": {
+    "sq": "Çfarë tregon një alarm monitorimi?",
+    "en": "What does a monitoring alert indicate?"
+  },
+  "3 kurse · 6 mësime hyrëse": {
+    "sq": "3 kurse · 6 mësime hyrëse",
+    "en": "3 courses · 6 introductory lessons"
+  },
+  "3 skenarë · progres i ruajtur": {
+    "sq": "3 skenarë · progres i ruajtur",
+    "en": "3 scenarios · saved progress"
+  },
+  "ACADEMY ·": {
+    "sq": "ACADEMY ·",
+    "en": "ACADEMY ·"
+  },
+  "Administrimi": {
+    "sq": "Administrimi",
+    "en": "Administration"
+  },
+  "Aftësitë që ky skenar praktikson": {
+    "sq": "Aftësitë që ky skenar praktikson",
+    "en": "Skills practiced in this scenario"
+  },
+  "Aktiv": {
+    "sq": "Aktiv",
+    "en": "Active"
+  },
+  "Aktiviteti i Fundit": {
+    "sq": "Aktiviteti i Fundit",
+    "en": "Recent activity"
+  },
+  "Aktivizo një mekanizëm mbrojtjeje.": {
+    "sq": "Aktivizo një mekanizëm mbrojtjeje.",
+    "en": "Enable a defense mechanism."
+  },
+  "Aktuali": {
+    "sq": "Aktuali",
+    "en": "Current"
+  },
+  "Analizo skenarë fiktivë": {
+    "sq": "Analizo skenarë fiktivë",
+    "en": "Analyze fictional scenarios"
+  },
+  "Analizo. Vlerëso. Rekomando.": {
+    "sq": "Analizo. Vlerëso. Rekomando.",
+    "en": "Analyze. Assess. Recommend."
+  },
+  "Aset fiktiv": {
+    "sq": "Aset fiktiv",
+    "en": "Fictional asset"
+  },
+  "Ashpërsia": {
+    "sq": "Ashpërsia",
+    "en": "Severity"
+  },
+  "Asnjë aktivitet ende.": {
+    "sq": "Asnjë aktivitet ende.",
+    "en": "No activity yet."
+  },
+  "Bazat e Sigurisë Kibernetike": {
+    "sq": "Bazat e Sigurisë Kibernetike",
+    "en": "Cybersecurity Fundamentals"
+  },
+  "Burimi": {
+    "sq": "Burimi",
+    "en": "Source"
+  },
+  "Certifikata": {
+    "sq": "Certifikata",
+    "en": "Certificate"
+  },
+  "Certifikatë RedLab": {
+    "sq": "Certifikatë RedLab",
+    "en": "RedLab Certificate"
+  },
+  "Certifikatë përfundimi": {
+    "sq": "Certifikatë përfundimi",
+    "en": "Certificate of completion"
+  },
+  "Data e gjenerimit": {
+    "sq": "Data e gjenerimit",
+    "en": "Generated on"
+  },
+  "Dil": {
+    "sq": "Dil",
+    "en": "Sign out"
+  },
+  "Dizajno topologjinë (Tasti 1)": {
+    "sq": "Dizajno topologjinë (Tasti 1)",
+    "en": "Design the topology (Key 1)"
+  },
+  "Dorëzo kuizin": {
+    "sq": "Dorëzo kuizin",
+    "en": "Submit quiz"
+  },
+  "E errët": {
+    "sq": "E errët",
+    "en": "Dark"
+  },
+  "E lartë": {
+    "sq": "E lartë",
+    "en": "Create new"
+  },
+  "E sakta ·": {
+    "sq": "E sakta ·",
+    "en": "Correct ·"
+  },
+  "E ulët": {
+    "sq": "E ulët",
+    "en": "Search port or service"
+  },
+  "E çelët": {
+    "sq": "E çelët",
+    "en": "Light"
+  },
+  "EDUKATIVE": {
+    "sq": "EDUKATIVE",
+    "en": "EDUCATIONAL"
+  },
+  "Editori i rrjetit": {
+    "sq": "Editori i rrjetit",
+    "en": "Network Editor"
+  },
+  "Eksporto JSON": {
+    "sq": "Eksporto JSON",
+    "en": "Export JSON"
+  },
+  "Elementi": {
+    "sq": "Elementi",
+    "en": "Item"
+  },
+  "Emri": {
+    "sq": "Emri",
+    "en": "Name"
+  },
+  "Emri i plotë": {
+    "sq": "Emri i plotë",
+    "en": "Full name"
+  },
+  "Emri i përdoruesit *": {
+    "sq": "Emri i përdoruesit *",
+    "en": "Username *"
+  },
+  "Emri i përdoruesit ose Email": {
+    "sq": "Emri i përdoruesit ose Email",
+    "en": "Username or Email"
+  },
+  "Ende nuk ka pjesëmarrës.": {
+    "sq": "Ende nuk ka pjesëmarrës.",
+    "en": "No participants yet."
+  },
+  "Ende nuk ke projekte": {
+    "sq": "Ende nuk ke projekte",
+    "en": "You have no projects yet."
+  },
+  "Ende pa rezultate.": {
+    "sq": "Ende pa rezultate.",
+    "en": "No results yet."
+  },
+  "Ende pa simulime të ruajtura.": {
+    "sq": "Ende pa simulime të ruajtura.",
+    "en": "No saved simulations yet."
+  },
+  "Fillo të ndërtosh rrjetin": {
+    "sq": "Fillo të ndërtosh rrjetin",
+    "en": "Start building the network"
+  },
+  "Filtro sipas kategorisë": {
+    "sq": "Filtro sipas kategorisë",
+    "en": "Filter by category"
+  },
+  "Fjalëkalimi": {
+    "sq": "Fjalëkalimi",
+    "en": "Password"
+  },
+  "Fjalëkalimi *": {
+    "sq": "Fjalëkalimi *",
+    "en": "Password *"
+  },
+  "Fshi": {
+    "sq": "Fshi",
+    "en": "Delete"
+  },
+  "Fshi pajisje": {
+    "sq": "Fshi pajisje",
+    "en": "Delete devices"
+  },
+  "Hap": {
+    "sq": "Hap",
+    "en": "Open"
+  },
+  "Hap Academy": {
+    "sq": "Hap Academy",
+    "en": "Open Academy"
+  },
+  "Hap Editorin": {
+    "sq": "Hap Editorin",
+    "en": "Open Editor"
+  },
+  "Hap editorin dhe ruaj topologjinë tënde të parë.": {
+    "sq": "Hap editorin dhe ruaj topologjinë tënde të parë.",
+    "en": "Open the editor and save your first topology."
+  },
+  "Hap editorin e rrjetit": {
+    "sq": "Hap editorin e rrjetit",
+    "en": "Open the network editor"
+  },
+  "Hap menunë": {
+    "sq": "Hap menunë",
+    "en": "Open menu"
+  },
+  "Hap misionin": {
+    "sq": "Hap misionin",
+    "en": "Open mission"
+  },
+  "Hapat e misionit": {
+    "sq": "Hapat e misionit",
+    "en": "Mission steps"
+  },
+  "Hape kuizin": {
+    "sq": "Hape kuizin",
+    "en": "Open quiz"
+  },
+  "Hape kuizin hyrës": {
+    "sq": "Hape kuizin hyrës",
+    "en": "Open introductory quiz"
+  },
+  "Historia e kuizeve": {
+    "sq": "Historia e kuizeve",
+    "en": "Quiz history"
+  },
+  "Historia e simulimeve": {
+    "sq": "Historia e simulimeve",
+    "en": "Simulation history"
+  },
+  "Hyr": {
+    "sq": "Hyr",
+    "en": "Sign in"
+  },
+  "Hyr këtu": {
+    "sq": "Hyr këtu",
+    "en": "Sign in here"
+  },
+  "Hyr në": {
+    "sq": "Hyr në",
+    "en": "Sign in to"
+  },
+  "Hyr në platformë": {
+    "sq": "Hyr në platformë",
+    "en": "Sign in to the platform"
+  },
+  "I ri": {
+    "sq": "I ri",
+    "en": "New"
+  },
+  "IP Adresa": {
+    "sq": "IP Adresa",
+    "en": "IP address"
+  },
+  "Importo JSON": {
+    "sq": "Importo JSON",
+    "en": "Import JSON"
+  },
+  "KONTROLL I SHKURTËR I NJOHURIVE": {
+    "sq": "KONTROLL I SHKURTËR I NJOHURIVE",
+    "en": "QUICK KNOWLEDGE CHECK"
+  },
+  "KURSE": {
+    "sq": "KURSE",
+    "en": "COURSES"
+  },
+  "Kategoria": {
+    "sq": "Kategoria",
+    "en": "Category"
+  },
+  "Ke llogari?": {
+    "sq": "Ke llogari?",
+    "en": "Have an account?"
+  },
+  "Kliko pajisjen...": {
+    "sq": "Kliko pajisjen...",
+    "en": "Click a device..."
+  },
+  "Kliko për të ndryshuar emrin": {
+    "sq": "Kliko për të ndryshuar emrin",
+    "en": "Click to change the name"
+  },
+  "Kohëzgjatja": {
+    "sq": "Kohëzgjatja",
+    "en": "Duration"
+  },
+  "Konfigurimi": {
+    "sq": "Konfigurimi",
+    "en": "Configuration"
+  },
+  "Konfiguro mbrojtje (Tasti 3)": {
+    "sq": "Konfiguro mbrojtje (Tasti 3)",
+    "en": "Configure defense (Key 3)"
+  },
+  "Konfirmo": {
+    "sq": "Konfirmo",
+    "en": "Confirm"
+  },
+  "Konfirmo *": {
+    "sq": "Konfirmo *",
+    "en": "Confirm *"
+  },
+  "Konsola": {
+    "sq": "Konsola",
+    "en": "Console"
+  },
+  "Konteksti dhe evidenca e parapërgatitur": {
+    "sq": "Konteksti dhe evidenca e parapërgatitur",
+    "en": "Context and prepared evidence"
+  },
+  "Kontrollo IP / VLAN": {
+    "sq": "Kontrollo IP / VLAN",
+    "en": "Check IP / VLAN"
+  },
+  "Kopjo": {
+    "sq": "Kopjo",
+    "en": "Copy"
+  },
+  "Krijo LAN shembull": {
+    "sq": "Krijo LAN shembull",
+    "en": "Create sample LAN"
+  },
+  "Krijo Llogari": {
+    "sq": "Krijo Llogari",
+    "en": "Create Account"
+  },
+  "Krijo llogari": {
+    "sq": "Krijo llogari",
+    "en": "Create account"
+  },
+  "Krijo llogarinë": {
+    "sq": "Krijo llogarinë",
+    "en": "Create your account"
+  },
+  "Krijo një llogari": {
+    "sq": "Krijo një llogari",
+    "en": "Create an account"
+  },
+  "Krijo topologji vizuale dhe eksploro modalitetet Design, Attack dhe Defend në laborator.": {
+    "sq": "Krijo topologji vizuale dhe eksploro modalitetet Design, Attack dhe Defend në laborator.",
+    "en": "Create visual topologies and explore Design, Attack and Defend modes in the lab."
+  },
+  "Kritike": {
+    "sq": "Kritike",
+    "en": "Critical"
+  },
+  "Kthehu": {
+    "sq": "Kthehu",
+    "en": "Back"
+  },
+  "Kthehu te Dashboard": {
+    "sq": "Kthehu te Dashboard",
+    "en": "Back to Dashboard"
+  },
+  "Kthehu te përmbledhja": {
+    "sq": "Kthehu te përmbledhja",
+    "en": "Back to overview"
+  },
+  "Kuiz": {
+    "sq": "Kuiz",
+    "en": "Quiz"
+  },
+  "Kuiz hyrës: bazat e sigurisë": {
+    "sq": "Kuiz hyrës: bazat e sigurisë",
+    "en": "Introductory quiz: security basics"
+  },
+  "Kuizi i kursit": {
+    "sq": "Kuizi i kursit",
+    "en": "Course quiz"
+  },
+  "Kurs": {
+    "sq": "Kurs",
+    "en": "Course"
+  },
+  "Kursi u shqyrtua": {
+    "sq": "Kursi u shqyrtua",
+    "en": "Course reviewed"
+  },
+  "Këtu nis kursi": {
+    "sq": "Këtu nis kursi",
+    "en": "Start course"
+  },
+  "LABORATOR EDUKATIV": {
+    "sq": "LABORATOR EDUKATIV",
+    "en": "EDUCATIONAL LAB"
+  },
+  "LEARNING PATH · FILLIMI YT NË SIGURI": {
+    "sq": "LEARNING PATH · FILLIMI YT NË SIGURI",
+    "en": "LEARNING PATH · YOUR SECURITY START"
+  },
+  "Laborator praktik për rrjetet dhe": {
+    "sq": "Laborator praktik për rrjetet dhe",
+    "en": "A hands-on lab for networks and"
+  },
+  "Laboratori": {
+    "sq": "Laboratori",
+    "en": "Lab"
+  },
+  "Learning path · Hyrje në tema praktike të sigurisë": {
+    "sq": "Learning path · Hyrje në tema praktike të sigurisë",
+    "en": "Learning path · Introduction to practical security topics"
+  },
+  "Lidh": {
+    "sq": "Lidh",
+    "en": "Connect"
+  },
+  "Lidh pajisje": {
+    "sq": "Lidh pajisje",
+    "en": "Connect devices"
+  },
+  "Lidhje": {
+    "sq": "Lidhje",
+    "en": "Connection"
+  },
+  "Lidhjet": {
+    "sq": "Lidhjet",
+    "en": "Connections"
+  },
+  "Lloji": {
+    "sq": "Lloji",
+    "en": "Type"
+  },
+  "Lësho Sulmin": {
+    "sq": "Lësho Sulmin",
+    "en": "Launch simulation"
+  },
+  "MAC Adresa": {
+    "sq": "MAC Adresa",
+    "en": "MAC address"
+  },
+  "MISSION ·": {
+    "sq": "MISSION ·",
+    "en": "MISSION ·"
+  },
+  "Materialet e Academy lidhen me këtë temë": {
+    "sq": "Materialet e Academy lidhen me këtë temë",
+    "en": "Related Academy materials"
+  },
+  "Mbrojtje": {
+    "sq": "Mbrojtje",
+    "en": "Defense"
+  },
+  "Mbrojtjet": {
+    "sq": "Mbrojtjet",
+    "en": "Defenses"
+  },
+  "Mbyll/Hap menunë": {
+    "sq": "Mbyll/Hap menunë",
+    "en": "Collapse/expand menu"
+  },
+  "Menaxho portet": {
+    "sq": "Menaxho portet",
+    "en": "Manage ports"
+  },
+  "Merr pjesë në leaderboard me username": {
+    "sq": "Merr pjesë në leaderboard me username",
+    "en": "Join the leaderboard with your username"
+  },
+  "Mesatare": {
+    "sq": "Mesatare",
+    "en": "Medium"
+  },
+  "Min. 6 karaktere": {
+    "sq": "Min. 6 karaktere",
+    "en": "Min. 6 characters"
+  },
+  "Mision": {
+    "sq": "Mision",
+    "en": "Mission"
+  },
+  "Misionet përdorin vetëm të dhëna dhe skenarë fiktivë.": {
+    "sq": "Misionet përdorin vetëm të dhëna dhe skenarë fiktivë.",
+    "en": "Missions use fictional data and scenarios only."
+  },
+  "Missions": {
+    "sq": "Misionet",
+    "en": "Missions"
+  },
+  "Modeli": {
+    "sq": "Modeli",
+    "en": "Model"
+  },
+  "Modulet": {
+    "sq": "Modulet",
+    "en": "Modules"
+  },
+  "MËSIM": {
+    "sq": "MËSIM",
+    "en": "LEARNING"
+  },
+  "MËSIM · SKENARË · TOPOLOGJI": {
+    "sq": "MËSIM · SKENARË · TOPOLOGJI",
+    "en": "LEARNING · SCENARIOS · TOPOLOGY"
+  },
+  "Mësimet e kursit": {
+    "sq": "Mësimet e kursit",
+    "en": "Course lessons"
+  },
+  "Mësimet në këtë kurs": {
+    "sq": "Mësimet në këtë kurs",
+    "en": "Lessons in this course"
+  },
+  "Mësimi": {
+    "sq": "Mësimi",
+    "en": "Lesson"
+  },
+  "Mësimi i ardhshëm": {
+    "sq": "Mësimi i ardhshëm",
+    "en": "Next lesson"
+  },
+  "Mësimi i kaluar": {
+    "sq": "Mësimi i kaluar",
+    "en": "Previous lesson"
+  },
+  "Mësimi i parë": {
+    "sq": "Mësimi i parë",
+    "en": "First lesson"
+  },
+  "Mëso bazat e sigurisë kibernetike me kurse të shkurtra, shembuj praktikë dhe përparim të ruajtur.": {
+    "sq": "Mëso bazat e sigurisë kibernetike me kurse të shkurtra, shembuj praktikë dhe përparim të ruajtur.",
+    "en": "Learn cybersecurity fundamentals through short courses, practical examples and saved progress."
+  },
+  "Mëso konceptet kryesore": {
+    "sq": "Mëso konceptet kryesore",
+    "en": "Learn the key concepts"
+  },
+  "NDËRTIM": {
+    "sq": "NDËRTIM",
+    "en": "BUILD"
+  },
+  "Navigimi i mësimeve": {
+    "sq": "Navigimi i mësimeve",
+    "en": "Lesson navigation"
+  },
+  "Navigimi kryesor": {
+    "sq": "Navigimi kryesor",
+    "en": "Main navigation"
+  },
+  "Ndiq kurse hyrëse për bazat e sigurisë, rrjetet dhe mjediset cloud, me mësime dhe kuiz.": {
+    "sq": "Ndiq kurse hyrëse për bazat e sigurisë, rrjetet dhe mjediset cloud, me mësime dhe kuiz.",
+    "en": "Follow introductory courses on security, networks and cloud environments, with lessons and a quiz."
+  },
+  "Ndiq kursin sipas rendit të propozuar, puno me shembujt dhe ruaj mësimet që përfundon. Të tre kurset hyrëse janë të hapura për mësim të pavarur.": {
+    "sq": "Ndiq kursin sipas rendit të propozuar, puno me shembujt dhe ruaj mësimet që përfundon. Të tre kurset hyrëse janë të hapura për mësim të pavarur.",
+    "en": "Follow the proposed course order, work through examples and save completed lessons. All three introductory courses are open for independent learning."
+  },
+  "Ndrysho": {
+    "sq": "Ndrysho",
+    "en": "Change"
+  },
+  "Ndrysho fjalëkalimin": {
+    "sq": "Ndrysho fjalëkalimin",
+    "en": "Change password"
+  },
+  "Ndryshuar më": {
+    "sq": "Ndryshuar më",
+    "en": "Updated on"
+  },
+  "Ndërfaqe shtesë të routerit": {
+    "sq": "Ndërfaqe shtesë të routerit",
+    "en": "Additional router interfaces"
+  },
+  "Ndërto një topologji me routerë, switch-e dhe kompjuterë. Kalo mes modaliteteve Design, Attack dhe Defend për ta shqyrtuar rrjetin nga këndvështrime të ndryshme.": {
+    "sq": "Ndërto një topologji me routerë, switch-e dhe kompjuterë. Kalo mes modaliteteve Design, Attack dhe Defend për ta shqyrtuar rrjetin nga këndvështrime të ndryshme.",
+    "en": "Build a topology with routers, switches and computers. Switch between Design, Attack and Defend modes to explore the network from different perspectives."
+  },
+  "Ndërto topologji rrjeti": {
+    "sq": "Ndërto topologji rrjeti",
+    "en": "Build network topologies"
+  },
+  "Ndërtuesi i kurseve dhe misioneve": {
+    "sq": "Ndërtuesi i kurseve dhe misioneve",
+    "en": "Course and mission builder"
+  },
+  "Nise misionin": {
+    "sq": "Nise misionin",
+    "en": "Start mission"
+  },
+  "Nise misionin për të shënuar hapat e përfunduar. Përgjigjet mbështeten vetëm në skenarin fiktiv më sipër.": {
+    "sq": "Nise misionin për të shënuar hapat e përfunduar. Përgjigjet mbështeten vetëm në skenarin fiktiv më sipër.",
+    "en": "Start the mission to mark completed steps. Answers rely only on the fictional scenario above."
+  },
+  "Niveli": {
+    "sq": "Niveli",
+    "en": "Level"
+  },
+  "Një rresht për port: port,IP,maskë,VLAN.": {
+    "sq": "Një rresht për port: port,IP,maskë,VLAN.",
+    "en": "One line per port: port,IP,mask,VLAN."
+  },
+  "Një rresht: protokoll,port,emër. Fshi rreshtin për ta mbyllur portin.": {
+    "sq": "Një rresht: protokoll,port,emër. Fshi rreshtin për ta mbyllur portin.",
+    "en": "One line: protocol,port,name. Remove a line to close the port."
+  },
+  "Nuk ka misione në këtë kategori.": {
+    "sq": "Nuk ka misione në këtë kategori.",
+    "en": "No missions in this category."
+  },
+  "Nuk ke llogari?": {
+    "sq": "Nuk ke llogari?",
+    "en": "No account?"
+  },
+  "Numri i porteve": {
+    "sq": "Numri i porteve",
+    "en": "Number of ports"
+  },
+  "Në fund të këtij mësimi do të mundesh të:": {
+    "sq": "Në fund të këtij mësimi do të mundesh të:",
+    "en": "By the end of this lesson you will be able to:"
+  },
+  "Objektivat e të nxënit": {
+    "sq": "Objektivat e të nxënit",
+    "en": "Learning objectives"
+  },
+  "Objektivi": {
+    "sq": "Objektivi",
+    "en": "Objective"
+  },
+  "Pajisje": {
+    "sq": "Pajisje",
+    "en": "Devices"
+  },
+  "Pajisjet": {
+    "sq": "Pajisjet",
+    "en": "Devices"
+  },
+  "Pastro gjithçka": {
+    "sq": "Pastro gjithçka",
+    "en": "Clear all"
+  },
+  "Pastro log": {
+    "sq": "Pastro log",
+    "en": "Clear log"
+  },
+  "Pesë pyetje me alternativa dhe shpjegim për secilën përgjigje.": {
+    "sq": "Pesë pyetje me alternativa dhe shpjegim për secilën përgjigje.",
+    "en": "Five multiple-choice questions with an explanation for each answer."
+  },
+  "Pikë për shqyrtim": {
+    "sq": "Pikë për shqyrtim",
+    "en": "Review point"
+  },
+  "Plotëso të dhënat për të filluar": {
+    "sq": "Plotëso të dhënat për të filluar",
+    "en": "Enter your details to get started"
+  },
+  "Port:VLAN. Portet e tjera përdorin VLAN bazë.": {
+    "sq": "Port:VLAN. Portet e tjera përdorin VLAN bazë.",
+    "en": "Port:VLAN. Other ports use the base VLAN."
+  },
+  "Preferencat": {
+    "sq": "Preferencat",
+    "en": "Preferences"
+  },
+  "Printo / PDF": {
+    "sq": "Printo / PDF",
+    "en": "Print / PDF"
+  },
+  "Printo / Ruaj PDF": {
+    "sq": "Printo / Ruaj PDF",
+    "en": "Print / Save PDF"
+  },
+  "Profili": {
+    "sq": "Profili",
+    "en": "Profile"
+  },
+  "Progres individual": {
+    "sq": "Progres individual",
+    "en": "Individual progress"
+  },
+  "Progresi dhe siguria": {
+    "sq": "Progresi dhe siguria",
+    "en": "Progress and security"
+  },
+  "Projekt i ri": {
+    "sq": "Projekt i ri",
+    "en": "New project"
+  },
+  "Projekte": {
+    "sq": "Projekte",
+    "en": "Projects"
+  },
+  "Projektet": {
+    "sq": "Projektet",
+    "en": "Projects"
+  },
+  "Projektet e mia": {
+    "sq": "Projektet e mia",
+    "en": "My projects"
+  },
+  "Protokoll,port,allow/filter/reject. Rregulli i parë që përputhet zbatohet.": {
+    "sq": "Protokoll,port,allow/filter/reject. Rregulli i parë që përputhet zbatohet.",
+    "en": "Protocol,port,allow/filter/reject. The first matching rule applies."
+  },
+  "Provoje përsëri": {
+    "sq": "Provoje përsëri",
+    "en": "Try again"
+  },
+  "Publikuar": {
+    "sq": "Publikuar",
+    "en": "Published"
+  },
+  "Përdoruesit": {
+    "sq": "Përdoruesit",
+    "en": "Users"
+  },
+  "Përgjigjja jote ·": {
+    "sq": "Përgjigjja jote ·",
+    "en": "Your answer ·"
+  },
+  "Përmbajtja": {
+    "sq": "Përmbajtja",
+    "en": "Content"
+  },
+  "Përmbledhje e platformës": {
+    "sq": "Përmbledhje e platformës",
+    "en": "Platform overview"
+  },
+  "Përparimi": {
+    "sq": "Përparimi",
+    "en": "Progress"
+  },
+  "Përparimi i kursit": {
+    "sq": "Përparimi i kursit",
+    "en": "Course progress"
+  },
+  "Përparimi i learning path": {
+    "sq": "Përparimi i learning path",
+    "en": "Learning path progress"
+  },
+  "Përparimi i misionit": {
+    "sq": "Përparimi i misionit",
+    "en": "Mission progress"
+  },
+  "Përparimi yt": {
+    "sq": "Përparimi yt",
+    "en": "Your progress"
+  },
+  "Përshëndetje,": {
+    "sq": "Përshëndetje,",
+    "en": "Hello,"
+  },
+  "Përsërit fjalëkalimin": {
+    "sq": "Përsërit fjalëkalimin",
+    "en": "Repeat password"
+  },
+  "REDLAB · MODULLET": {
+    "sq": "REDLAB · MODULLET",
+    "en": "REDLAB · MODULES"
+  },
+  "REDLAB · PRAKTIKË E KONTROLLUAR": {
+    "sq": "REDLAB · PRAKTIKË E KONTROLLUAR",
+    "en": "REDLAB · GUIDED PRACTICE"
+  },
+  "REDLAB · VLERËSIM": {
+    "sq": "REDLAB · VLERËSIM",
+    "en": "REDLAB · ASSESSMENT"
+  },
+  "Raport": {
+    "sq": "Raport",
+    "en": "Report"
+  },
+  "Raport RedLab": {
+    "sq": "Raport RedLab",
+    "en": "RedLab Report"
+  },
+  "Raport i topologjisë RedLab ·": {
+    "sq": "Raport i topologjisë RedLab ·",
+    "en": "RedLab topology report ·"
+  },
+  "Raportet e projekteve": {
+    "sq": "Raportet e projekteve",
+    "en": "Project reports"
+  },
+  "RedLab, faqja kryesore": {
+    "sq": "RedLab, faqja kryesore",
+    "en": "RedLab home page"
+  },
+  "Regjistrimi u krye me sukses. Hyni më poshtë.": {
+    "sq": "Regjistrimi u krye me sukses. Hyni më poshtë.",
+    "en": "Registration succeeded. Sign in below."
+  },
+  "Rezultatet janë të simuluara dhe infrastruktura është tërësisht fiktive.": {
+    "sq": "Rezultatet janë të simuluara dhe infrastruktura është tërësisht fiktive.",
+    "en": "Results are simulated and the infrastructure is entirely fictional."
+  },
+  "Rezultati": {
+    "sq": "Rezultati",
+    "en": "Result"
+  },
+  "Riemërto": {
+    "sq": "Riemërto",
+    "en": "Rename"
+  },
+  "Rivendos Zoom (100%)": {
+    "sq": "Rivendos Zoom (100%)",
+    "en": "Reset Zoom (100%)"
+  },
+  "Rregullat Aktive": {
+    "sq": "Rregullat Aktive",
+    "en": "Active rules"
+  },
+  "Rregullat e porteve": {
+    "sq": "Rregullat e porteve",
+    "en": "Port rules"
+  },
+  "Rrezja virtuale (px)": {
+    "sq": "Rrezja virtuale (px)",
+    "en": "Virtual range (px)"
+  },
+  "Ruaj": {
+    "sq": "Ruaj",
+    "en": "Save"
+  },
+  "Ruaj profilin": {
+    "sq": "Ruaj profilin",
+    "en": "Save profile"
+  },
+  "Ruaj projektin": {
+    "sq": "Ruaj projektin",
+    "en": "Save project"
+  },
+  "Ruaj përmbajtjen": {
+    "sq": "Ruaj përmbajtjen",
+    "en": "Save content"
+  },
+  "Ruaj përparimin": {
+    "sq": "Ruaj përparimin",
+    "en": "Save progress"
+  },
+  "Ruhet në profilin tënd": {
+    "sq": "Ruhet në profilin tënd",
+    "en": "Saved to your profile"
+  },
+  "SIMULIM": {
+    "sq": "SIMULIM",
+    "en": "SIMULATION"
+  },
+  "Shembull praktik": {
+    "sq": "Shembull praktik",
+    "en": "Practical example"
+  },
+  "Shfaq fjalëkalimin": {
+    "sq": "Shfaq fjalëkalimin",
+    "en": "Show password"
+  },
+  "Shfaq/Fshih Grid": {
+    "sq": "Shfaq/Fshih Grid",
+    "en": "Show/hide grid"
+  },
+  "Shiko kursin": {
+    "sq": "Shiko kursin",
+    "en": "View course"
+  },
+  "Shiko çfarë përfshihet": {
+    "sq": "Shiko çfarë përfshihet",
+    "en": "See what's included"
+  },
+  "Shko te Academy": {
+    "sq": "Shko te Academy",
+    "en": "Go to Academy"
+  },
+  "Shkruaj fjalëkalimin": {
+    "sq": "Shkruaj fjalëkalimin",
+    "en": "Enter password"
+  },
+  "Shqyrto evidencën dhe regjistro detyrat edukative": {
+    "sq": "Shqyrto evidencën dhe regjistro detyrat edukative",
+    "en": "Review the evidence and record the learning tasks"
+  },
+  "Shqyrto skenarë të sigurt, analizo evidencën fiktive dhe regjistro përparimin tënd.": {
+    "sq": "Shqyrto skenarë të sigurt, analizo evidencën fiktive dhe regjistro përparimin tënd.",
+    "en": "Explore safe scenarios, analyze fictional evidence and record your progress."
+  },
+  "Shqyrto skenarë të simuluar, mëso konceptet kryesore dhe ndërto topologji rrjeti në një hapësirë të vetme pune.": {
+    "sq": "Shqyrto skenarë të simuluar, mëso konceptet kryesore dhe ndërto topologji rrjeti në një hapësirë të vetme pune.",
+    "en": "Explore simulated scenarios, learn key concepts and build network topologies in one workspace."
+  },
+  "Shqyrto tri situata fiktive të cloud-it, sigurisë së rrjetit dhe zbulimit të aktivitetit të dyshimtë.": {
+    "sq": "Shqyrto tri situata fiktive të cloud-it, sigurisë së rrjetit dhe zbulimit të aktivitetit të dyshimtë.",
+    "en": "Explore three fictional situations involving cloud security, network security and suspicious activity detection."
+  },
+  "Shërbimet virtuale": {
+    "sq": "Shërbimet virtuale",
+    "en": "Virtual services"
+  },
+  "Simulimet e fundit": {
+    "sq": "Simulimet e fundit",
+    "en": "Recent simulations"
+  },
+  "Simulo sulme (Tasti 2)": {
+    "sq": "Simulo sulme (Tasti 2)",
+    "en": "Simulate attacks (Key 2)"
+  },
+  "Skenar edukativ me infrastrukturë dhe evidencë fiktive. Nuk kryhen skanime apo veprime mbi sisteme reale.": {
+    "sq": "Skenar edukativ me infrastrukturë dhe evidencë fiktive. Nuk kryhen skanime apo veprime mbi sisteme reale.",
+    "en": "An educational scenario with fictional infrastructure and evidence. No scans or actions are performed against real systems."
+  },
+  "Skenari": {
+    "sq": "Skenari",
+    "en": "Scenario"
+  },
+  "Skenarë edukativë": {
+    "sq": "Skenarë edukativë",
+    "en": "Educational scenarios"
+  },
+  "Statusi i këtij misioni": {
+    "sq": "Statusi i këtij misioni",
+    "en": "Mission status"
+  },
+  "Sulme": {
+    "sq": "Sulme",
+    "en": "Attacks"
+  },
+  "Sulmet": {
+    "sq": "Sulmet",
+    "en": "Attacks"
+  },
+  "Sulmi": {
+    "sq": "Sulmi",
+    "en": "Attack"
+  },
+  "Tema": {
+    "sq": "Tema",
+    "en": "Theme"
+  },
+  "Topologji · simulim vizual": {
+    "sq": "Topologji · simulim vizual",
+    "en": "Topology · visual simulation"
+  },
+  "Tre kurse hyrëse që mbulojnë konceptet, rrjetet dhe mjediset cloud.": {
+    "sq": "Tre kurse hyrëse që mbulojnë konceptet, rrjetet dhe mjediset cloud.",
+    "en": "Three introductory courses covering concepts, networks and cloud environments."
+  },
+  "Tre mjete në një laborator": {
+    "sq": "Tre mjete në një laborator",
+    "en": "Three tools in one lab"
+  },
+  "Të gjitha": {
+    "sq": "Të gjitha",
+    "en": "All"
+  },
+  "Të gjitha kurset": {
+    "sq": "Të gjitha kurset",
+    "en": "All courses"
+  },
+  "Të gjitha misionet": {
+    "sq": "Të gjitha misionet",
+    "en": "All missions"
+  },
+  "VLAN për portet": {
+    "sq": "VLAN për portet",
+    "en": "VLAN per port"
+  },
+  "Vazhdo": {
+    "sq": "Vazhdo",
+    "en": "Continue"
+  },
+  "Vazhdo të mësosh": {
+    "sq": "Vazhdo të mësosh",
+    "en": "Continue learning"
+  },
+  "Veglat": {
+    "sq": "Veglat",
+    "en": "Tools"
+  },
+  "Vetitë": {
+    "sq": "Vetitë",
+    "en": "Properties"
+  },
+  "Vetitë e Pajisjes": {
+    "sq": "Vetitë e Pajisjes",
+    "en": "Device properties"
+  },
+  "Vlerëso njohuritë": {
+    "sq": "Vlerëso njohuritë",
+    "en": "Assess knowledge"
+  },
+  "Vërtetojmë se": {
+    "sq": "Vërtetojmë se",
+    "en": "We certify that"
+  },
+  "Vëzhgim i simuluar": {
+    "sq": "Vëzhgim i simuluar",
+    "en": "Simulated observation"
+  },
+  "Wi-Fi aktiv": {
+    "sq": "Wi-Fi aktiv",
+    "en": "Wi-Fi enabled"
+  },
+  "Zgjidh": {
+    "sq": "Zgjidh",
+    "en": "Select"
+  },
+  "Zgjidh dhe lëviz": {
+    "sq": "Zgjidh dhe lëviz",
+    "en": "Select and move"
+  },
+  "Zgjidh modulin që përputhet me punën që dëshiron të bësh.": {
+    "sq": "Zgjidh modulin që përputhet me punën që dëshiron të bësh.",
+    "en": "Choose the module that fits your work."
+  },
+  "Zgjidh një element për ta redaktuar ose krijo një të ri. Përmbajtja përdor formatin JSON të shfaqur.": {
+    "sq": "Zgjidh një element për ta redaktuar ose krijo një të ri. Përmbajtja përdor formatin JSON të shfaqur.",
+    "en": "Select an item to edit or create a new one. Content uses the displayed JSON format."
+  },
+  "Zgjidh një pajisje në canvas për ta konfiguruar.": {
+    "sq": "Zgjidh një pajisje në canvas për ta konfiguruar.",
+    "en": "Select a device on the canvas to configure it."
+  },
+  "Zgjidh sulmin, pastaj kliko burimin dhe objektivin në canvas.": {
+    "sq": "Zgjidh sulmin, pastaj kliko burimin dhe objektivin në canvas.",
+    "en": "Select a scenario, then click the source and target on the canvas."
+  },
+  "Zmadho": {
+    "sq": "Zmadho",
+    "en": "Zoom in"
+  },
+  "Zvarrit pajisje nga paneli majtas në canvas": {
+    "sq": "Zvarrit pajisje nga paneli majtas në canvas",
+    "en": "Drag devices from the left panel onto the canvas"
+  },
+  "Zvogëlo": {
+    "sq": "Zvogëlo",
+    "en": "Zoom out"
+  },
+  "hapa": {
+    "sq": "hapa",
+    "en": "steps"
+  },
+  "kuize të kaluara ·": {
+    "sq": "kuize të kaluara ·",
+    "en": "quizzes passed ·"
+  },
+  "lidhje": {
+    "sq": "lidhje",
+    "en": "connections"
+  },
+  "misione ·": {
+    "sq": "misione ·",
+    "en": "missions ·"
+  },
+  "mësime": {
+    "sq": "mësime",
+    "en": "lessons"
+  },
+  "mësime hyrëse · zgjidh një mësim për të filluar": {
+    "sq": "mësime hyrëse · zgjidh një mësim për të filluar",
+    "en": "introductory lessons · choose a lesson to start"
+  },
+  "mësime ·": {
+    "sq": "mësime ·",
+    "en": "lessons ·"
+  },
+  "nga": {
+    "sq": "nga",
+    "en": "by"
+  },
+  "p.sh. Filan Fisteku": {
+    "sq": "p.sh. Filan Fisteku",
+    "en": "e.g. Alex Morgan"
+  },
+  "p.sh. Router_1": {
+    "sq": "p.sh. Router_1",
+    "en": "e.g. Router_1"
+  },
+  "p.sh. studenti1": {
+    "sq": "p.sh. studenti1",
+    "en": "e.g. student1"
+  },
+  "projekte": {
+    "sq": "projekte",
+    "en": "projects"
+  },
+  "përfundoi kursin": {
+    "sq": "përfundoi kursin",
+    "en": "completed the course"
+  },
+  "përfunduar": {
+    "sq": "përfunduar",
+    "en": "completed"
+  },
+  "sigurinë.": {
+    "sq": "sigurinë.",
+    "en": "security."
+  },
+  "skenarë mësimorë": {
+    "sq": "skenarë mësimorë",
+    "en": "learning scenarios"
+  },
+  "Çfarë mund të bësh": {
+    "sq": "Çfarë mund të bësh",
+    "en": "What can you do"
+  },
+  "— Platformë e Sigurisë Kibernetike": {
+    "sq": "— Platformë e Sigurisë Kibernetike",
+    "en": "— Cybersecurity Platform"
+  },
+  ": IP e dyfishtë me ": {
+    "sq": ": IP e dyfishtë me ",
+    "en": "IP addresses are identical."
+  },
+  ": VLAN jo i vlefshëm.": {
+    "sq": ": VLAN jo i vlefshëm.",
+    "en": "Delete the project and its history permanently?"
+  },
+  ": VLAN të ndryshme.": {
+    "sq": ": VLAN të ndryshme.",
+    "en": "The source gateway is missing or outside the subnet."
+  },
+  ": gateway jo i vlefshëm.": {
+    "sq": ": gateway jo i vlefshëm.",
+    "en": "States are calculated from the services and rules saved in the lab."
+  },
+  "Adresat IP janë të njëjta.": {
+    "sq": "Adresat IP janë të njëjta.",
+    "en": "Switch to dark theme"
+  },
+  "Canvas u pastrua": {
+    "sq": "Canvas u pastrua",
+    "en": "Canvas cleared"
+  },
+  "Dokument i pavlefshëm.": {
+    "sq": "Dokument i pavlefshëm.",
+    "en": "Switch to light theme"
+  },
+  "Eksporto CSV": {
+    "sq": "Eksporto CSV",
+    "en": "Export CSV"
+  },
+  "Fshi këtë lidhje?": {
+    "sq": "Fshi këtë lidhje?",
+    "en": "Delete this connection?"
+  },
+  "Fshi lidhjen": {
+    "sq": "Fshi lidhjen",
+    "en": "Delete connection"
+  },
+  "Fshi projektin dhe historinë e tij përgjithmonë?": {
+    "sq": "Fshi projektin dhe historinë e tij përgjithmonë?",
+    "en": "Permanently delete the project and its history?"
+  },
+  "Fshi të gjitha pajisjet dhe lidhjet?": {
+    "sq": "Fshi të gjitha pajisjet dhe lidhjet?",
+    "en": "Delete all devices and connections?"
+  },
+  "Gateway i burimit mungon ose është jashtë subnet-it.": {
+    "sq": "Gateway i burimit mungon ose është jashtë subnet-it.",
+    "en": "The source gateway is missing or outside the subnet."
+  },
+  "Gjendja llogaritet nga shërbimet dhe rregullat e ruajtura në laborator.": {
+    "sq": "Gjendja llogaritet nga shërbimet dhe rregullat e ruajtura në laborator.",
+    "en": "States are calculated from the services and rules saved in the lab."
+  },
+  "Hap një projekt të ri për të krijuar LAN-in shembull.": {
+    "sq": "Hap një projekt të ri për të krijuar LAN-in shembull.",
+    "en": "Open a new project to create the sample LAN."
+  },
+  "Jo": {
+    "sq": "Jo",
+    "en": "No"
+  },
+  "Kalo te tema e errët": {
+    "sq": "Kalo te tema e errët",
+    "en": "Switch to dark theme"
+  },
+  "Kalo te tema e çelët": {
+    "sq": "Kalo te tema e çelët",
+    "en": "Switch to light theme"
+  },
+  "Kalo te temë të errët": {
+    "sq": "Kalo te temë të errët",
+    "en": "Switch to dark theme"
+  },
+  "Kalo te temë të çelët": {
+    "sq": "Kalo te temë të çelët",
+    "en": "Switch to light theme"
+  },
+  "Kontrollo IP dhe subnet mask.": {
+    "sq": "Kontrollo IP dhe subnet mask.",
+    "en": "Check the IP address and subnet mask."
+  },
+  "Po": {
+    "sq": "Po",
+    "en": "Yes"
+  },
+  "Mbyll": {
+    "sq": "Mbyll",
+    "en": "Close"
+  },
+  "Misione": {
+    "sq": "Misione",
+    "en": "Missions"
+  },
+  "Mësim": {
+    "sq": "Mësim",
+    "en": "Lesson"
+  },
+  "Kuize": {
+    "sq": "Kuize",
+    "en": "Quizzes"
+  },
+  "Projekt": {
+    "sq": "Projekt",
+    "en": "Project"
+  },
+  "Objektivat": {
+    "sq": "Objektivat",
+    "en": "Objectives"
+  },
+  "Gjendja": {
+    "sq": "Gjendja",
+    "en": "State"
+  },
+  "Protokolli": {
+    "sq": "Protokolli",
+    "en": "Protocol"
+  },
+  "Protokoll": {
+    "sq": "Protokoll",
+    "en": "Protocol"
+  },
+  "Port": {
+    "sq": "Port",
+    "en": "Port"
+  },
+  "Shërbimi": {
+    "sq": "Shërbimi",
+    "en": "Service"
+  },
+  "Arsyeja": {
+    "sq": "Arsyeja",
+    "en": "Reason"
+  },
+  "Para": {
+    "sq": "Para",
+    "en": "Previous"
+  },
+  "Pas": {
+    "sq": "Pas",
+    "en": "Next"
+  },
+  "Testo lidhjen": {
+    "sq": "Testo lidhjen",
+    "en": "Test connection"
+  },
+  "Kërko portin ose shërbimin": {
+    "sq": "Kërko portin ose shërbimin",
+    "en": "Search port or service"
+  },
+  "Port i rezervuar": {
+    "sq": "Port i rezervuar",
+    "en": "Reserved port"
+  },
+  "Shërbim virtual aktiv": {
+    "sq": "Shërbim virtual aktiv",
+    "en": "Active virtual service"
+  },
+  "Pa shërbim virtual aktiv": {
+    "sq": "Pa shërbim virtual aktiv",
+    "en": "No active virtual service"
+  },
+  "Rregull te ": {
+    "sq": "Rregull te ",
+    "en": "Rule on "
+  },
+  "Port Scan virtual · ": {
+    "sq": "Port Scan virtual · ",
+    "en": "Virtual Port Scan · "
+  },
+  " rezultate": {
+    "sq": " rezultate",
+    "en": " results"
+  },
+  "Konsole": {
+    "sq": "Konsole",
+    "en": "Console"
+  },
+  "Shto": {
+    "sq": "Shto",
+    "en": "Add"
+  },
+  "Aktivizo": {
+    "sq": "Aktivizo",
+    "en": "Enable"
+  },
+  "Çaktivizo": {
+    "sq": "Çaktivizo",
+    "en": "Disable"
+  },
+  "Kontrollo": {
+    "sq": "Kontrollo",
+    "en": "Check"
+  },
+  "Lidhja": {
+    "sq": "Lidhja",
+    "en": "Connection"
+  },
+  "Lloji i lidhjes": {
+    "sq": "Lloji i lidhjes",
+    "en": "Connection type"
+  },
+  "Porti i burimit": {
+    "sq": "Porti i burimit",
+    "en": "Source port"
+  },
+  "Porti i objektivit": {
+    "sq": "Porti i objektivit",
+    "en": "Target port"
+  },
+  "Menaxho portet dhe lidhjet": {
+    "sq": "Menaxho portet dhe lidhjet",
+    "en": "Manage ports and connections"
+  },
+  "Zbato": {
+    "sq": "Zbato",
+    "en": "Apply"
+  },
+  "Krijo të ri": {
+    "sq": "Krijo të ri",
+    "en": "Create new"
+  },
+  "Kërkesa dështoi.": {
+    "sq": "Kërkesa dështoi.",
+    "en": "The request failed."
+  },
+  "LAN-i është gati. Provo Virtual Ping nga PC te Server.": {
+    "sq": "LAN-i është gati. Provo Virtual Ping nga PC te Server.",
+    "en": "The LAN is ready. Try Virtual Ping from PC to Server."
+  },
+  "Lidhja u fshi. Mbyll dritaren për të vazhduar.": {
+    "sq": "Lidhja u fshi. Mbyll dritaren për të vazhduar.",
+    "en": "Connection deleted. Close the window to continue."
+  },
+  "Lidhja u përditësua.": {
+    "sq": "Lidhja u përditësua.",
+    "en": "Connection updated."
+  },
+  "Log u pastrua": {
+    "sq": "Log u pastrua",
+    "en": "Log cleared"
+  },
+  "Modeli ka më pak porte se lidhjet aktive.": {
+    "sq": "Modeli ka më pak porte se lidhjet aktive.",
+    "en": "The model has fewer ports than the active connections."
+  },
+  "Mungon lidhja Ethernet/Wi-Fi në VLAN-in e pajisjeve.": {
+    "sq": "Mungon lidhja Ethernet/Wi-Fi në VLAN-in e pajisjeve.",
+    "en": "The Ethernet/Wi-Fi connection is missing in the devices' VLAN."
+  },
+  "Nuk ka lidhje.": {
+    "sq": "Nuk ka lidhje.",
+    "en": "No connections."
+  },
+  "Nuk ka rrugë përmes gateway. Kontrollo lidhjet, VLAN dhe ndërfaqet e routerit.": {
+    "sq": "Nuk ka rrugë përmes gateway. Kontrollo lidhjet, VLAN dhe ndërfaqet e routerit.",
+    "en": "No route through the gateway. Check connections, VLANs and router interfaces."
+  },
+  "Nuk u gjetën probleme nga kontrollet bazë.": {
+    "sq": "Nuk u gjetën probleme nga kontrollet bazë.",
+    "en": "Basic checks found no issues."
+  },
+  "Pa IP": {
+    "sq": "Pa IP",
+    "en": "No IP"
+  },
+  "Port i zënë ose i pavlefshëm.": {
+    "sq": "Port i zënë ose i pavlefshëm.",
+    "en": "Port is occupied or invalid."
+  },
+  "Pozicion i pavlefshëm.": {
+    "sq": "Pozicion i pavlefshëm.",
+    "en": "Invalid position."
+  },
+  "Projekti nuk u hap. Rifresko faqen për të provuar përsëri.": {
+    "sq": "Projekti nuk u hap. Rifresko faqen për të provuar përsëri.",
+    "en": "The project could not be opened. Refresh to try again."
+  },
+  "Projekti u hap.": {
+    "sq": "Projekti u hap.",
+    "en": "Project opened."
+  },
+  "Projekti u ruajt në databazë.": {
+    "sq": "Projekti u ruajt në databazë.",
+    "en": "Project saved to the database."
+  },
+  "Projekti u ruajt.": {
+    "sq": "Projekti u ruajt.",
+    "en": "Project saved."
+  },
+  "Përgjigje e pavlefshme. Kontrollo serverin dhe migrimin e databazës.": {
+    "sq": "Përgjigje e pavlefshme. Kontrollo serverin dhe migrimin e databazës.",
+    "en": "Invalid response. Check the server and database migration."
+  },
+  "Përshkrimi": {
+    "sq": "Përshkrimi",
+    "en": "Description"
+  },
+  "Raporti i topologjisë": {
+    "sq": "Raporti i topologjisë",
+    "en": "Topology report"
+  },
+  "Ruajtja dështoi: ": {
+    "sq": "Ruajtja dështoi: ",
+    "en": "Save failed: "
+  },
+  "Shiko projektet": {
+    "sq": "Shiko projektet",
+    "en": "View projects"
+  },
+  "Shiko projektet e ruajtura": {
+    "sq": "Shiko projektet e ruajtura",
+    "en": "View saved projects"
+  },
+  "Shto dy pajisje me IP për Virtual Ping.": {
+    "sq": "Shto dy pajisje me IP për Virtual Ping.",
+    "en": "Add two devices with IP addresses for Virtual Ping."
+  },
+  "Shto të paktën dy pajisje.": {
+    "sq": "Shto të paktën dy pajisje.",
+    "en": "Add at least two devices."
+  },
+  "Skedari është tepër i madh.": {
+    "sq": "Skedari është tepër i madh.",
+    "en": "The file is too large."
+  },
+  "Skenari fiktiv": {
+    "sq": "Skenari fiktiv",
+    "en": "Fictional scenario"
+  },
+  "Skenari përfundoi pa kontroll parandalues.": {
+    "sq": "Skenari përfundoi pa kontroll parandalues.",
+    "en": "The scenario finished without an active preventive control."
+  },
+  "Skenari u bllokua nga kontrolli virtual.": {
+    "sq": "Skenari u bllokua nga kontrolli virtual.",
+    "en": "The virtual control blocked the scenario."
+  },
+  "Skenari u detektua nga IDS virtual.": {
+    "sq": "Skenari u detektua nga IDS virtual.",
+    "en": "The virtual IDS detected the scenario."
+  },
+  "Veprimi dështoi.": {
+    "sq": "Veprimi dështoi.",
+    "en": "The action failed."
+  },
+  "Vëzhgimi": {
+    "sq": "Vëzhgimi",
+    "en": "Observation"
+  },
+  "Zgjidh dy pajisje të ndryshme.": {
+    "sq": "Zgjidh dy pajisje të ndryshme.",
+    "en": "Select two different devices."
+  },
+  "Zgjidh pajisje fundore ose router.": {
+    "sq": "Zgjidh pajisje fundore ose router.",
+    "en": "Select an endpoint or router."
+  },
+  "Zgjidh pajisjen e dytë për lidhjen...": {
+    "sq": "Zgjidh pajisjen e dytë për lidhjen...",
+    "en": "Select the second device to connect..."
+  },
+  "Zëvendëso topologjinë aktuale me skedarin?": {
+    "sq": "Zëvendëso topologjinë aktuale me skedarin?",
+    "en": "Replace the current topology with the file?"
+  },
+  "Zgjidh sulmin, burimin dhe objektivin.": {
+    "sq": "Zgjidh sulmin, burimin dhe objektivin.",
+    "en": "Select the scenario, source and target."
+  },
+  "Nuk ka porte të lira.": {
+    "sq": "Nuk ka porte të lira.",
+    "en": "No free ports."
+  },
+  "Këto pajisje janë të lidhura tashmë.": {
+    "sq": "Këto pajisje janë të lidhura tashmë.",
+    "en": "These devices are already connected."
+  },
+  "RedLab editor gati. Modaliteti: ": {
+    "sq": "RedLab editor gati. Modaliteti: ",
+    "en": "RedLab editor ready. Mode: "
+  },
+  "Modaliteti ndryshoi: ": {
+    "sq": "Modaliteti ndryshoi: ",
+    "en": "Mode changed: "
+  },
+  "Pajisja ": {
+    "sq": "Pajisja ",
+    "en": "Device "
+  },
+  " u shtua ": {
+    "sq": " u shtua ",
+    "en": " added "
+  },
+  " u fshi": {
+    "sq": " u fshi",
+    "en": " deleted"
+  },
+  "Lidhja: ": {
+    "sq": "Lidhja: ",
+    "en": "Connection: "
+  },
+  "Sulmi i zgjedhur: ": {
+    "sq": "Sulmi i zgjedhur: ",
+    "en": "Selected scenario: "
+  },
+  "Burim i sulmit: ": {
+    "sq": "Burim i sulmit: ",
+    "en": "Scenario source: "
+  },
+  "Objektiv i sulmit: ": {
+    "sq": "Objektiv i sulmit: ",
+    "en": "Scenario target: "
+  },
+  "[SIMULIM]": {
+    "sq": "[SIMULIM]",
+    "en": "[SIMULATION]"
+  },
+  "[SIM] Po përpunohet skenari virtual.": {
+    "sq": "[SIM] Po përpunohet skenari virtual.",
+    "en": "[SIM] Processing the virtual scenario."
+  },
+  "[DEFEND]": {
+    "sq": "[DEFEND]",
+    "en": "[DEFEND]"
+  },
+  " u aktivizua": {
+    "sq": " u aktivizua",
+    "en": " enabled"
+  },
+  " u çaktivizua": {
+    "sq": " u çaktivizua",
+    "en": " disabled"
+  },
+  "Gjetjet:": {
+    "sq": "Gjetjet:",
+    "en": "Findings:"
+  },
+  "Lejo dritaren e raportit.": {
+    "sq": "Lejo dritaren e raportit.",
+    "en": "Allow the report window."
+  },
+  "Pajisjet u kopjuan.": {
+    "sq": "Pajisjet u kopjuan.",
+    "en": "Devices copied."
+  },
+  "Topologjia u importua.": {
+    "sq": "Topologjia u importua.",
+    "en": "Topology imported."
+  },
+  "Projekti i ri": {
+    "sq": "Projekti i ri",
+    "en": "New project"
+  },
+  "Veti e pavlefshme.": {
+    "sq": "Veti e pavlefshme.",
+    "en": "Invalid property."
+  },
+  "Lidhje e pavlefshme.": {
+    "sq": "Lidhje e pavlefshme.",
+    "en": "Invalid connection."
+  },
+  "Mbrojtje e pavlefshme.": {
+    "sq": "Mbrojtje e pavlefshme.",
+    "en": "Invalid defense."
+  },
+  "Kërko": {
+    "sq": "Kërko",
+    "en": "Search"
+  },
+  "Rezultate": {
+    "sq": "Rezultate",
+    "en": "Results"
+  },
+  "Port Scan · ": {
+    "sq": "Port Scan · ",
+    "en": "Port Scan · "
+  },
+  "Fillestar": {
+    "sq": "Fillestar",
+    "en": "Beginner"
+  },
+  "Mesatar": {
+    "sq": "Mesatar",
+    "en": "Intermediate"
+  },
+  "I avancuar": {
+    "sq": "I avancuar",
+    "en": "Advanced"
+  },
+  "admin": {
+    "sq": "admin",
+    "en": "Admin"
+  },
+  "user": {
+    "sq": "user",
+    "en": "User"
+  },
+  "student": {
+    "sq": "student",
+    "en": "Student"
+  },
+  "25 minuta": {
+    "sq": "25 minuta",
+    "en": "25 minutes"
+  },
+  "20 minuta": {
+    "sq": "20 minuta",
+    "en": "20 minutes"
+  },
+  "30 minuta": {
+    "sq": "30 minuta",
+    "en": "30 minutes"
+  },
+  "10 minuta": {
+    "sq": "10 minuta",
+    "en": "10 minutes"
+  },
+  "Kurs i ri": {
+    "sq": "Kurs i ri",
+    "en": "New course"
+  },
+  "Mision i ri": {
+    "sq": "Mision i ri",
+    "en": "New mission"
+  },
+  "Bazat": {
+    "sq": "Bazat",
+    "en": "Foundations"
+  },
+  "Mësimi 1": {
+    "sq": "Mësimi 1",
+    "en": "Lesson 1"
+  },
+  "Koncepti": {
+    "sq": "Koncepti",
+    "en": "Concept"
+  },
+  "Shembull": {
+    "sq": "Shembull",
+    "en": "Example"
+  },
+  "Shembulli praktik": {
+    "sq": "Shembulli praktik",
+    "en": "Practical example"
+  },
+  "Pyetja?": {
+    "sq": "Pyetja?",
+    "en": "Question?"
+  },
+  "Shpjegimi": {
+    "sq": "Shpjegimi",
+    "en": "Explanation"
+  },
+  "Hapi 1": {
+    "sq": "Hapi 1",
+    "en": "Step 1"
+  },
+  "Detyra": {
+    "sq": "Detyra",
+    "en": "Task"
+  },
+  "Cloud Infrastructure Security Audit": {
+    "sq": "Auditimi i sigurisë së infrastrukturës cloud",
+    "en": "Cloud Infrastructure Security Audit"
+  },
+  "Network Vulnerability Investigation": {
+    "sq": "Hetimi i cenueshmërive të rrjetit",
+    "en": "Network Vulnerability Investigation"
+  },
+  "Suspicious Activity Detection": {
+    "sq": "Zbulimi i aktivitetit të dyshimtë",
+    "en": "Suspicious Activity Detection"
+  },
+  "Cybersecurity Fundamentals": {
+    "sq": "Bazat e sigurisë kibernetike",
+    "en": "Cybersecurity Fundamentals"
+  },
+  "Network Security Fundamentals": {
+    "sq": "Bazat e sigurisë së rrjetit",
+    "en": "Network Security Fundamentals"
+  },
+  "Cloud Security Fundamentals": {
+    "sq": "Bazat e sigurisë cloud",
+    "en": "Cloud Security Fundamentals"
+  },
+  "Cloud Security": {
+    "sq": "Siguria cloud",
+    "en": "Cloud Security"
+  },
+  "Network Security": {
+    "sq": "Siguria e rrjetit",
+    "en": "Network Security"
+  },
+  "Threat Detection": {
+    "sq": "Zbulimi i kërcënimeve",
+    "en": "Threat Detection"
+  },
+  "Design": {
+    "sq": "Dizajn",
+    "en": "Design"
+  },
+  "Attack Mode": {
+    "sq": "Modaliteti i sulmit",
+    "en": "Attack Mode"
+  },
+  "Defend Mode": {
+    "sq": "Modaliteti i mbrojtjes",
+    "en": "Defend Mode"
+  },
+  "Network Editor": {
+    "sq": "Editori i rrjetit",
+    "en": "Network Editor"
+  },
+  "Mission": {
+    "sq": "Mision",
+    "en": "Mission"
+  },
+  "Academy": {
+    "sq": "Akademia",
+    "en": "Academy"
+  },
+  "Klasifiko gjetjet": {
+    "sq": "Klasifiko gjetjet",
+    "en": "Classify findings"
+  },
+  "Shkruaj planin e verifikimit": {
+    "sq": "Shkruaj planin e verifikimit",
+    "en": "Write the verification plan"
+  },
+  "Rendit prioritetet": {
+    "sq": "Rendit prioritetet",
+    "en": "Prioritize findings"
+  },
+  "Identiteti, qasja dhe rreziku": {
+    "sq": "Identiteti, qasja dhe rreziku",
+    "en": "Identity, access and risk"
+  },
+  "Nga evidenca te rreziku": {
+    "sq": "Nga evidenca te rreziku",
+    "en": "From evidence to risk"
+  },
+  "Privilegji minimal": {
+    "sq": "Privilegji minimal",
+    "en": "Least privilege"
+  },
+  "Shembull: ekip finance": {
+    "sq": "Shembull: ekip finance",
+    "en": "Example: finance team"
+  },
+  "Siguria e rrjetit": {
+    "sq": "Siguria e rrjetit",
+    "en": "Network security"
+  },
+  "Zona dhe segmentim i rrjetit": {
+    "sq": "Zona dhe segmentim i rrjetit",
+    "en": "Network zones and segmentation"
+  },
+  "Monitorimi dhe log-et e rrjetit": {
+    "sq": "Monitorimi dhe log-et e rrjetit",
+    "en": "Network monitoring and logs"
+  },
+  "Nga sinjali te hetimi": {
+    "sq": "Nga sinjali te hetimi",
+    "en": "From signal to investigation"
+  },
+  "Shembull: rritje e papritur e trafikut": {
+    "sq": "Shembull: rritje e papritur e trafikut",
+    "en": "Example: unexpected traffic increase"
+  },
+  "Siguria cloud": {
+    "sq": "Siguria cloud",
+    "en": "Cloud security"
+  },
+  "Identitetet dhe auditimi cloud": {
+    "sq": "Identitetet dhe auditimi cloud",
+    "en": "Cloud identities and auditing"
+  },
+  "Log-et e auditimit": {
+    "sq": "Log-et e auditimit",
+    "en": "Audit logs"
+  },
+  "Shembull: rishikim para publikimit": {
+    "sq": "Shembull: rishikim para publikimit",
+    "en": "Example: pre-launch review"
+  },
+  "Nuk nevojitet rishikim i konfigurimeve": {
+    "sq": "Nuk nevojitet rishikim i konfigurimeve",
+    "en": "Configuration review is unnecessary"
+  },
+  "Segmentimi vendos kufij dhe politika komunikimi.": {
+    "sq": "Segmentimi vendos kufij dhe politika komunikimi.",
+    "en": "Segmentation establishes boundaries and communication policies."
+  },
+  "Ndarjen e kontrolleve mes klientit dhe ofruesit": {
+    "sq": "Ndarjen e kontrolleve mes klientit dhe ofruesit",
+    "en": "The division of controls between customer and provider"
+  },
+  "Sipas privilegjit minimal": {
+    "sq": "Sipas privilegjit minimal",
+    "en": "According to least privilege"
+  },
+  "Lejet kufizohen te detyrat dhe burimet e nevojshme.": {
+    "sq": "Lejet kufizohen te detyrat dhe burimet e nevojshme.",
+    "en": "Permissions are limited to necessary tasks and resources."
+  },
+  "Pse mbahen log-et e auditimit?": {
+    "sq": "Pse mbahen log-et e auditimit?",
+    "en": "Why are audit logs kept?"
+  },
+  "Ndrysho sistemet pa miratim.": {
+    "sq": "Ndrysho sistemet pa miratim.",
+    "en": "Change systems without approval."
+  },
+  "Hyrje e suksesshme": {
+    "sq": "Hyrje e suksesshme",
+    "en": "Successful sign-in"
+  },
+  "Hyrja u krye me sukses!": {
+    "sq": "Hyrja u krye me sukses!",
+    "en": "Signed in successfully!"
+  },
+  "Dalja nga sistemi": {
+    "sq": "Dalja nga sistemi",
+    "en": "Signed out"
+  },
+  "Porti tejkalon kapacitetin e pajisjes.": {
+    "sq": "Porti tejkalon kapacitetin e pajisjes.",
+    "en": "The port exceeds the device capacity."
+  },
+  "Projekti nuk u gjet.": {
+    "sq": "Projekti nuk u gjet.",
+    "en": "Project not found."
+  },
+  "Sesioni skadoi. Rifresko faqen.": {
+    "sq": "Sesioni skadoi. Rifresko faqen.",
+    "en": "Session expired. Refresh the page."
+  },
+  "(kopje)": {
+    "sq": "(kopje)",
+    "en": "(copy)"
+  },
+  " (kopje)": {
+    "sq": " (kopje)",
+    "en": " (copy)"
+  },
+  "Veprim i panjohur.": {
+    "sq": "Veprim i panjohur.",
+    "en": "Unknown action."
+  },
+  "Rikthe statusin": {
+    "sq": "Rikthe statusin",
+    "en": "Reset status"
+  },
+  "RRETH 10 MINUTA": {
+    "sq": "RRETH 10 MINUTA",
+    "en": "ABOUT 10 MINUTES"
+  },
+  "Ky kurs ende nuk ka kuiz.": {
+    "sq": "Ky kurs ende nuk ka kuiz.",
+    "en": "This course does not have a quiz yet."
+  },
+  "Kalove pragun 70%.": {
+    "sq": "Kalove pragun 70%.",
+    "en": "You passed the 70% threshold."
+  },
+  "Qasje e ndaluar.": {
+    "sq": "Qasje e ndaluar.",
+    "en": "Access denied."
+  },
+  "Kursi nuk u gjet.": {
+    "sq": "Kursi nuk u gjet.",
+    "en": "Course not found."
+  },
+  "ICMP flood attack": {
+    "sq": "ICMP flood attack",
+    "en": "ICMP flood attack"
+  },
+  "Skano portat e hapura": {
+    "sq": "Skano portat e hapura",
+    "en": "Scan for open ports"
+  },
+  "Manipulo DNS": {
+    "sq": "Manipulo DNS",
+    "en": "Manipulate DNS"
+  },
+  "Rregulla trafiku": {
+    "sq": "Rregulla trafiku",
+    "en": "Traffic rules"
+  },
+  "Lista e kontrollit": {
+    "sq": "Lista e kontrollit",
+    "en": "Access control lists"
+  },
+  "Kriptim i trafikut": {
+    "sq": "Kriptim i trafikut",
+    "en": "Traffic encryption"
+  },
+  "Misioni nuk u gjet.": {
+    "sq": "Misioni nuk u gjet.",
+    "en": "Mission not found."
+  },
+  "Veprimi nuk u njoh.": {
+    "sq": "Veprimi nuk u njoh.",
+    "en": "Unknown action."
+  },
+  "Mission Details": {
+    "sq": "Mission Details",
+    "en": "Mission details"
+  },
+  "Nuk ka nisur": {
+    "sq": "Nuk ka nisur",
+    "en": "Not started"
+  },
+  "Profili u ruajt.": {
+    "sq": "Profili u ruajt.",
+    "en": "Profile saved."
+  },
+  "Ende pa arritje": {
+    "sq": "Ende pa arritje",
+    "en": "No achievements yet."
+  },
+  "Përkthimi duhet të ruajë slug, hapat dhe çelësat e kuizit.": {
+    "sq": "Përkthimi duhet të ruajë slug, hapat dhe çelësat e kuizit.",
+    "en": "The translation must preserve slugs, steps and quiz keys."
+  },
+  "Përmbajtja në shqip": {
+    "sq": "Përmbajtja në shqip",
+    "en": "Content in Albanian"
+  },
+  "Përmbajtja në English": {
+    "sq": "Përmbajtja në English",
+    "en": "Content in English"
+  },
+  "Kopjo strukturën për English": {
+    "sq": "Kopjo strukturën për English",
+    "en": "Copy structure for English"
+  },
+  "Ruaj të njëjtët slug, identifikues të hapave dhe çelësa të kuizit në të dyja gjuhët.": {
+    "sq": "Ruaj të njëjtët slug, identifikues të hapave dhe çelësa të kuizit në të dyja gjuhët.",
+    "en": "Keep the same slugs, step identifiers and quiz keys in both languages."
+  },
+  "Auto Layout": {
+    "sq": "Renditje automatike",
+    "en": "Auto Layout"
+  },
+  "Badges": {
+    "sq": "Distinktivë",
+    "en": "Badges"
+  },
+  "Leaderboard": {
+    "sq": "Renditja",
+    "en": "Leaderboard"
+  },
+  "Virtual Ping": {
+    "sq": "Ping virtual",
+    "en": "Virtual Ping"
+  },
+  "Port Scan": {
+    "sq": "Skanim i porteve",
+    "en": "Port Scan"
+  },
+  "Print / PDF": {
+    "sq": "Printo / PDF",
+    "en": "Print / PDF"
+  },
+  "Router Home": {
+    "sq": "Router shtëpiak",
+    "en": "Router Home"
+  },
+  "Router Branch": {
+    "sq": "Router dege",
+    "en": "Router Branch"
+  },
+  "Router Enterprise": {
+    "sq": "Router ndërmarrjeje",
+    "en": "Router Enterprise"
+  },
+  "Laptop Wi-Fi": {
+    "sq": "Laptop Wi-Fi",
+    "en": "Laptop Wi-Fi"
+  },
+  "AP Indoor": {
+    "sq": "AP për ambiente të brendshme",
+    "en": "AP Indoor"
+  },
+  "AP High Density": {
+    "sq": "AP me dendësi të lartë",
+    "en": "AP High Density"
+  },
+  "AP Outdoor": {
+    "sq": "AP për ambiente të jashtme",
+    "en": "AP Outdoor"
+  },
+  "Switch 5-port": {
+    "sq": "Switch me 5 porta",
+    "en": "Switch 5-port"
+  },
+  "Switch 8-port": {
+    "sq": "Switch me 8 porta",
+    "en": "Switch 8-port"
+  },
+  "Switch 24-port": {
+    "sq": "Switch me 24 porta",
+    "en": "Switch 24-port"
+  },
+  "Switch 48-port": {
+    "sq": "Switch me 48 porta",
+    "en": "Switch 48-port"
+  },
+  "Router": {
+    "sq": "Router",
+    "en": "Router"
+  },
+  "Switch": {
+    "sq": "Switch",
+    "en": "Switch"
+  },
+  "Server": {
+    "sq": "Server",
+    "en": "Server"
+  },
+  "Firewall": {
+    "sq": "Firewall",
+    "en": "Firewall"
+  },
+  "Laptop": {
+    "sq": "Laptop",
+    "en": "Laptop"
+  },
+  "Access Point": {
+    "sq": "Access Point",
+    "en": "Access Point"
+  },
+  "Emri i projektit": {
+    "sq": "Emri i projektit",
+    "en": "Project name"
+  },
+  "Routers": {
+    "sq": "Routerë",
+    "en": "Routers"
+  },
+  "Switches": {
+    "sq": "Switch-e",
+    "en": "Switches"
+  },
+  "Laptopë": {
+    "sq": "Laptopë",
+    "en": "Laptops"
+  },
+  "Serverë": {
+    "sq": "Serverë",
+    "en": "Servers"
+  },
+  "Access Points": {
+    "sq": "Pika aksesi",
+    "en": "Access Points"
+  },
+  "Zmadho konsolën": {
+    "sq": "Zmadho konsolën",
+    "en": "Maximize console"
+  },
+  "Rikthe konsolën": {
+    "sq": "Rikthe konsolën",
+    "en": "Restore console"
+  },
+  "Madhësia e konsolës": {
+    "sq": "Madhësia e konsolës",
+    "en": "Console size"
+  },
+  "Hap një kategori dhe zvarrit një pajisje në canvas": {
+    "sq": "Hap një kategori dhe zvarrit një pajisje në canvas",
+    "en": "Open a category and drag a device onto the canvas"
+  },
+  "Paneli i laboratorit": {
+    "sq": "Paneli i laboratorit",
+    "en": "Laboratory panel"
+  },
+  "Mjetet e laboratorit": {
+    "sq": "Mjetet e laboratorit",
+    "en": "Laboratory tools"
+  },
+  "Testo lidhjen mes pajisjeve": {
+    "sq": "Testo lidhjen mes pajisjeve",
+    "en": "Test connectivity between devices"
+  },
+  "Shto një rrjet shembull": {
+    "sq": "Shto një rrjet shembull",
+    "en": "Add a sample network"
+  },
+  "Gjej probleme në konfigurim": {
+    "sq": "Gjej probleme në konfigurim",
+    "en": "Find configuration issues"
+  },
+  "Rendit pajisjet në canvas": {
+    "sq": "Rendit pajisjet në canvas",
+    "en": "Arrange devices on the canvas"
+  },
+  "Ndrysho portet dhe lidhjet": {
+    "sq": "Ndrysho portet dhe lidhjet",
+    "en": "Edit ports and connections"
+  },
+  "Testo rrugën virtuale mes dy pajisjeve me IP.": {
+    "sq": "Testo rrugën virtuale mes dy pajisjeve me IP.",
+    "en": "Test the virtual path between two devices with IP addresses."
+  },
+  "Lidhja funksionon": {
+    "sq": "Lidhja funksionon",
+    "en": "Connection successful"
+  },
+  "Lidhja dështoi": {
+    "sq": "Lidhja dështoi",
+    "en": "Connection failed"
+  },
+  "Shfaq në canvas": {
+    "sq": "Shfaq në canvas",
+    "en": "Show on canvas"
+  },
+  "U gjetën probleme në konfigurim.": {
+    "sq": "U gjetën probleme në konfigurim.",
+    "en": "Configuration issues found."
+  },
+  "Pajisjet u renditën në canvas.": {
+    "sq": "Pajisjet u renditën në canvas.",
+    "en": "Devices arranged on the canvas."
+  },
+  "Skedarët": {
+    "sq": "Skedarët",
+    "en": "Files"
+  },
+  "Historia e ndryshimeve": {
+    "sq": "Historia e ndryshimeve",
+    "en": "Edit history"
+  },
+  "Skenarët virtualë": {
+    "sq": "Skenarët virtualë",
+    "en": "Virtual scenarios"
+  },
+  "Skenarët përdorin modelin virtual të laboratorit.": {
+    "sq": "Skenarët përdorin modelin virtual të laboratorit.",
+    "en": "Scenarios use the laboratory’s virtual model."
+  },
+  "Zgjidh një skenar, pastaj cakto burimin dhe objektivin.": {
+    "sq": "Zgjidh një skenar, pastaj cakto burimin dhe objektivin.",
+    "en": "Choose a scenario, then select the source and target."
+  },
+  "Nis simulimin": {
+    "sq": "Nis simulimin",
+    "en": "Start simulation"
+  },
+  "Kontrollet e mbrojtjes": {
+    "sq": "Kontrollet e mbrojtjes",
+    "en": "Defense controls"
+  },
+  "Kërko kontrolle": {
+    "sq": "Kërko kontrolle",
+    "en": "Search controls"
+  },
+  "Nuk u gjetën kontrolle.": {
+    "sq": "Nuk u gjetën kontrolle.",
+    "en": "No controls found."
+  },
+  "Mbrojtjet aktive": {
+    "sq": "Mbrojtjet aktive",
+    "en": "Active defenses"
+  },
+  "Kontrollet ndikojnë në skenarët virtualë të laboratorit.": {
+    "sq": "Kontrollet ndikojnë në skenarët virtualë të laboratorit.",
+    "en": "Controls affect the laboratory’s virtual scenarios."
+  },
+  "Parandalim": {
+    "sq": "Parandalim",
+    "en": "Prevention"
+  },
+  "Zbulim": {
+    "sq": "Zbulim",
+    "en": "Detection"
+  },
+  "Zbutje": {
+    "sq": "Zbutje",
+    "en": "Mitigation"
+  },
+  "Trafiku virtual": {
+    "sq": "Trafiku virtual",
+    "en": "Virtual traffic"
+  },
+  "Testo politikën": {
+    "sq": "Testo politikën",
+    "en": "Test policy"
+  },
+  "Krijo rrjet të mbrojtur": {
+    "sq": "Krijo rrjet të mbrojtur",
+    "en": "Create a protected network"
+  },
+  "Të gjitha nivelet": {
+    "sq": "Të gjitha nivelet",
+    "en": "All levels"
+  },
+  "Kalo kuizin final të nivelit paraprak për të vazhduar.": {
+    "sq": "Kalo kuizin final të nivelit paraprak për të vazhduar.",
+    "en": "Pass the previous level’s final quiz to continue."
+  },
+  "Përfundo kuizet e ligjëratave për të hapur kuizin final.": {
+    "sq": "Përfundo kuizet e ligjëratave për të hapur kuizin final.",
+    "en": "Complete the lesson quizzes to unlock the final quiz."
+  },
+  "Kalo mini-kuizin për të përfunduar ligjëratën.": {
+    "sq": "Kalo mini-kuizin për të përfunduar ligjëratën.",
+    "en": "Pass the short quiz to complete the lesson."
+  },
+  "Mini-kuiz": {
+    "sq": "Mini-kuiz",
+    "en": "Short quiz"
+  },
+  "Ligjëratën e ke përfunduar. Mund ta përsëritësh kuizin.": {
+    "sq": "Ligjëratën e ke përfunduar. Mund ta përsëritësh kuizin.",
+    "en": "You completed this lesson. You can take the quiz again."
+  },
+  "Përgjigju saktë në të dyja pyetjet për të përfunduar ligjëratën.": {
+    "sq": "Përgjigju saktë në të dyja pyetjet për të përfunduar ligjëratën.",
+    "en": "Answer both questions correctly to complete the lesson."
+  },
+  "Shiko kuizin final": {
+    "sq": "Shiko kuizin final",
+    "en": "View the final quiz"
+  },
+  "Kuizi final": {
+    "sq": "Kuizi final",
+    "en": "Final quiz"
+  },
+  "Pyetje nga secila ligjëratë · Pragu 70%": {
+    "sq": "Pyetje nga secila ligjëratë · Pragu 70%",
+    "en": "Questions from each lesson · 70% passing score"
+  },
+  "E kalove këtë nivel.": {
+    "sq": "E kalove këtë nivel.",
+    "en": "You passed this level."
+  },
+  "Fillo kuizin final": {
+    "sq": "Fillo kuizin final",
+    "en": "Start the final quiz"
+  },
+  "Fillo kursin": {
+    "sq": "Fillo kursin",
+    "en": "Start course"
+  },
+  "Vazhdo kursin": {
+    "sq": "Vazhdo kursin",
+    "en": "Continue course"
+  },
+  "Shiko nivelet": {
+    "sq": "Shiko nivelet",
+    "en": "View levels"
+  },
+  "Nis me Beginner dhe përparoji nivelet me ligjërata, shembuj praktikë dhe kuize.": {
+    "sq": "Nis me Beginner dhe përparoji nivelet me ligjërata, shembuj praktikë dhe kuize.",
+    "en": "Start at Beginner and work through the levels with lectures, examples and quizzes."
+  },
+  "PROGRAMI I ACADEMY": {
+    "sq": "PROGRAMI I ACADEMY",
+    "en": "ACADEMY PROGRAM"
+  },
+  "Katër nivele me mini-kuize pas ligjëratave dhe kuiz final për çdo nivel.": {
+    "sq": "Katër nivele me mini-kuize pas ligjëratave dhe kuiz final për çdo nivel.",
+    "en": "Four levels with short lesson quizzes and a final quiz for every level."
+  },
+  "Përfunduar · Rishiko": {
+    "sq": "Përfunduar · Rishiko",
+    "en": "Completed · Review"
+  },
+  "Kërkohet kuizi final": {
+    "sq": "Kërkohet kuizi final",
+    "en": "Final quiz required"
+  },
+  "Kurset e pavarura": {
+    "sq": "Kurset e pavarura",
+    "en": "Standalone courses"
+  },
+  "Përgjigjja jote": {
+    "sq": "Përgjigjja jote",
+    "en": "Your answer"
+  },
+  "E sakta": {
+    "sq": "E sakta",
+    "en": "Correct answer"
+  },
+  "Vazhdo te niveli tjetër": {
+    "sq": "Vazhdo te niveli tjetër",
+    "en": "Continue to the next level"
+  },
+  "Test praktik": {
+    "sq": "Test praktik",
+    "en": "Practice test"
+  },
+  "Fillo testin praktik": {
+    "sq": "Fillo testin praktik",
+    "en": "Start practice test"
+  },
+  "Përfundo mësimet e këtij blloku për të hapur testin praktik.": {
+    "sq": "Përfundo mësimet e këtij blloku për të hapur testin praktik.",
+    "en": "Complete the lessons in this block to unlock the practice test."
+  },
+  "Përsërit temat e këtij blloku me pyetje të përziera.": {
+    "sq": "Përsërit temat e këtij blloku me pyetje të përziera.",
+    "en": "Review this block with a mix of questions."
+  },
+  "Katër nivele me ligjërata, mini-kuize, teste praktike dhe provime finale.": {
+    "sq": "Katër nivele me ligjërata, mini-kuize, teste praktike dhe provime finale.",
+    "en": "Four levels with lessons, short quizzes, practice tests and final exams."
+  },
+  "Vlerësim": {
+    "sq": "Vlerësim",
+    "en": "Assessment"
+  },
+  "Rezultati i kuizit": {
+    "sq": "Rezultati i kuizit",
+    "en": "Quiz result"
+  },
+  "E kalove kuizin": {
+    "sq": "E kalove kuizin",
+    "en": "You passed"
+  },
+  "Nuk e kalove kuizin": {
+    "sq": "Nuk e kalove kuizin",
+    "en": "You didn’t pass"
+  },
+  "Përfundove këtë nivel.": {
+    "sq": "Përfundove këtë nivel.",
+    "en": "You completed this level."
+  },
+  "E arrite pragun e kalimit.": {
+    "sq": "E arrite pragun e kalimit.",
+    "en": "You reached the passing score."
+  },
+  "Rishiko mësimet dhe provo përsëri.": {
+    "sq": "Rishiko mësimet dhe provo përsëri.",
+    "en": "Review the lessons and try again."
+  },
+  "Pikët": {
+    "sq": "Pikët",
+    "en": "Points"
+  },
+  "Pragu i kalimit": {
+    "sq": "Pragu i kalimit",
+    "en": "Passing score"
+  },
+  "Rishiko mësimet": {
+    "sq": "Rishiko mësimet",
+    "en": "Review lessons"
+  },
+  "Komanda e konsolës": {
+    "sq": "Komanda e konsolës",
+    "en": "Console command"
+  },
+  "Ekzekuto komandën": {
+    "sq": "Ekzekuto komandën",
+    "en": "Run command"
+  },
+  "Kontakt": {
+    "sq": "Kontakt",
+    "en": "Contact"
+  },
+  "Privatësia": {
+    "sq": "Privatësia",
+    "en": "Privacy"
+  },
+  "Rreth RedLab": {
+    "sq": "Rreth RedLab",
+    "en": "About RedLab"
+  },
+  "Kontakto mbështetjen": {
+    "sq": "Kontakto mbështetjen",
+    "en": "Contact support"
+  },
+  "Ke harruar fjalëkalimin?": {
+    "sq": "Ke harruar fjalëkalimin?",
+    "en": "Forgot your password?"
+  },
+  "Rikthe fjalëkalimin": {
+    "sq": "Rikthe fjalëkalimin",
+    "en": "Reset your password"
+  },
+  "Rikthimi me email nuk është aktiv në këtë instalim.": {
+    "sq": "Rikthimi me email nuk është aktiv në këtë instalim.",
+    "en": "Email recovery is unavailable on this installation."
+  },
+  "Nëse emaili i përket një llogarie aktive, do të marrësh një lidhje për rikthim.": {
+    "sq": "Nëse emaili i përket një llogarie aktive, do të marrësh një lidhje për rikthim.",
+    "en": "If the email belongs to an active account, you will receive a reset link."
+  },
+  "Dërgo lidhjen": {
+    "sq": "Dërgo lidhjen",
+    "en": "Send the link"
+  },
+  "Kthehu te hyrja": {
+    "sq": "Kthehu te hyrja",
+    "en": "Back to sign-in"
+  },
+  "Cakto fjalëkalimin e ri": {
+    "sq": "Cakto fjalëkalimin e ri",
+    "en": "Set a new password"
+  },
+  "Përdor një fjalëkalim prej 10 deri në 72 bajte.": {
+    "sq": "Përdor një fjalëkalim prej 10 deri në 72 bajte.",
+    "en": "Use a password between 10 and 72 bytes."
+  },
+  "Lidhja nuk është e vlefshme ose ka skaduar.": {
+    "sq": "Lidhja nuk është e vlefshme ose ka skaduar.",
+    "en": "The link is invalid or has expired."
+  },
+  "Kërko një lidhje të re": {
+    "sq": "Kërko një lidhje të re",
+    "en": "Request a new link"
+  },
+  "Fjalëkalimi i ri": {
+    "sq": "Fjalëkalimi i ri",
+    "en": "New password"
+  },
+  "Ruaj fjalëkalimin": {
+    "sq": "Ruaj fjalëkalimin",
+    "en": "Save password"
+  },
+  "Fjalëkalimi u ndryshua. Hyr me fjalëkalimin e ri.": {
+    "sq": "Fjalëkalimi u ndryshua. Hyr me fjalëkalimin e ri.",
+    "en": "Your password has been changed. Sign in with your new password."
+  },
+  "Kontrollo emailin, subjektin dhe mesazhin.": {
+    "sq": "Kontrollo emailin, subjektin dhe mesazhin.",
+    "en": "Check your email, subject and message."
+  },
+  "Ke dërguar shumë mesazhe. Provo përsëri më vonë.": {
+    "sq": "Ke dërguar shumë mesazhe. Provo përsëri më vonë.",
+    "en": "You have sent too many messages. Try again later."
+  },
+  "Na shkruaj nëse ke pyetje ose has një problem. Mos përfshi fjalëkalime në mesazh.": {
+    "sq": "Na shkruaj nëse ke pyetje ose has një problem. Mos përfshi fjalëkalime në mesazh.",
+    "en": "Write to us if you have a question or run into a problem. Keep passwords out of your message."
+  },
+  "Mesazhi u dërgua te mbështetja.": {
+    "sq": "Mesazhi u dërgua te mbështetja.",
+    "en": "Your message was sent to support."
+  },
+  "Subjekti": {
+    "sq": "Subjekti",
+    "en": "Subject"
+  },
+  "Mesazhi": {
+    "sq": "Mesazhi",
+    "en": "Message"
+  },
+  "Dërgo mesazhin": {
+    "sq": "Dërgo mesazhin",
+    "en": "Send message"
+  },
+  "Mesazhet e mbështetjes": {
+    "sq": "Mesazhet e mbështetjes",
+    "en": "Support inbox"
+  },
+  "Të hapura": {
+    "sq": "Të hapura",
+    "en": "Open"
+  },
+  "Të trajtuara": {
+    "sq": "Të trajtuara",
+    "en": "Resolved"
+  },
+  "Nuk ka mesazhe këtu.": {
+    "sq": "Nuk ka mesazhe këtu.",
+    "en": "There are no messages here."
+  },
+  "Shëno si të trajtuar": {
+    "sq": "Shëno si të trajtuar",
+    "en": "Mark as resolved"
+  },
+  "Mesazhe më të vjetra": {
+    "sq": "Mesazhe më të vjetra",
+    "en": "Older messages"
+  },
+  "Llogaria dhe përparimi": {
+    "sq": "Llogaria dhe përparimi",
+    "en": "Account and progress"
+  },
+  "RedLab ruan emrin e përdoruesit, emailin, emrin e plotë kur e jep, projektet, simulimet dhe përparimin në Academy. Fjalëkalimi i llogarisë ruhet në formë të hash-uar. Nëse aktivizon shfaqjen në renditje, emri yt i përdoruesit dhe pikët mund të shihen nga përdorues të tjerë.": {
+    "sq": "RedLab ruan emrin e përdoruesit, emailin, emrin e plotë kur e jep, projektet, simulimet dhe përparimin në Academy. Fjalëkalimi i llogarisë ruhet në formë të hash-uar. Nëse aktivizon shfaqjen në renditje, emri yt i përdoruesit dhe pikët mund të shihen nga përdorues të tjerë.",
+    "en": "RedLab stores your username, email, full name if provided, projects, simulations and Academy progress. Account passwords are stored as hashes. If you opt in to the leaderboard, other users can see your username and score."
+  },
+  "Sesioni dhe preferencat": {
+    "sq": "Sesioni dhe preferencat",
+    "en": "Session and preferences"
+  },
+  "Cookie i sesionit të mban të kyçur dhe cookie i gjuhës ruan zgjedhjen tënde. Tema ruhet në shfletues. Regjistrimet e hyrjes dhe kufijtë për formularët përdorin informacion nga lidhja jote për sigurinë dhe mirëmbajtjen e shërbimit.": {
+    "sq": "Cookie i sesionit të mban të kyçur dhe cookie i gjuhës ruan zgjedhjen tënde. Tema ruhet në shfletues. Regjistrimet e hyrjes dhe kufijtë për formularët përdorin informacion nga lidhja jote për sigurinë dhe mirëmbajtjen e shërbimit.",
+    "en": "The session cookie keeps you signed in, and a language cookie remembers your choice. The theme is stored in your browser. Sign-in logs and form limits use connection information to protect and maintain the service."
+  },
+  "Kontakti dhe rikthimi i llogarisë": {
+    "sq": "Kontakti dhe rikthimi i llogarisë",
+    "en": "Support and account recovery"
+  },
+  "Mesazhet e kontaktit ruhen për t’u shqyrtuar nga administratorët e RedLab. Kur kërkon rikthimin e fjalëkalimit në një instalim me email aktiv, adresa përdoret për të dërguar lidhjen. Lidhja skadon pas 30 minutash dhe përdoret një herë.": {
+    "sq": "Mesazhet e kontaktit ruhen për t’u shqyrtuar nga administratorët e RedLab. Kur kërkon rikthimin e fjalëkalimit në një instalim me email aktiv, adresa përdoret për të dërguar lidhjen. Lidhja skadon pas 30 minutash dhe përdoret një herë.",
+    "en": "Contact messages are stored for RedLab administrators to review. If you request a password reset on an installation with email enabled, the address is used to send the reset link. The link expires after 30 minutes and can be used once."
+  },
+  "Pyetje për të dhënat": {
+    "sq": "Pyetje për të dhënat",
+    "en": "Questions about your data"
+  },
+  "Për të pyetur për të dhënat e tua ose për të kërkuar korrigjim apo fshirje, përdor": {
+    "sq": "Për të pyetur për të dhënat e tua ose për të kërkuar korrigjim apo fshirje, përdor",
+    "en": "To ask about your data or request a correction or deletion, use the"
+  },
+  "formularin e kontaktit": {
+    "sq": "formularin e kontaktit",
+    "en": "contact form"
+  },
+  "Materiale shtesë": {
+    "sq": "Materiale shtesë",
+    "en": "Extra materials"
+  },
+  "Pesë pyetje me alternativa për të kontrolluar njohuritë bazë.": {
+    "sq": "Pesë pyetje me alternativa për të kontrolluar njohuritë bazë.",
+    "en": "Five multiple-choice questions to check the basics."
+  },
+  "Ushtrimi i parë": {
+    "sq": "Ushtrimi i parë",
+    "en": "First exercise"
+  },
+  "Provo ushtrimin e parë": {
+    "sq": "Provo ushtrimin e parë",
+    "en": "Try the first exercise"
+  },
+  "Provo ping-un dhe firewall-in hap pas hapi": {
+    "sq": "Provo ping-un dhe firewall-in hap pas hapi",
+    "en": "Try ping and the firewall step by step"
+  },
+  "Mbyll udhëzuesin": {
+    "sq": "Mbyll udhëzuesin",
+    "en": "Close the guide"
+  },
+  "Simulim mësimor në topologjinë virtuale.": {
+    "sq": "Simulim mësimor në topologjinë virtuale.",
+    "en": "Learning simulation in the virtual topology."
+  },
+  "Ndërto një rrjet, provo komunikimin dhe krahaso rregullat e mbrojtjes në simulime mësimore.": {
+    "sq": "Ndërto një rrjet, provo komunikimin dhe krahaso rregullat e mbrojtjes në simulime mësimore.",
+    "en": "Build a network, test connectivity and compare firewall rules in learning simulations."
+  }
+}
