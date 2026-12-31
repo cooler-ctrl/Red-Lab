@@ -1,132 +1,219 @@
 <?php
-/**
- * RedLab - Introductory Academy quiz
- */
-
-require_once __DIR__ . '/../config/constants.php';
-require_once __DIR__ . '/../includes/auth.php';
-require_once __DIR__ . '/../includes/learning.php';
+require_once __DIR__.'/../config/constants.php';
+require_once __DIR__.'/../includes/auth.php';
+require_once __DIR__.'/../includes/quizzes.php';
+require_once __DIR__.'/../includes/academy-track.php';
+require_once __DIR__.'/../includes/academy-practice.php';
 
 startSession();
 requireLogin();
+$kind = $_GET['kind'] ?? 'course';
+if (!in_array($kind, ['course', 'lesson', 'mission', 'practice'], true)) {
+    $kind = 'course';
+}
+$slug = (string) ($_GET['slug'] ?? 'cybersecurity-fundamentals');
+$lessonSlug = (string) ($_GET['lesson'] ?? '');
+$track = redlabAcademyTrack();
+$catalog = $kind === 'mission' ? redlabMissionCatalog() : $track + redlabAcademyCatalog();
+$item = $catalog[$slug] ?? null;
+if (!$item) {
+    http_response_code(404);
+    exit('Përmbajtja nuk u gjet.');
+}
 
-$questions = redlabIntroQuiz();
-$error = '';
-$submittedAnswers = [];
-
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $rawAnswers = $_POST['answers'] ?? [];
-    $submittedAnswers = is_array($rawAnswers) ? $rawAnswers : [];
-
-    if (!redlabValidCsrfToken($_POST['csrf_token'] ?? null)) {
-        http_response_code(400);
-        $error = 'Form session expired. Refresh the page and try again.';
-    } else {
-        $validAnswers = [];
-        foreach ($questions as $index => $question) {
-            $answer = $submittedAnswers[$index] ?? null;
-            if (!is_string($answer) || !array_key_exists($answer, $question['options'])) {
-                $error = 'Select an answer for every question.';
+$pdo = getDBConnection();
+$uid = (int) $_SESSION['user_id'];
+$academyUrl = BASE_URL . '/pages/academy.php?course=' . rawurlencode($slug);
+$quizUrl = BASE_URL . '/pages/academy_quiz.php?kind=' . $kind . '&slug=' . rawurlencode($slug);
+$back = $kind === 'mission' ? BASE_URL . '/pages/mission.php?mission=' . rawurlencode($slug) : $academyUrl;
+$quizKey = $kind . ':' . $slug;
+$passPercent = 70;
+$locked = '';
+$questions = [];
+$lesson = null;
+$practice = $kind === 'practice';
+$blockNumber = 0;
+$isTrack = $kind !== 'mission' && isset($track[$slug]);
+if ($isTrack) {
+    $progress = redlabLoadAcademyProgress($pdo, $uid);
+    $status = redlabAcademyTrackStatus($pdo, $uid, $progress, $track)[$slug];
+    if (!$status['open']) {
+        $locked = 'Kalo kuizin final të nivelit paraprak për të vazhduar.';
+    }
+    if ($kind === 'lesson') {
+        foreach ($item['lessons'] as $entry) {
+            if ($entry['slug'] === $lessonSlug) {
+                $lesson = $entry;
                 break;
             }
-            $validAnswers[$index] = $answer;
         }
-
-        if ($error === '') {
-            $score = 0;
-            foreach ($questions as $index => $question) {
-                if ($validAnswers[$index] === $question['correct']) {
-                    $score++;
-                }
+        if (!$lesson) {
+            http_response_code(404);
+            exit('Mësimi nuk u gjet.');
+        }
+        $quizKey .= ':' . $lessonSlug;
+        $quizUrl .= '&lesson=' . rawurlencode($lessonSlug);
+        $back .= '&lesson=' . rawurlencode($lessonSlug);
+        $questions = $lesson['questions'];
+        $passPercent = 100;
+    } elseif ($practice) {
+        $blocks = redlabAcademyPracticeBlocks($item['lessons'], $progress[$slug] ?? []);
+        $blockNumber = (int) ($_GET['block'] ?? 0);
+        $block = $blocks[$blockNumber] ?? null;
+        if (!$block) {
+            http_response_code(404);
+            exit('Përmbajtja nuk u gjet.');
+        }
+        $quizKey .= ':' . $blockNumber;
+        $quizUrl .= '&block=' . $blockNumber;
+        if (!$locked && !$block['ready']) {
+            $locked = 'Përfundo mësimet e këtij blloku për të hapur testin praktik.';
+        }
+        if (!$locked) {
+            $questions[] = redlabAcademyPracticeQuestion($slug, $blockNumber);
+            foreach ($block['lessons'] as $entry) {
+                $bank = $entry['questions'];
+                shuffle($bank);
+                array_push($questions, ...array_slice($bank, 0, 2));
             }
-            $_SESSION['redlab_intro_quiz_result'] = [
-                'answers' => $validAnswers,
-                'score' => $score,
-                'total' => count($questions),
-            ];
-            header('Location: ' . BASE_URL . '/pages/academy_quiz.php?result=1');
+        }
+    } elseif (!$locked && !$status['ready'] && ($_SERVER['REQUEST_METHOD'] === 'POST' || !isset($_GET['result']))) {
+        $locked = 'Përfundo kuizet e ligjëratave për të hapur kuizin final.';
+    } elseif (!$locked) {
+        foreach ($item['lessons'] as $entry) {
+            $bank = $entry['questions'];
+            shuffle($bank);
+            array_push($questions, ...array_slice($bank, 0, 2));
+        }
+    }
+} elseif ($kind === 'course' || $kind === 'mission') {
+    $questions = redlabQuizQuestions($kind, $slug, $item);
+}
+
+if ($locked) {
+    http_response_code(403);
+} elseif (!$questions) {
+    http_response_code(404);
+    exit('Ky kurs ende nuk ka kuiz.');
+}
+$error = '';
+$result = null;
+$nonce = '';
+if (!$locked && $_SERVER['REQUEST_METHOD']==='POST') {
+    redlabRequireCsrf($_POST['csrf_token'] ?? null);
+    $nonce=(string)($_POST['nonce'] ?? '');
+    $ordered=$_SESSION['redlab_quiz_forms'][$nonce] ?? null;
+    if (($ordered['version'] ?? null) !== 2 || $ordered['key'] !== $quizKey) {
+        $ordered = null;
+        $error = 'Kuizi skadoi. Hape përsëri.';
+    }
+    else {
+        $answers=$_POST['answers'] ?? [];
+        if (!is_array($answers)) $answers = [];
+        $score = 0;
+        $total = count($ordered['questions']);
+        foreach ($ordered['questions'] as $i=>$q) {
+            $answer=$answers[$i] ?? null;
+            if (!is_string($answer) || !array_key_exists($answer,$q['options'])) {$error='Plotëso çdo pyetje.';break;}
+            $score += (int) ($answer === $q['correct']);
+        }
+        if (!$error) {
+            $pdo->beginTransaction();
+            try {
+                $pdo->prepare('INSERT INTO quiz_attempts (user_id,quiz_slug,score,total,answers_json) VALUES (?,?,?,?,?)')
+                    ->execute([$uid, $quizKey, $score, $total, '[]']);
+                $attempt = (int) $pdo->lastInsertId();
+                if ($lesson && $score === $total) {
+                    redlabSetLessonComplete($pdo, $uid, $slug, $lessonSlug, true);
+                }
+                $pdo->commit();
+            } catch (Throwable $exception) {
+                $pdo->rollBack();
+                throw $exception;
+            }
+            unset($_SESSION['redlab_quiz_forms'][$nonce]);
+            header('Location: ' . $quizUrl . '&result=' . $attempt);
             exit;
         }
     }
 }
-
-$showResult = ($_GET['result'] ?? '') === '1' && isset($_SESSION['redlab_intro_quiz_result']);
-$result = $showResult ? $_SESSION['redlab_intro_quiz_result'] : null;
-$pageTitle = 'Intro Quiz';
-require_once __DIR__ . '/../includes/header.php';
-require_once __DIR__ . '/../includes/navbar.php';
+if (!$locked && isset($_GET['result'])) {
+    $stmt=$pdo->prepare('SELECT score,total FROM quiz_attempts WHERE id=? AND user_id=? AND quiz_slug=?');
+    $stmt->execute([(int)$_GET['result'],$uid,$quizKey]);$result=$stmt->fetch();
+    if (!$result && $isTrack && $kind === 'course' && !$status['ready']) {
+        $locked = 'Përfundo kuizet e ligjëratave për të hapur kuizin final.';
+        http_response_code(403);
+    }
+}
+if (!$locked && !$result) {
+    if ($error && isset($ordered) && $ordered['key'] === $quizKey) {
+        $questions = $ordered['questions'];
+    } else {
+        [$nonce, $questions] = redlabMakeQuizForm($quizKey, $questions, $lesson ? 2 : null);
+    }
+}
+$continueUrl = $back;
+$continueLabel = 'Vazhdo';
+if ($result && $isTrack && !$practice) {
+    if ($lesson && $status['resume'] !== null) {
+        $continueUrl = $academyUrl . '&lesson=' . rawurlencode($status['resume']);
+        $continueLabel = 'Vazhdo kursin';
+    } elseif ($lesson) {
+        $continueUrl = BASE_URL . '/pages/academy_quiz.php?kind=course&slug=' . rawurlencode($slug);
+        $continueLabel = 'Fillo kuizin final';
+    } else {
+        foreach ($track as $nextSlug => $level) {
+            if ($level['prerequisite'] === $slug) {
+                $continueUrl = BASE_URL . '/pages/academy.php?course=' . rawurlencode($nextSlug);
+                $continueLabel = 'Vazhdo te niveli tjetër';
+                break;
+            }
+        }
+    }
+}
+$quizTitle = $lesson['title'] ?? $item['title'];
+$quizLabel = $lesson ? 'Mini-kuiz' : ($practice ? 'Test praktik' : ($isTrack ? 'Kuizi final' : 'Vlerësim'));
+$pageTitle='Kuiz';require __DIR__.'/../includes/header.php';require __DIR__.'/../includes/navbar.php';
 ?>
-
-<main class="main-content">
-    <div class="topbar">
-        <div class="topbar-left">
-            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
-            <h1 class="page-title">Academy · Quiz</h1>
-        </div>
-        <div class="topbar-right"><a href="<?= BASE_URL ?>/pages/academy.php" class="btn btn-sm btn-outline"><i class="fas fa-arrow-left"></i> Back to Academy</a></div>
-    </div>
-
-    <div class="dashboard-container module-container quiz-container">
-        <a href="<?= BASE_URL ?>/pages/academy.php?course=cybersecurity-fundamentals" class="module-back-link"><i class="fas fa-arrow-left"></i> Cybersecurity Fundamentals</a>
-        <header class="module-page-heading">
+<main class="main-content"><div class="topbar"><div class="topbar-left"><button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Hap menunë"><i class="fas fa-bars"></i></button><h1 class="page-title">Kuiz</h1></div><div class="topbar-right"><a class="btn btn-outline" href="<?= htmlspecialchars($back) ?>">Kthehu</a></div></div>
+<div class="dashboard-container module-container"><header class="module-page-heading"><div><div class="module-eyebrow"><?= htmlspecialchars($quizLabel) ?><?= $practice ? ' · ' . $blockNumber : '' ?></div><h2><?= htmlspecialchars($quizTitle) ?></h2></div></header>
+<?php if($error): ?><p class="alert alert-danger"><?= htmlspecialchars($error) ?></p><?php endif; ?>
+<?php if ($locked): ?>
+<section class="module-panel"><p><?= htmlspecialchars($locked) ?></p></section>
+<?php elseif ($result): ?>
+    <?php
+    $score = (int) $result['score'];
+    $total = (int) $result['total'];
+    $percent = $total ? (int) floor($score * 100 / $total) : 0;
+    $passed = $total > 0 && $percent >= $passPercent;
+    ?>
+    <section class="quiz-result-card module-panel <?= $passed ? 'is-passed' : 'is-failed' ?>" aria-labelledby="quiz-result-title">
+        <div class="quiz-result-summary">
+            <div class="quiz-result-symbol" aria-hidden="true"><i class="fas <?= $passed ? 'fa-check' : 'fa-xmark' ?>"></i></div>
             <div>
-                <div class="module-eyebrow">ACADEMY · INTRODUCTORY KNOWLEDGE</div>
-                <h2><?= $showResult ? 'Your Results' : 'Intro Quiz: Security Fundamentals' ?></h2>
-                <p><?= $showResult ? 'Review your answers and the explanation for each question.' : 'Five multiple-choice questions. Choose one answer per question.' ?></p>
+                <div class="module-eyebrow">Rezultati i kuizit</div>
+                <h2 id="quiz-result-title"><?= $passed ? 'E kalove kuizin' : 'Nuk e kalove kuizin' ?></h2>
+                <p><?= $passed
+                    ? ($lesson ? 'Mësimi u shënua i përfunduar.' : ($isTrack && !$practice ? 'Përfundove këtë nivel.' : 'E arrite pragun e kalimit.'))
+                    : 'Rishiko mësimet dhe provo përsëri.' ?></p>
             </div>
-            <?php if (!$showResult): ?><span class="level-badge">5 questions</span><?php endif; ?>
-        </header>
-
-        <?php if ($error): ?>
-            <div class="alert alert-danger module-alert" role="alert"><?= htmlspecialchars($error) ?></div>
-        <?php endif; ?>
-
-        <?php if ($showResult): ?>
-            <?php $percent = (int) round(($result['score'] / max(1, $result['total'])) * 100); ?>
-            <section class="quiz-result-summary">
-                <div class="quiz-score-mark"><i class="fas fa-chart-simple"></i></div>
-                <div><span class="module-eyebrow">CORRECT ANSWERS</span><strong><?= (int) $result['score'] ?> <small>/ <?= (int) $result['total'] ?></small></strong><span class="quiz-percent"><?= $percent ?>%</span></div>
-                <div class="quiz-result-bar"><div class="progress-track" role="progressbar" aria-label="Quiz score" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<?= $percent ?>"><span style="width: <?= $percent ?>%"></span></div><p>This quiz is for self-assessment only and does not unlock levels or exams.</p></div>
-            </section>
-
-            <div class="quiz-review-list">
-                <?php foreach ($questions as $index => $question): ?>
-                    <?php
-                    $selected = $result['answers'][$index] ?? '';
-                    $isCorrect = $selected === $question['correct'];
-                    ?>
-                    <article class="quiz-review-card <?= $isCorrect ? 'is-correct' : 'is-incorrect' ?>">
-                        <div class="quiz-review-heading"><span class="quiz-question-number">Question <?= $index + 1 ?></span><span class="quiz-answer-status"><i class="fas <?= $isCorrect ? 'fa-circle-check' : 'fa-circle-xmark' ?>"></i> <?= $isCorrect ? 'Correct' : 'Incorrect' ?></span></div>
-                        <h3><?= htmlspecialchars($question['question']) ?></h3>
-                        <p class="quiz-selected-answer"><strong>Your answer:</strong> <?= htmlspecialchars($question['options'][$selected] ?? 'No answer') ?></p>
-                        <?php if (!$isCorrect): ?><p class="quiz-correct-answer"><strong>Correct answer:</strong> <?= htmlspecialchars($question['options'][$question['correct']]) ?></p><?php endif; ?>
-                        <p class="quiz-explanation"><?= htmlspecialchars($question['explanation']) ?></p>
-                    </article>
-                <?php endforeach; ?>
-            </div>
-
-            <div class="quiz-actions"><a href="<?= BASE_URL ?>/pages/academy_quiz.php" class="btn btn-outline"><i class="fas fa-rotate-right"></i> Try Again</a><a href="<?= BASE_URL ?>/pages/academy.php" class="btn btn-primary">Continue to Academy <i class="fas fa-arrow-right"></i></a></div>
-        <?php else: ?>
-            <form method="post" class="academy-quiz-form">
-                <input type="hidden" name="csrf_token" value="<?= htmlspecialchars(redlabCsrfToken()) ?>">
-                <?php foreach ($questions as $index => $question): ?>
-                    <fieldset class="quiz-question-card">
-                        <legend><span class="quiz-question-number">QUESTION <?= $index + 1 ?> / <?= count($questions) ?></span><?= htmlspecialchars($question['question']) ?></legend>
-                        <div class="quiz-options">
-                            <?php foreach ($question['options'] as $optionKey => $optionText): ?>
-                                <label class="quiz-option">
-                                    <input type="radio" name="answers[<?= $index ?>]" value="<?= htmlspecialchars($optionKey) ?>" <?= (($submittedAnswers[$index] ?? '') === $optionKey) ? 'checked' : '' ?> required>
-                                    <span class="option-letter"><?= strtoupper($optionKey) ?></span>
-                                    <span><?= htmlspecialchars($optionText) ?></span>
-                                </label>
-                            <?php endforeach; ?>
-                        </div>
-                    </fieldset>
-                <?php endforeach; ?>
-                <div class="quiz-submit-row"><span>Your score and explanations will be shown after submission.</span><button type="submit" class="btn btn-primary"><i class="fas fa-check"></i> Submit Quiz</button></div>
-            </form>
-        <?php endif; ?>
-    </div>
-</main>
-
-<?php require_once __DIR__ . '/../includes/footer.php'; ?>
+        </div>
+        <div class="quiz-result-score">
+            <div><span>Rezultati</span><strong><?= $percent ?>%</strong></div>
+            <div><span>Pikët</span><strong><?= $score ?> / <?= $total ?></strong></div>
+            <div><span>Pragu i kalimit</span><strong><?= $passPercent ?>%</strong></div>
+        </div>
+        <div class="quiz-result-meter">
+            <progress max="100" value="<?= $percent ?>" aria-label="Rezultati"></progress>
+            <span class="quiz-result-threshold" style="--threshold:<?= $passPercent ?>%" aria-hidden="true"></span>
+        </div>
+        <div class="workspace-page-actions">
+            <?php if ($passed): ?><a class="btn btn-primary" href="<?= htmlspecialchars($continueUrl) ?>"><?= htmlspecialchars($continueLabel) ?> <i class="fas fa-arrow-right" aria-hidden="true"></i></a><?php endif; ?>
+            <a class="btn <?= $passed ? 'btn-outline' : 'btn-primary' ?>" href="<?= htmlspecialchars($lesson ? $back . '#mini-quiz' : $quizUrl) ?>"><i class="fas fa-rotate-right" aria-hidden="true"></i> Provoje përsëri</a>
+            <?php if (!$passed): ?><a class="btn btn-outline" href="<?= htmlspecialchars($back) ?>">Rishiko mësimet</a><?php endif; ?>
+        </div>
+    </section>
+<?php else: ?>
+<?php require __DIR__.'/../includes/academy-quiz-form.php'; ?>
+<?php endif; ?></div></main>
+<?php require __DIR__.'/../includes/footer.php'; ?>
