@@ -1,6 +1,6 @@
 <?php
 /**
- * RedLab - Registration Page
+ * RedLab - Faqja e Regjistrimit
  */
 
 require_once __DIR__ . '/../config/constants.php';
@@ -14,6 +14,7 @@ if (isLoggedIn()) {
 $error = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    redlabRequireCsrf($_POST['csrf_token'] ?? null);
     $username = trim($_POST['username'] ?? '');
     $email = trim($_POST['email'] ?? '');
     $fullName = trim($_POST['full_name'] ?? '');
@@ -21,15 +22,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $confirm = $_POST['confirm_password'] ?? '';
 
     if (empty($username) || empty($email) || empty($password)) {
-        $error = 'Please fill in all required fields.';
+        $error = 'Plotëso të gjitha fushat e detyrueshme.';
     } elseif (strlen($username) < 3) {
-        $error = 'Username must be at least 3 characters.';
+        $error = 'Emri i përdoruesit duhet të ketë të paktën 3 karaktere.';
     } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        $error = 'Please enter a valid email address.';
+        $error = 'Adresa e email-it nuk është e vlefshme.';
     } elseif (strlen($password) < 6) {
-        $error = 'Password must be at least 6 characters.';
+        $error = 'Fjalëkalimi duhet të ketë të paktën 6 karaktere.';
     } elseif ($password !== $confirm) {
-        $error = 'Passwords do not match.';
+        $error = 'Fjalëkalimet nuk përputhen.';
     } else {
         $result = registerUser($username, $email, $password, $fullName);
         if ($result['success']) {
@@ -41,17 +42,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-$pageTitle = 'Create Account';
+$pageTitle = 'Regjistrimi';
 ?>
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="sq">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= $pageTitle ?> — <?= APP_NAME ?></title>
-    <link rel="icon" type="image/png" href="<?= APP_ICON ?>">
-    <script src="<?= BASE_URL ?>/assets/js/theme.js?v=<?= filemtime(ROOT_PATH . '/assets/js/theme.js') ?>"></script>
+    <script src="<?= BASE_URL ?>/assets/js/theme.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/style.css?v=<?= filemtime(ROOT_PATH . '/assets/css/style.css') ?>">
 </head>
@@ -61,71 +61,72 @@ $pageTitle = 'Create Account';
     <div class="auth-shell auth-shell-wide">
         <div class="auth-header">
             <div class="auth-mark">
-                <img src="<?= APP_ICON ?>" alt="<?= APP_NAME ?>" width="36" height="36" class="brand-logo-img">
+                <i class="fas fa-flask"></i>
             </div>
-            <h1>Create your <?= APP_NAME ?> account</h1>
-            <p class="auth-subtitle">Fill in your details to get started</p>
+            <h1>Krijo llogarinë <?= APP_NAME ?></h1>
+            <p class="auth-subtitle">Plotëso të dhënat për të filluar</p>
         </div>
 
         <div class="auth-card">
-            <?php if ($error): ?>
+                <?php if ($error): ?>
                 <div class="alert alert-danger">
                     <i class="fas fa-exclamation-circle"></i>
                     <span><?= htmlspecialchars($error) ?></span>
                 </div>
-            <?php endif; ?>
+                <?php endif; ?>
 
             <form method="POST" action="" class="auth-form">
+            <input type="hidden" name="csrf_token" value="<?= htmlspecialchars(redlabCsrfToken()) ?>">
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="username">Username *</label>
-                        <input type="text" id="username" name="username" placeholder="e.g. student1"
+                        <label for="username">Emri i përdoruesit *</label>
+                        <input type="text" id="username" name="username" placeholder="p.sh. studenti1"
                             value="<?= htmlspecialchars($_POST['username'] ?? '') ?>" required autofocus>
                     </div>
                     <div class="form-group">
-                        <label for="full_name">Full Name</label>
-                        <input type="text" id="full_name" name="full_name" placeholder="e.g. Alex Morgan"
+                        <label for="full_name">Emri i plotë</label>
+                        <input type="text" id="full_name" name="full_name" placeholder="p.sh. Filan Fisteku"
                             value="<?= htmlspecialchars($_POST['full_name'] ?? '') ?>">
                     </div>
                 </div>
 
                 <div class="form-group">
                     <label for="email">Email *</label>
-                    <input type="email" id="email" name="email" placeholder="name@example.com"
+                    <input type="email" id="email" name="email" placeholder="email@shembull.com"
                         value="<?= htmlspecialchars($_POST['email'] ?? '') ?>" required>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="password">Password *</label>
+                        <label for="password">Fjalëkalimi *</label>
                         <div class="password-input">
-                            <input type="password" id="password" name="password" placeholder="Min. 6 characters"
+                            <input type="password" id="password" name="password" placeholder="Min. 6 karaktere"
                                 required>
                             <button type="button" class="toggle-password" onclick="togglePassword('password')"
-                                aria-label="Show password">
+                                aria-label="Shfaq fjalëkalimin">
                                 <i class="fas fa-eye"></i>
                             </button>
                         </div>
                     </div>
                     <div class="form-group">
-                        <label for="confirm_password">Confirm Password *</label>
+                        <label for="confirm_password">Konfirmo *</label>
                         <div class="password-input">
                             <input type="password" id="confirm_password" name="confirm_password"
-                                placeholder="Repeat password" required>
+                                placeholder="Përsërit fjalëkalimin" required>
                             <button type="button" class="toggle-password" onclick="togglePassword('confirm_password')"
-                                aria-label="Show password">
+                                aria-label="Shfaq fjalëkalimin">
                                 <i class="fas fa-eye"></i>
                             </button>
                         </div>
                     </div>
                 </div>
 
-                <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                <button type="submit" class="btn btn-primary btn-block">Krijo Llogari</button>
             </form>
         </div>
 
         <div class="auth-footer">
-            Already have an account? <a href="<?= BASE_URL ?>/auth/login.php">Sign in</a>
+            Ke llogari? <a href="<?= BASE_URL ?>/auth/login.php">Hyr këtu</a>
         </div>
     </div>
 
